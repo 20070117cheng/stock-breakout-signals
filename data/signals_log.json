@@ -3,695 +3,6 @@
   "date": "2026-11-24",
   "market": "美股",
   "type": "買進候選",
-  "ticker": "ABBV",
-  "name": "AbbVie",
-  "note": "檢核 86/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 298.65 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 70%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近4年平均年成長 -6%，成長年份占 33%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近四季獲利年增 78%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近1期季營收年增 10%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近1季獲利年增 576%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：AbbVie的未來獲利成長預期來自其核心免疫學藥物Skyrizi和Rinvoq的持續強勁表現及新藥管線的進展。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "AbbVie的未來獲利成長預期來自其核心免疫學藥物Skyrizi和Rinvoq的持續強勁表現及新藥管線的進展。",
-      "analysis": "儘管過去四年平均年成長為負，AbbVie近期獲利表現強勁，近四季獲利年增78%，近一季獲利年增576%。此成長主要由其免疫學藥物Skyrizi和Rinvoq的持續優異表現所推動，這些藥物在第三季營收中佔主導地位。Rinvoq獲得FDA批准以及公司新藥管線的顯著進展，進一步支持了未來結構性成長的潛力。這些因素表明成長來自產品創新與市場擴張，而非短期景氣循環。",
-      "risks": [
-       "公司獲利高度依賴少數核心免疫學藥物，分析師已開始關注這些藥物之後的成長動能。",
-       "過去四年平均年成長為負，顯示公司在維持長期穩定成長方面可能面臨挑戰。"
-      ],
-      "sources": [
-       {
-        "title": "FDA Approval for RINVOQ issued to ABBVIE - Quantisnow",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM1lJWTl2dGVudklHWEs5Z0xtVm5Ca3dMeERoN2xtZS1fUUNJemU1QjhzTzlxWDVBcW5FVS1xVmR4V1hLcTgtSTJuOHB2eDNtLXhET0xNWVllZ2NGV0pKQVUyT01HajNNczREQ2RCdzltZlZrcm1OdkIydDg1OW9iQ3pkZHNQVDF4b2hN?oc=5",
-        "date": "Tue, 24 Nov 2026",
-        "source": "Quantisnow"
-       },
-       {
-        "title": "AbbVie lifts annual profit forecast as immunology drugs continue to fuel growth - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjJPY3ZXYmJiVGxxQ3E4ZERuMXJwM2pnNEZRZmE2SVY1UVQ5bjg1Z25OTVV0VU1xc21LUkpmZWNQUmlBbU9keW9SV1M5ODRpRnVCQ25MU1ZPV1RzN2ptQW5oVHh5SldjZm1aSEtRY29MR3k1dVVBLXhFbVF0ZWNqUWlMZ1ZhdW5DM2lvTmVpdFJ0NEZncGV0Vk4wVV9IRDdrOHpOc1pCcGF0S2dkc0JFekppdzVXWjB0TUtV?oc=5",
-        "date": "Fri, 30 Oct 2026",
-        "source": "Reuters"
-       },
-       {
-        "title": "AbbVie Earnings: Raising Our Fair Value Estimate With Significant Pipeline Progress - Morningstar",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmRROUxIZzRJdFdoY2E0OC1sNFlWX3ktdnJkNE1OdG0xaWhrTG0yM0pPeDdIbDZBYkNLWHhKTElIbFVMRzlUdmNMMWdJaHdQN1pDZ1pNOHNIX1FKcjFWd0xSXzZfUTNTWnZXVnBhUDd1NlItZDhhMHRBWVVxYjJZc2RibTNfYjdvbGU5c2ZCbUE3UmVSbEF0M0V1aUZsdDByaG5WeXY2ZWZHMDNsNUJPUG1Ddm1CbG5F?oc=5",
-        "date": "Mon, 02 Nov 2026",
-        "source": "Morningstar"
-       },
-       {
-        "title": "As Skyrizi and Rinvoq dominate AbbVie's Q3, analysts ask what's next - Fierce Pharma",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2kyZTlXVXpESTYxa1lJMjRTcDd3Uklqc1hSMi1zUjNiVU4xRy1VY0ZBS2xHTDg4NlB1SGFabl9wQlVGU29pU0xOVFQyZzNWbjU1clNHeEhsb0wxNVF5aVlKeFJPNkxPTUI5Y3hNcU4zN2FvdHd4enRvM05nQW92QjF2aFpsWmhZbXh2QTNmQmF0Vmd4elQ4dE44TmJXZnBNVUFQUGN3?oc=5",
-        "date": "Fri, 30 Oct 2026",
-        "source": "Fierce Pharma"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "FDA Approval for RINVOQ issued to ABBVIE - Quantisnow",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM1lJWTl2dGVudklHWEs5Z0xtVm5Ca3dMeERoN2xtZS1fUUNJemU1QjhzTzlxWDVBcW5FVS1xVmR4V1hLcTgtSTJuOHB2eDNtLXhET0xNWVllZ2NGV0pKQVUyT01HajNNczREQ2RCdzltZlZrcm1OdkIydDg1OW9iQ3pkZHNQVDF4b2hN?oc=5",
-        "date": "Tue, 24 Nov 2026",
-        "source": "Quantisnow"
-       },
-       {
-        "title": "AbbVie lifts annual profit forecast as immunology drugs continue to fuel growth - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjJPY3ZXYmJiVGxxQ3E4ZERuMXJwM2pnNEZRZmE2SVY1UVQ5bjg1Z25OTVV0VU1xc21LUkpmZWNQUmlBbU9keW9SV1M5ODRpRnVCQ25MU1ZPV1RzN2ptQW5oVHh5SldjZm1aSEtRY29MR3k1dVVBLXhFbVF0ZWNqUWlMZ1ZhdW5DM2lvTmVpdFJ0NEZncGV0Vk4wVV9IRDdrOHpOc1pCcGF0S2dkc0JFekppdzVXWjB0TUtV?oc=5",
-        "date": "Fri, 30 Oct 2026",
-        "source": "Reuters"
-       },
-       {
-        "title": "AbbVie Earnings: Raising Our Fair Value Estimate With Significant Pipeline Progress - Morningstar",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmRROUxIZzRJdFdoY2E0OC1sNFlWX3ktdnJkNE1OdG0xaWhrTG0yM0pPeDdIbDZBYkNLWHhKTElIbFVMRzlUdmNMMWdJaHdQN1pDZ1pNOHNIX1FKcjFWd0xSXzZfUTNTWnZXVnBhUDd1NlItZDhhMHRBWVVxYjJZc2RibTNfYjdvbGU5c2ZCbUE3UmVSbEF0M0V1aUZsdDByaG5WeXY2ZWZHMDNsNUJPUG1Ddm1CbG5F?oc=5",
-        "date": "Mon, 02 Nov 2026",
-        "source": "Morningstar"
-       },
-       {
-        "title": "AbbVie vs. Merck: Which Pharma Stock Is the Better Investment Pick? - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUS1wdW1sY2ZGVjdjZkJCNEQ5OWpRdXhTVVhFdG82MWxDNkwwVS1EZUlub0U5eS1PRV8teURrcUMxRW9GQ2lPc00tc3RPNzdldjlYTS1OZzJsOUhlMzFBNEU5alVIZWR1RXBBZ2NXdExhMjZJa2RGNDM5VjlxSmo2cWVtcWxQblYwS3h0SzNQR3djTjNJdjgzbVlHTVhPRTNWYzlqMU9rdlAyQ29QQmJYNUpqTG1ibXNZdlhELQ?oc=5",
-        "date": "Mon, 23 Nov 2026",
-        "source": "TradingView"
-       },
-       {
-        "title": "As Skyrizi and Rinvoq dominate AbbVie's Q3, analysts ask what's next - Fierce Pharma",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2kyZTlXVXpESTYxa1lJMjRTcDd3Uklqc1hSMi1zUjNiVU4xRy1VY0ZBS2xHTDg4NlB1SGFabl9wQlVGU29pU0xOVFQyZzNWbjU1clNHeEhsb0wxNVF5aVlKeFJPNkxPTUI5Y3hNcU4zN2FvdHd4enRvM05nQW92QjF2aFpsWmhZbXh2QTNmQmF0Vmd4elQ4dE44TmJXZnBNVUFQUGN3?oc=5",
-        "date": "Fri, 30 Oct 2026",
-        "source": "Fierce Pharma"
-       },
-       {
-        "title": "How Did AbbVie's Neuroscience Franchise Perform in Q3? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYmQtVTFXSTYyMEgyX25CeXN6SGRkMDNvRHlCd1gxbGhaYV9zVm5JRno4cnVqSzIwa0VRVzh4V1JkZU1MTWlwR2dQSjVuUllQSlFCQzlFWXgyQ1l3cW1WWDFfck4tRGNxajRjU2FqTS1jWUZVQVR3LWM2b0hCVkNxc0xTMnhvcHN4N3BsU2FpWHpSN1NQMDFxR2g0a0Z6aENhUS1YSjF3?oc=5",
-        "date": "Tue, 17 Nov 2026",
-        "source": "Yahoo Finance"
-       },
-       {
-        "title": "Is AbbVie Stock Really Expensive? - Trefis",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDg1a2hiN0lXS0MyRkhQSjZ0ZFpMU1lYZ21sNW02ZEl4NFpfN0pqMEh1cTZINEttOHUyM0lzYVQtU2tJTDRJSUZ3Sm5iUU5CTFJvMXZzSkdUcjd0d01XSVRxSnN4OFBZQXFNX2cta3gtTk9raURxTURVT1UzMm1uYnh5U0U4RUJlcjV6WWhEcE9qVHVDSktqeQ?oc=5",
-        "date": "Fri, 13 Nov 2026",
-        "source": "Trefis"
-       },
-       {
-        "title": "Abbott Laboratories (NYSE: ABT), AbbVie (NYSE: ABBV), And Coca-Cola (NYSE: KO) Stand Out As Elite Dividend Compounders Built To Last - Foreign Policy Journal",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUlFPWk5ybFJxVEJfZlBNWVpDVkRzbENxVjdtSUJhdldXa3ZCXzZDcEIzMWRhYUJtdGZFSkdPSlFXSkZvdWViN1BOalczZUdjZ3JPbmlad3lYWWJ0aUJVWS1IZFlrUkNUcFdsdEJNcjUwbTgyUjJVb1hFazVQWF9KU3ZoTG5zVFFjV3V5YzNXSU5RcjkwOTZiLTNsVl8tVWtSTU5zaUl0RGhwd00zMHk3ZVhuNE5aRzJFSTFCbHZMUEZ0a0ZkRWFES3MzbVVWWTRlaUZPMjE5bUJZSTkwMlFhanZkTTlpM1JWdHZMRURBMW9BaG9hTlNPRzhVVVhHMTA?oc=5",
-        "date": "Fri, 20 Nov 2026",
-        "source": "Foreign Policy Journal"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-11-24 16:18"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 51.3 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率僅 2.16%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
-     "starred": true
-    }
-   ],
-   "score": 86,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-11-24",
-  "market": "美股",
-  "type": "買進候選",
-  "ticker": "REGN",
-  "name": "Regeneron Pharmaceuticals",
-  "note": "檢核 79/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 978.43 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 70%（目標≥60%），平穩期品質 70%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近5年平均年成長 3%，成長年份占 67%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近四季獲利年增 9%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近1期季營收年增 36%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近1季獲利年增 30%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：該公司透過持續開發和商業化創新療法，具備未來獲利穩健成長的結構性基礎。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "該公司透過持續開發和商業化創新療法，具備未來獲利穩健成長的結構性基礎。",
-      "analysis": "Regeneron Pharmaceuticals近期營收和獲利顯著成長，顯示出強勁的成長動能。其成長主要來自於持續開發和商業化創新療法，例如新獲批的SiRNA MG療法以及在癌症和血液學領域的研發進展。這種以新藥開發為核心的商業模式，為公司提供了結構性的成長基礎。儘管過去五年平均成長率較低，但近期多項新藥進展和強勁的季度表現，支持其未來獲利穩健成長的潛力。",
-      "risks": "新藥開發存在固有的高風險，包括臨床試驗失敗和監管審批的不確定性。此外，公司部分營收可能高度依賴少數主要產品，面臨市場競爭加劇的風險。",
-      "sources": [
-       {
-        "title": "Regeneron Pharmaceuticals (REGN) Lands First SiRNA MG Therapy With More Cancer Data Ahead - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmx6bWJUWjNzd1MyV2I5bDYxSjNzcXpwSWVkRG1DRVdtMDdrTWxXVnlBUUxOTF9zM2FmcEN6ODlZYTVTSTdNM0ZaVThrR2pKeEdwZ3k5Nm02d0NmcFdTSFpCNG1pc1hqVWw2ZFNpMGxNejcxMDVaZzVhTmMzZFo2RHlWRW5xNkFBclVOX1U5UkN4Q25xeHlvaEJMdXBmMm11blFUcXJ3?oc=5",
-        "date": "Tue, 24 Nov 2026",
-        "source": "Yahoo Finance"
-       },
-       {
-        "title": "Regeneron Pharmaceuticals (NASDAQ:REGN) Combines High Growth Momentum With a Breakout Setup - ChartMill",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUXU3QW5YNDctaTBXcWNuM05idVRsc1U3SjBhdnNrSFlIUE9wX243QWtYR2o1YVNyTHdjeXFtcS03ZUEteGdTUkI1RjBaR3luc0x6UFdzY1RxSk5kekV4LXUtUHNlY2VETDM1MmJXMWFWNVJITE1BZG1zcTluZ1VCS1d2MnluOHZRZkxhMFFJX2U1aHN0eWc3aDkyVV9FSnNvTy1URnNCa3EtWDBxTjFRMkE5UnlibUZIVDZTbzA4LWRKa3prdUUwaVlqM3d4TFZQazNleUVOOA?oc=5",
-        "date": "Wed, 18 Nov 2026",
-        "source": "ChartMill"
-       },
-       {
-        "title": "Earnings roundup: AstraZeneca’s cost cuts, Alnylam’s slump and Regeneron’s resilience - BioPharma Dive",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTRSTmpKQy00c1pJdDhXX0FYcjN1LXYxcm1hOXI5YjNfMXlLOXVfbWp5OGdjWXhYV3U5NjdhS0RYNENpM0c4TzV2a1dnNlROVGxJVUppekVweUJCcFRkeW1meUxSdFRDSUdVdVVVSTVqTmJncE5rNmowMVBRWktYZnRLajBWMTFHTVFobnhvLU1mcGtvRldIbEl3dw?oc=5",
-        "date": "Mon, 02 Nov 2026",
-        "source": "BioPharma Dive"
-       },
-       {
-        "title": "Regeneron Pharmaceuticals (REGN) Presents New Hematology Data At ASH - Simply Wall St",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdF9Cd1lpc0FYTGZOazBLTkdBdDFLUkZ6TmduMFNKLVRPbldnTGMtQ05zQ2VDSUZWSFFPZ2xBRkh6c0pMakNrdFZXR2ltdERqQ2NYVVo4bFY2MHNFejBoY3VURDZRT3NFNVhZODNjV3JqN2lsR29DWEV0Nl9LYjM3bEpldUVyMXRrblFUR0xLMTdxbjhrYXB0SHA5RWt6QlFZVzFkR18tSWFOV1BkODJwYmpvekNaa3FmN0o5RTZwck0yYTRPSlU2TnNGYmJCbDJWc1FZeTVteVpKUVJNd0tmZktTUDRQeERmZXpVdWdyUlRIVFNs0gH0AUFVX3lxTE90X0J3WWlzQVhMZk5rMEtOR0F0MUtSRnpOZ24wU0otVE9uV2dMYy1DTnNDZUNJRlZIUU9nbEFGSHpzSkxqQ2t0VldHaW10RGpDY1hVWjhsVjYwc0V6MGhjdVRENlFPc0U1WFk4M2NXcmo3aWxHb0NYRXQ2X0tiMzdsSmV1RXIxdGtuUVRHTEsxN3FuOGthcHRIcDlFa3pCUVlXMWRHXy1JYU5XUGQ4MnBiam96Q1prcWY3SjlFNnByTTJhNE9KVTZOc0ZiYkJsMlZzUVl5NW15WkpRUk13S2ZmS1NQNFB4RGZlelV1Z3JSVEhUU2w?oc=5",
-        "date": "Sun, 22 Nov 2026",
-        "source": "Simply Wall St"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "Regeneron Pharmaceuticals (REGN) Lands First SiRNA MG Therapy With More Cancer Data Ahead - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmx6bWJUWjNzd1MyV2I5bDYxSjNzcXpwSWVkRG1DRVdtMDdrTWxXVnlBUUxOTF9zM2FmcEN6ODlZYTVTSTdNM0ZaVThrR2pKeEdwZ3k5Nm02d0NmcFdTSFpCNG1pc1hqVWw2ZFNpMGxNejcxMDVaZzVhTmMzZFo2RHlWRW5xNkFBclVOX1U5UkN4Q25xeHlvaEJMdXBmMm11blFUcXJ3?oc=5",
-        "date": "Tue, 24 Nov 2026",
-        "source": "Yahoo Finance"
-       },
-       {
-        "title": "Regeneron Pharmaceuticals (NASDAQ:REGN) Combines High Growth Momentum With a Breakout Setup - ChartMill",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUXU3QW5YNDctaTBXcWNuM05idVRsc1U3SjBhdnNrSFlIUE9wX243QWtYR2o1YVNyTHdjeXFtcS03ZUEteGdTUkI1RjBaR3luc0x6UFdzY1RxSk5kekV4LXUtUHNlY2VETDM1MmJXMWFWNVJITE1BZG1zcTluZ1VCS1d2MnluOHZRZkxhMFFJX2U1aHN0eWc3aDkyVV9FSnNvTy1URnNCa3EtWDBxTjFRMkE5UnlibUZIVDZTbzA4LWRKa3prdUUwaVlqM3d4TFZQazNleUVOOA?oc=5",
-        "date": "Wed, 18 Nov 2026",
-        "source": "ChartMill"
-       },
-       {
-        "title": "Earnings roundup: AstraZeneca’s cost cuts, Alnylam’s slump and Regeneron’s resilience - BioPharma Dive",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTRSTmpKQy00c1pJdDhXX0FYcjN1LXYxcm1hOXI5YjNfMXlLOXVfbWp5OGdjWXhYV3U5NjdhS0RYNENpM0c4TzV2a1dnNlROVGxJVUppekVweUJCcFRkeW1meUxSdFRDSUdVdVVVSTVqTmJncE5rNmowMVBRWktYZnRLajBWMTFHTVFobnhvLU1mcGtvRldIbEl3dw?oc=5",
-        "date": "Mon, 02 Nov 2026",
-        "source": "BioPharma Dive"
-       },
-       {
-        "title": "Regeneron Pharmaceuticals, Inc. 2026 Q3 - Results - Earnings Call Presentation (NASDAQ:REGN) 2026-11-03 - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRWNTVkJBRm43aFN5M1A3UlNFck0zMG9WUld6VWhxRXZKT3lNSHR2WEwzak93RFZWMkcyV3FKNy1mTmhxVjBiMkhmdnRqY2JlRWFocGNXSktqeUJPb25PT2NIWk82c3ptMEZUVmtLRkN6ZDQ4cUVfc0IyblFMTzhnOXJxMWdUMVdyZWh5NUlpX2JwbGs4U1JNOHhjaTRGcVhHUFRQQjhCbDl4YkNOVUU4NnZ6aw?oc=5",
-        "date": "Tue, 03 Nov 2026",
-        "source": "Seeking Alpha"
-       },
-       {
-        "title": "Regeneron Has $16 Billion in Net Cash and Trades Near 20 Times Earnings. Is It the Cheapest Big Biotech? - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUU9zR09Ea3Z4OU1rcnNBNHljX0N5UU94a0JHRE45bUZZd2NnYUNOVkFrMDAxVG1oeUJFNnBfYXFGaW42Z2w2bGdPdmZLdmprYnJGZnp6cjQ5TmwwMXBtZXdQTXVmU0tLc3BGbm5JN050MzByOXV3ZHVvLXZZOUczUVhVeWNGc2ZpbmU3OG9keGppakRIMVNYMQ?oc=5",
-        "date": "Sat, 14 Nov 2026",
-        "source": "The Motley Fool"
-       },
-       {
-        "title": "Top Wall Street Forecasters Revamp Regeneron Pharmaceuticals Expectations Ahead Of Q3 Earnings - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdS1QRUVhSFBzM3Fnb2RYNXJPcFY5VmFFSnFTZTJlX1BxUDU3YmtLNkdjV3BKQVVNYkJ2Si05TEpxb3VTQUV3WFdJUi02eHVBRmkwQWFQMnVKRFdSV1prTlg2VkgtcHl6dGplR3E5OVI1TXlUTlljTnpOWDhVWTVDa0xqOGtKbnRFY01SQXpfSUVMeVJZRzlTU2Z6QmcyUEx4b0xXazlpSFBUWmQwaWNITmZudnF4ck9xeGZLcXVYeGVCU1pIMFRldlRYODlibXBPaTRDdndBOGpWV1pqdlB4NWhiWmNIdEZyR2pUMnBIUmdGOVh1eGVqMlNpV0lkUQ?oc=5",
-        "date": "Fri, 30 Oct 2026",
-        "source": "Benzinga"
-       },
-       {
-        "title": "Regeneron Pharmaceuticals (REGN) Presents New Hematology Data At ASH - Simply Wall St",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdF9Cd1lpc0FYTGZOazBLTkdBdDFLUkZ6TmduMFNKLVRPbldnTGMtQ05zQ2VDSUZWSFFPZ2xBRkh6c0pMakNrdFZXR2ltdERqQ2NYVVo4bFY2MHNFejBoY3VURDZRT3NFNVhZODNjV3JqN2lsR29DWEV0Nl9LYjM3bEpldUVyMXRrblFUR0xLMTdxbjhrYXB0SHA5RWt6QlFZVzFkR18tSWFOV1BkODJwYmpvekNaa3FmN0o5RTZwck0yYTRPSlU2TnNGYmJCbDJWc1FZeTVteVpKUVJNd0tmZktTUDRQeERmZXpVdWdyUlRIVFNs0gH0AUFVX3lxTE90X0J3WWlzQVhMZk5rMEtOR0F0MUtSRnpOZ24wU0otVE9uV2dMYy1DTnNDZUNJRlZIUU9nbEFGSHpzSkxqQ2t0VldHaW10RGpDY1hVWjhsVjYwc0V6MGhjdVRENlFPc0U1WFk4M2NXcmo3aWxHb0NYRXQ2X0tiMzdsSmV1RXIxdGtuUVRHTEsxN3FuOGthcHRIcDlFa3pCUVlXMWRHXy1JYU5XUGQ4MnBiam96Q1prcWY3SjlFNnByTTJhNE9KVTZOc0ZiYkJsMlZzUVl5NW15WkpRUk13S2ZmS1NQNFB4RGZlelV1Z3JSVEhUU2w?oc=5",
-        "date": "Sun, 22 Nov 2026",
-        "source": "Simply Wall St"
-       },
-       {
-        "title": "Regeneron Pharmaceuticals' (NASDAQ:REGN) Earnings Seem To Be Promising - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUzdxZ2ZjREpRR3NlSmMwa2Z5Vk1SalZhWXhsX3FmODVEVk5mQS1oWTJhTDQzb0ZyUjhWa0g0R3F0WEFKRFZVSDlaTlhaUXJCVzBkVFNwTC1RRVFrYWdjbjM2LUFIWElWZElNT3hvQ0lMVGhydThnTTZOS2RIWWRTZV8tV1l2d2c3YXd3VHFxaHZDWGtRazZDazR2REtrMWxEREVzWW9kWWF6eXlDZ3cwaA?oc=5",
-        "date": "Fri, 06 Nov 2026",
-        "source": "Moomoo"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-11-24 16:18"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 21.6 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率僅 2.16%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
-     "starred": true
-    }
-   ],
-   "score": 79,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-11-24",
-  "market": "美股",
-  "type": "買進候選",
-  "ticker": "DGX",
-  "name": "Quest Diagnostics",
-  "note": "檢核 71/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 264.85 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 71%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近5年平均年成長 3%，成長年份占 67%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近四季獲利年增 12%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近1期季營收年增 10%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近1季獲利年增 27%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：由於醫院面臨成本壓力，促使診斷服務外包成為結構性趨勢，Quest Diagnostics因此能穩健擴展其醫院合作業務。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "由於醫院面臨成本壓力，促使診斷服務外包成為結構性趨勢，Quest Diagnostics因此能穩健擴展其醫院合作業務。",
-      "analysis": "Quest Diagnostics的未來獲利成長主要來自醫療產業的結構性變化。面對Medicare削減等成本壓力，醫院正將診斷服務外包給Quest等專業供應商，這推動了Quest的醫院合作業務擴張。近期營運數據顯示，公司獲利年增率加速至12-27%，印證了此結構性趨勢帶來的成長動能。",
-      "risks": "主要的風險在於Medicare削減政策可能直接影響Quest的服務定價與營收，以及來自同業（如Labcorp）的激烈競爭。",
-      "sources": [
-       {
-        "title": "Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlU0UHhnaG5jVXowZG9LRThIU0djbU95Q2NvQ2pfemR1c0RrNDR0b2R2dG9RaG1CQmo5Q0QzSUU2NkFNWmNsczRrN3Z0bm13b3pDS0M5eVEyWnJOT29xU0psZzlWZzdJdTYtVTJVbTZJX0xmTDdQQnhaTjU5MkotMUtQTFRoVlNTa2hhWTNQN3Z0RWxmUW9NbFhEVjNUZw?oc=5",
-        "date": "Sun, 22 Nov 2026",
-        "source": "Yahoo Finance"
-       },
-       {
-        "title": "Quest Diagnostics raises annual forecast on testing demand - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHpmU282a0dXWXpRRXJYbjNxZEIxSUJ1OFZ4ZldHNk9DUGNjdGNXUkNlUVpWVDEtalZGRk1tUndTWTVWLUFTbzIxTVVDczNURDdLNkJGbl9TRW5meFU4clJjRUl1S3pYeVRSZkFGTS1aeVB6dXQyeHJ5bmZwbmFJR24wOXVZTjRhcTl0WUNVY3VoODVsSDgxN0wzZVJsRGRwOWJCQncxdGhDNzNfT08yN2lqUGh0UVRuWGhGc2RPT1R3STMzZnc?oc=5",
-        "date": "Thu, 23 Jul 2026",
-        "source": "Reuters"
-       },
-       {
-        "title": "Labcorp and Quest Diagnostics expand as hospitals face new pressure - Modern Healthcare",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYnpxTDZ5NGV5WWtGWTdaQ1VRZEczU0NMN0lvcmVQTUpPQWFNREZNaHZHZzhMQ2xHMGFZV09PLTNwVDJUNFFuMXFGMlNKZEFqaFZkTmx4dl9pUFI3R0dnRUFhV3Z6ZnN6a3J3Zm96N2g3SFlJZFpmN0RVa3FqRFFmT28wYkx3b3lrNXFEVWRzU2g?oc=5",
-        "date": "Fri, 11 Sep 2026",
-        "source": "Modern Healthcare"
-       },
-       {
-        "title": "Weekly Recap: Medicare cuts to trim revenue and Co-Lab revenue outlook - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeTU2Nk9DUE5QVENvREJwck1iMm8xbUZWZGhZRUs5bGtnOUNpYlAydVZzV2I5ZDBLZG1hb1NsQTM2ZTdzOGtPWnZ0dmFaOFA0SFUzdnVPcGhyTXNzNi00aEkxTDAwcjNQaUpDLUhVdmZLbnRheElhbEwtS05WYjh0UTBnRGtvYS1NUkR3Q2NKTmJUU1JvVEN5dUNOenprajk5bkprYXNnZTJsNnhrUnM2TVFHRURCd1U3V2ZlUEJyeUpQVHktcXRCQlphMA?oc=5",
-        "date": "Mon, 23 Nov 2026",
-        "source": "TradingView"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlU0UHhnaG5jVXowZG9LRThIU0djbU95Q2NvQ2pfemR1c0RrNDR0b2R2dG9RaG1CQmo5Q0QzSUU2NkFNWmNsczRrN3Z0bm13b3pDS0M5eVEyWnJOT29xU0psZzlWZzdJdTYtVTJVbTZJX0xmTDdQQnhaTjU5MkotMUtQTFRoVlNTa2hhWTNQN3Z0RWxmUW9NbFhEVjNUZw?oc=5",
-        "date": "Sun, 22 Nov 2026",
-        "source": "Yahoo Finance"
-       },
-       {
-        "title": "TE Isaiah Likely on the growth of Malachi Fields - Giants.com",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTlRtMTJCOXRTR2QwRFQtNVVOWFh1TnZmcHpKSUdjTVdPS1g3X1E0eUV5RGlIeWpPaVNORzd4d28waXQ2djN2Qkx6aHJ4MkZIVVdqZDBXdmZGeGdMY1JUMF9BQ0h2VkFHWkp6aWExbW1EVC14Y1RjbHFMQ1Z6elVtZWl4TQ?oc=5",
-        "date": "Thu, 19 Nov 2026",
-        "source": "Giants.com"
-       },
-       {
-        "title": "Quest Diagnostics raises annual forecast on testing demand - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHpmU282a0dXWXpRRXJYbjNxZEIxSUJ1OFZ4ZldHNk9DUGNjdGNXUkNlUVpWVDEtalZGRk1tUndTWTVWLUFTbzIxTVVDczNURDdLNkJGbl9TRW5meFU4clJjRUl1S3pYeVRSZkFGTS1aeVB6dXQyeHJ5bmZwbmFJR24wOXVZTjRhcTl0WUNVY3VoODVsSDgxN0wzZVJsRGRwOWJCQncxdGhDNzNfT08yN2lqUGh0UVRuWGhGc2RPT1R3STMzZnc?oc=5",
-        "date": "Thu, 23 Jul 2026",
-        "source": "Reuters"
-       },
-       {
-        "title": "Quest Diagnostics stock hits all-time high at 263.26 USD - Investing.com",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkh3ZmFXNUQ1TGNTRU1DYXI3Rm1LUnVDX0JvWndlN0pncEhGQWtnb0dtS1YzQ3htOVhPUzVYSmNLSjJFeGJMc2NFSG5FU3c1OUJ4dV9IV1gyNVdwbGF2SE1xRHRPaDU5VlVTZzZCd3ptakF6dURNVGhsSFRDb2lHR01VWDdULW1qcWl1dHEyY20yMHplRVVGWHc2SGRjdG1xNGc4ZjNnTWF5eFZCaWNuUw?oc=5",
-        "date": "Mon, 23 Nov 2026",
-        "source": "Investing.com"
-       },
-       {
-        "title": "Should Labcorp Stock Holders Look At Quest Diagnostics Instead? - Trefis",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSngycUpaZ2hpOVdqa1k2MnEyZXdzTlpRWWtuMWVvdWpQdFExU01kTDU4QkpEZVhoUkdtUXpBRnlFMFU0T0pKWTdhM0ZXRVZld0xnbHloWFFtNzI1bzM2VTZKT0YzWUhjNkUxZnZDLXgtX3c2LUtjdHpheTN0TV9KeEFPMWVaWmk3cFhEb2tJLWFnRm1iVm5OS1FqM1FXc3VNSGlqMXE4Ym1WaHhfRXJ0Ty1sa0ExTnJqV1pTQ2hR?oc=5",
-        "date": "Fri, 13 Nov 2026",
-        "source": "Trefis"
-       },
-       {
-        "title": "Quest Diagnostics Stock Gains 49.3% YTD: What's Behind the Rally? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0kya3ozS0daNW1zbXZKLWN4Y1JIam1CZUY2LVlET2dTd1RHQkhEN08zai03MmoyNzEzVndVREs5RXA3UFFMUDI2VGhKSVVRVDQtdVFnMEhzN01sLTZGdjJUb19jcWNpOEEySm1WNU5BaXFIc2hKUU1KTENfOGwtSFdEY0RYd0R5d0taV2Y1N011QTJ5dTlhVw?oc=5",
-        "date": "Fri, 20 Nov 2026",
-        "source": "Yahoo Finance"
-       },
-       {
-        "title": "Labcorp and Quest Diagnostics expand as hospitals face new pressure - Modern Healthcare",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYnpxTDZ5NGV5WWtGWTdaQ1VRZEczU0NMN0lvcmVQTUpPQWFNREZNaHZHZzhMQ2xHMGFZV09PLTNwVDJUNFFuMXFGMlNKZEFqaFZkTmx4dl9pUFI3R0dnRUFhV3Z6ZnN6a3J3Zm96N2g3SFlJZFpmN0RVa3FqRFFmT28wYkx3b3lrNXFEVWRzU2g?oc=5",
-        "date": "Fri, 11 Sep 2026",
-        "source": "Modern Healthcare"
-       },
-       {
-        "title": "Weekly Recap: Medicare cuts to trim revenue and Co-Lab revenue outlook - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeTU2Nk9DUE5QVENvREJwck1iMm8xbUZWZGhZRUs5bGtnOUNpYlAydVZzV2I5ZDBLZG1hb1NsQTM2ZTdzOGtPWnZ0dmFaOFA0SFUzdnVPcGhyTXNzNi00aEkxTDAwcjNQaUpDLUhVdmZLbnRheElhbEwtS05WYjh0UTBnRGtvYS1NUkR3Q2NKTmJUU1JvVEN5dUNOenprajk5bkprYXNnZTJsNnhrUnM2TVFHRURCd1U3V2ZlUEJyeUpQVHktcXRCQlphMA?oc=5",
-        "date": "Mon, 23 Nov 2026",
-        "source": "TradingView"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-11-24 16:20"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 26.4 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率僅 2.16%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
-     "starred": true
-    }
-   ],
-   "score": 71,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-11-24",
-  "market": "美股",
-  "type": "買進候選",
-  "ticker": "LH",
-  "name": "Labcorp",
-  "note": "檢核 68/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 374.95 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 75%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近4年平均年成長 10%，成長年份占 67%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近四季獲利年增 15%（接近 20% 門檻）",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近1期季營收年增 7%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近1季獲利年增 -3%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：Labcorp有望受惠於醫院面臨成本壓力而將檢測服務外包的產業結構性轉變，進而提升市佔率。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "Labcorp有望受惠於醫院面臨成本壓力而將檢測服務外包的產業結構性轉變，進而提升市佔率。",
-      "analysis": "新聞指出，由於醫院面臨新的成本壓力，Labcorp等大型檢測服務公司正擴大業務，顯示醫療檢測服務外包是一個結構性趨勢。這種產業轉變預計將推動Labcorp的市場份額和整體需求，支持其未來獲利穩健成長。儘管最近一季獲利年增率為負，但公司近期仍上調了全年獲利指引，且近四季獲利年增率接近20%，顯示管理層對未來需求持樂觀態度。因此，其成長動能主要來自於醫療服務模式的結構性變化，而非短期景氣循環。",
-      "risks": "新聞明確指出存在1.25億美元的報銷風險，這可能直接影響公司獲利。儘管有結構性利多，但最近一季獲利年增率為負3%，顯示短期營運仍可能面臨波動，影響獲利成長的穩定性。",
-      "sources": [
-       {
-        "title": "Labcorp’s Lab Growth Surges as $125 Million Reimbursement Risk Looms - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEFpX0dJanpSN19hVHFTaVhBU3c3ZE9jM3M0VzRCdExsaWhQMl9MZ3d6R0Q4UDJSUmFxb3Nka0JBUUV3bGtoV1ZrZFlPeEVsYjNBMWlEQWVwb2VkckI0YW1wUUtXTjdiMGZ0dG90bURRR1poeGlwbFNDYUUxdEhEYndUZTV2bXpxYUVmcGJqc2ZndjZE?oc=5",
-        "date": "Fri, 13 Nov 2026",
-        "source": "Yahoo Finance"
-       },
-       {
-        "title": "Labcorp raises earnings outlook on strong medical testing demand - Modern Healthcare",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOU1WMXl6em9LM2JpZ2hfaE0zQXgxM2NPZTRMalJScGQ0RktramZ4alRSS2NCeFNwRzZGanNPYnhBeDdHSUpkcTNLZzdwN1FYQTY0MUVlUjQwMlRiVjRyRmJ1SWlNdXB1ZVMyVHZ5TTk3eFh3VGo3b2t5NmhVRk1YUmdVMmpEMHd3RFVqV0ZTT3Q?oc=5",
-        "date": "Fri, 31 Jul 2026",
-        "source": "Modern Healthcare"
-       },
-       {
-        "title": "Labcorp and Quest Diagnostics expand as hospitals face new pressure - Modern Healthcare",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYnpxTDZ5NGV5WWtGWTdaQ1VRZEczU0NMN0lvcmVQTUpPQWFNREZNaHZHZzhMQ2xHMGFZV09PLTNwVDJUNFFuMXFGMlNKZEFqaFZkTmx4dl9pUFI3R0dnRUFhV3Z6ZnN6a3J3Zm96N2g3SFlJZFpmN0RVa3FqRFFmT28wYkx3b3lrNXFEVWRzU2g?oc=5",
-        "date": "Fri, 11 Sep 2026",
-        "source": "Modern Healthcare"
-       },
-       {
-        "title": "Labcorp posts higher Q2 earnings on strength of diagnostics, lab services; adjusts full-year guidance - Fierce Biotech",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkt4eTN2Q0llZHJlS21VeUxvUnF0c1BNNzRTYVJLTXFwMFMtbGdYQXBBTUthSUJKeS1nN2NhSnd0TTNWZzNSd0R6eldzQllldUp1NkR4YWtsSEZCRTdZdFBYMURHQ3Z5MWN6ZWN1cGh1OTg0TEE3aUNqSDAzM20xLUtvNmZCLWo2dGFlbF9PbUVRV1g1UHpDcjhwN29lRXlmUGs0bzRtbUR5bW1pR3hSUmVXOTFxc3RpVUZQdGtwSQ?oc=5",
-        "date": "Thu, 30 Jul 2026",
-        "source": "Fierce Biotech"
-       },
-       {
-        "title": "Labcorp Announces 2026 Second Quarter Results; Raises Full Year 2026 Guidance - PR Newswire",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObWdPQWZLcHJmTG93cU1naGROeTlna09oOXNNdmF1NlFtTlNuY0swLTJvZU50bG95cmxGTm9udk1nbTZWS3dHZWNJamNFWFFFM3RRMlI4WndnZzhJaGZVMGtBRVFJZF96QUtDRFdmMXFrMEx6VDA3Tk51eGsxa2JZa2VFRUpZMjFLS2hkbjg0RUdnTTI4QWpjRVQwUU9KNEJPQUJRWm1wc2tjUjJQWVUwV2txeDFOSnMyWGhkWUg3eHN6TEI4RURHazFMNzM?oc=5",
-        "date": "Thu, 30 Jul 2026",
-        "source": "PR Newswire"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "Labcorp posts higher Q2 earnings on strength of diagnostics, lab services; adjusts full-year guidance - Fierce Biotech",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkt4eTN2Q0llZHJlS21VeUxvUnF0c1BNNzRTYVJLTXFwMFMtbGdYQXBBTUthSUJKeS1nN2NhSnd0TTNWZzNSd0R6eldzQllldUp1NkR4YWtsSEZCRTdZdFBYMURHQ3Z5MWN6ZWN1cGh1OTg0TEE3aUNqSDAzM20xLUtvNmZCLWo2dGFlbF9PbUVRV1g1UHpDcjhwN29lRXlmUGs0bzRtbUR5bW1pR3hSUmVXOTFxc3RpVUZQdGtwSQ?oc=5",
-        "date": "Thu, 30 Jul 2026",
-        "source": "Fierce Biotech"
-       },
-       {
-        "title": "Labcorp’s Lab Growth Surges as $125 Million Reimbursement Risk Looms - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEFpX0dJanpSN19hVHFTaVhBU3c3ZE9jM3M0VzRCdExsaWhQMl9MZ3d6R0Q4UDJSUmFxb3Nka0JBUUV3bGtoV1ZrZFlPeEVsYjNBMWlEQWVwb2VkckI0YW1wUUtXTjdiMGZ0dG90bURRR1poeGlwbFNDYUUxdEhEYndUZTV2bXpxYUVmcGJqc2ZndjZE?oc=5",
-        "date": "Fri, 13 Nov 2026",
-        "source": "Yahoo Finance"
-       },
-       {
-        "title": "Labcorp (LH) Q2 2026 Earnings Call Transcript - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVkySi04LVJuZ21YM05SOGxVOWxESF9zakRBeTljUVRBSjlLa0d2eVlBMVlPdDhlamQ4Qm1DbkNTanI2ekxqZElLdklGdWdYLXB5a3dhNW9CV1hSdXI2cW1DNWZBQXE5WUJqQXNXVGpselJ3VjNRRnhTVW1HVW5KeE1RdElRaUhIRlVPYjlBWk8zNXVjcWEtUzdWUVhYVUdiUWZJWA?oc=5",
-        "date": "Thu, 30 Jul 2026",
-        "source": "The Motley Fool"
-       },
-       {
-        "title": "Labcorp raises earnings outlook on strong medical testing demand - Modern Healthcare",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOU1WMXl6em9LM2JpZ2hfaE0zQXgxM2NPZTRMalJScGQ0RktramZ4alRSS2NCeFNwRzZGanNPYnhBeDdHSUpkcTNLZzdwN1FYQTY0MUVlUjQwMlRiVjRyRmJ1SWlNdXB1ZVMyVHZ5TTk3eFh3VGo3b2t5NmhVRk1YUmdVMmpEMHd3RFVqV0ZTT3Q?oc=5",
-        "date": "Fri, 31 Jul 2026",
-        "source": "Modern Healthcare"
-       },
-       {
-        "title": "Labcorp Announces 2026 Second Quarter Results; Raises Full Year 2026 Guidance - PR Newswire",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObWdPQWZLcHJmTG93cU1naGROeTlna09oOXNNdmF1NlFtTlNuY0swLTJvZU50bG95cmxGTm9udk1nbTZWS3dHZWNJamNFWFFFM3RRMlI4WndnZzhJaGZVMGtBRVFJZF96QUtDRFdmMXFrMEx6VDA3Tk51eGsxa2JZa2VFRUpZMjFLS2hkbjg0RUdnTTI4QWpjRVQwUU9KNEJPQUJRWm1wc2tjUjJQWVUwV2txeDFOSnMyWGhkWUg3eHN6TEI4RURHazFMNzM?oc=5",
-        "date": "Thu, 30 Jul 2026",
-        "source": "PR Newswire"
-       },
-       {
-        "title": "Labcorp: Q3 Earnings Snapshot - KTVB",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODhVSTlVa2JRNUt1T2FfRWVUMExzSThrM0lJdzVUUy1Xc004dVQxVjgxVjNYNTFIMkZpOWVMZ0pQbTI3Y0dvb0p0TE9SUkYtem0yWkdtd1M1aWZNX2tNcVkwc3h1MlVNSUU5T1BsOGZVVFN3ZnhaX0pVc2FRUDZzXzltUXlqVlBLemd0YUdVMHRvSmJaaGFrZFROakVhc0dsNHNmT2VDd1k4REJ5Q0J6ZjBiYk9pNzQ1LWVfN1R1X21PSU5k?oc=5",
-        "date": "Wed, 28 Oct 2026",
-        "source": "KTVB"
-       },
-       {
-        "title": "Is Now the Right Time to Hold Labcorp Stock in Your Portfolio? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRi1PNWNfdFQ2VURFb2FqdUpGbmdUMC04S2pBaFRZc0lqQV9WWEM4cDc1WDNZNWhiZnptbTlrcFo1cDBKRWY1cWRZM1dJRjN5M0NxUnpLQjQ1OU4wZTEwdVJJOGRuVE5uWXduVkx0djYzdWxpa3UxM1VGRjZGNXQ5Rnh1RDZIVDQwRkkzbTVTYU5pUQ?oc=5",
-        "date": "Tue, 10 Nov 2026",
-        "source": "Yahoo Finance"
-       },
-       {
-        "title": "Labcorp and Quest Diagnostics expand as hospitals face new pressure - Modern Healthcare",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYnpxTDZ5NGV5WWtGWTdaQ1VRZEczU0NMN0lvcmVQTUpPQWFNREZNaHZHZzhMQ2xHMGFZV09PLTNwVDJUNFFuMXFGMlNKZEFqaFZkTmx4dl9pUFI3R0dnRUFhV3Z6ZnN6a3J3Zm96N2g3SFlJZFpmN0RVa3FqRFFmT28wYkx3b3lrNXFEVWRzU2g?oc=5",
-        "date": "Fri, 11 Sep 2026",
-        "source": "Modern Healthcare"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-11-24 16:21"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 30.7 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率僅 2.16%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
-     "starred": true
-    }
-   ],
-   "score": 68,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-11-24",
-  "market": "美股",
-  "type": "買進候選",
   "ticker": "WM",
   "name": "Waste Management",
   "note": "檢核 64/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
@@ -12857,5 +12168,343 @@
   "ticker": "CBOE",
   "name": "Cboe Global Markets",
   "note": "雙策略檢核通過：剛黃金交叉，距3年高 96.69%"
+ },
+ {
+  "date": "2026-12-02",
+  "market": "台股",
+  "type": "買進候選",
+  "ticker": "8415.TWO",
+  "name": "大國鋼",
+  "note": "檢核 93/100，強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 49.7 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 86%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近9年平均年成長 39%，成長年份占 62%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近四季獲利年增 73%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近3期季營收年增 13%、25%、40%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近3季獲利年增 44%、132%、55%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）：美國市占持續擴大，推動未來獲利穩健成長。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": "美國市占持續擴大，推動未來獲利穩健成長。",
+      "analysis": "根據新聞證據顯示，大國鋼近期營收與獲利表現強勁，且近三期季營收與獲利均呈顯著年增。其成長核心來自於美國市場市占率的持續擴大，符合結構性變化的標準。此成長動力並非單純依賴景氣循環發言，而是具體可用一句話說清楚的市占提升邏輯。因此，依據《大漲的訊號》檢核表第⑦項標準，本案判定為合格。",
+      "risks": "美國市場競爭加劇及關稅或貿易政策變動的風險。",
+      "sources": [
+       {
+        "title": "營收速報 - 大國鋼(8415)10月營收30.49億元年增率高達43.83％ - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DMzQ4Y1RMajVFazRyR0xoWW9ncUVRcmZkSDVZRUd6M28wenBYUHhxNW1LYXJyS0NDalY3TUZ0OGhqU28ybjVsVnJWRzRTZGc?oc=5",
+        "date": "Fri, 06 Nov 2026",
+        "source": "鉅亨網"
+       },
+       {
+        "title": "飆股幕後》美國市占持續擴大 大國鋼本月最高漲21% - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52ZVAzMVEwRTdBZUprLVdodVo3REgyRm5ZcFlCaVpsSjliVno4Skpwb0FzaUNYWWVXNm9pYnQ0RnBJSFowUHcyeGlQb3kyV0xMR3RBaWFB0gFbQVVfeXFMT2hDU2NTRW9WVEkzZXlPNmRLNzdldTA5cXJsSnNKTnpRQWQ1ZDBkRjdQeEJhdVIzaTYtZnJTRnc2UHIwVG0zcGdmMzRPR3E0Y211Umk1V3BHUjMtaw?oc=5",
+        "date": "Sat, 21 Nov 2026",
+        "source": "自由財經"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "【11:20 即時新聞】大國鋼(8415)盤中走強，延續主力與法人買盤關注 - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3N1b252N3ZwS0Y2NXNCRTFVSFlSMi1xZ1FYRi1lYko0UmFoX2dHTF9BZ1Etc0phRzZkZlBSUUxqUmJUaDUzMEFBT2o4MU1jR0xyZUtiUmQ0UER6MklMaWlubURzQXlONHlmVkIzMHhRQjM0eEp2elFPQUQtTXl1SmJYd2g4NkVQdnZNcHB3?oc=5",
+        "date": "Wed, 02 Dec 2026",
+        "source": "CMoney投資網誌"
+       },
+       {
+        "title": "大國鋼表現佳 2027年營收大增不是夢！ - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONFFmeFB4ejVRS3NKUVBDeGQ5ejBJSnZ5VDhHdjlUMFpYSUVMV2xtSFZZNXNZMU5ySW54SHE5VHVzby1jaHAzYUEybkhlTkk4WUlXcThzaGFkY21mN1pJeTZCTzVOZDM2TnVUcW5MX1laWmlCaXBJRmE0ZmVsY291QUYzX05JMnBBNHYwMEM1VjgyNm5Cajl4QWdjVXBkRVRoSDJJNldXSkdZSkxORXR2YXRhbktNZkJfRG00OEszYUFwVEhzQ0xSVTFINWlpYVV5SEhtcUcxZGpWOUpBNkpaTUFxRGlmOGd2TllxNGt3ZnE0VVFYWkg4R1lGcGhTNERlNWVibGtTeXI5UQ?oc=5",
+        "date": "Tue, 24 Nov 2026",
+        "source": "Yahoo股市"
+       },
+       {
+        "title": "大國鋼 2026-11-18 法說會 - BigGo 財經",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWVYeUw0bXN2eEtzb2NCZmZQZ3pGWjE2MTk0OEhMSDd6RDV2VlhGWVVoT2oxQ0pYa084N2ZUdmxhZ09Qa1lFaXJOUktWZE1pNVA5dFNOVDJLcTRDU1FULTUzX2ZTd3dabzNuTkZ2MjJkQVZseDlSM19GSmhDQVRJU1VNT0c?oc=5",
+        "date": "Wed, 18 Nov 2026",
+        "source": "BigGo 財經"
+       },
+       {
+        "title": "營收速報 - 大國鋼(8415)7月營收26.66億元年增率高達36.76％｜新聞快訊｜豐雲學堂 - 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QeHBZeUwxWkhzSFNxRGRvNnpsZmJyNDJvR2l5bXhhQ3I4TWJVam1xT1QtUUc1M0xhRVVvd0lRekZUY1I0bm5GZ1lCbkF1VWJnd3FlZE56a3h5cWdzcE1kaXZvYWFHUUE4cFNDVVhsaWY1amp5aXc?oc=5",
+        "date": "Thu, 06 Aug 2026",
+        "source": "永豐金證券"
+       },
+       {
+        "title": "熱門股－大國鋼 明年獲利可期 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzWEQxZjB5Y192Q3pwQV9zeFpvSHJCS3hSOGFJV0s3SFIyT1E4TENTbVZxaXZhSjM3dmljUXUxbWp1WXNaS0dyS21CQ0k5Vnp6VUhQN0VjZV9kbWdnSDJYYTdxamx0Qm4tMUZj?oc=5",
+        "date": "Fri, 20 Nov 2026",
+        "source": "中時新聞網"
+       },
+       {
+        "title": "大成鋼、大國鋼飽賺樂看明年- 日報 - 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VS0VvelF5RGUxVHpKRG9lQXFwcDNYNEpMNlNxSWRJT01MZTd6VUx5WW1oSFlzM1NscmZVNnZTWkJtWjdLSXVNQ3BXVmM2b3BlS2gxZ3ZLT0UxR2pPNGJB?oc=5",
+        "date": "Wed, 18 Nov 2026",
+        "source": "工商時報"
+       },
+       {
+        "title": "營收速報 - 大國鋼(8415)10月營收30.49億元年增率高達43.83％ - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DMzQ4Y1RMajVFazRyR0xoWW9ncUVRcmZkSDVZRUd6M28wenBYUHhxNW1LYXJyS0NDalY3TUZ0OGhqU28ybjVsVnJWRzRTZGc?oc=5",
+        "date": "Fri, 06 Nov 2026",
+        "source": "鉅亨網"
+       },
+       {
+        "title": "飆股幕後》美國市占持續擴大 大國鋼本月最高漲21% - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52ZVAzMVEwRTdBZUprLVdodVo3REgyRm5ZcFlCaVpsSjliVno4Skpwb0FzaUNYWWVXNm9pYnQ0RnBJSFowUHcyeGlQb3kyV0xMR3RBaWFB0gFbQVVfeXFMT2hDU2NTRW9WVEkzZXlPNmRLNzdldTA5cXJsSnNKTnpRQWQ1ZDBkRjdQeEJhdVIzaTYtZnJTRnc2UHIwVG0zcGdmMzRPR3E0Y211Umk1V3BHUjMtaw?oc=5",
+        "date": "Sat, 21 Nov 2026",
+        "source": "自由財經"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-02 06:08"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 10.7 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 0.32%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 31 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 93,
+   "verdict": "強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "market": "台股",
+  "type": "買進候選",
+  "ticker": "6199.TWO",
+  "name": "天品",
+  "note": "檢核 82/100，強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 175 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 66%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "近9年平均年成長 37%，成長年份占 43%（成長不夠穩定）",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近四季獲利年增 2277%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近3期季營收年增 1172%、558%、193%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "近3季獲利年增 -185%、45%、1016%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）：天品的未來成長來自伺服器液冷清洗業務之新產能開出與能見度提升的結構性轉變。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": "天品的未來成長來自伺服器液冷清洗業務之新產能開出與能見度提升的結構性轉變。",
+      "analysis": "根據新聞證據，天品過去以殯葬服務為主，但近期營運爆發主要來自伺服器液冷清洗業務的助攻。新聞明確指出該業務產能開出、稼動率衝高，且訂單能見度延續至第四季，推升營收與EPS大幅成長。此成長動力源自切入AI伺服器供應鏈的業務轉型，符合結構性變化的標準。雖然其過去歷史成長穩定度數據欠佳，但近期有明確的新業務動能支撐，故給予合格評等。",
+      "risks": "1. 新業務佔整體營收比重與獲利持續性尚待長期觀察。\n2. AI伺服器液冷技術若有變革或競爭加劇可能影響毛利率。",
+      "sources": [
+       {
+        "title": "天品營收／8月8,294萬元創單月新高 新產能開出、稼動率衝高 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHSzlfUzFvOTRzbjNfQ2lYdEtSYk5GX2tOOGxKOXFXeTd6TWllX3dMa0lFWUljeDVTWGlfVHpycFpYSkdFVU1fNnd1SEpWS2VvUVV1ZUZQX3FjUUnSAWBBVV95cUxPczB2eUF2aGloSlYzRkFVVDQ0UHd2QWtldnZGMUEwdXRBNXRZZjVIakIyMzRlcUF5b1NTcW9ydHlDVGVHWnNuaV92R0tjcFFPTXgzdE0zRWx4Q0VQVnl1bFI?oc=5",
+        "date": "Fri, 11 Sep 2026",
+        "source": "經濟日報"
+       },
+       {
+        "title": "【即時新聞】最新天品財報出爐，資產活化與液冷助攻EPS達9.53元飆增1091%！ - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFlMekNvTzgxaThiWnZOR0U4dGtXR2hCQ0ZfSWU2Zi10TzVjQ1p4VUNOQm00dU5zZFZtSmFtR1M0V3l1VDJvcndOZnoya2wwUEZtTllOSS0tWmlwMktsWUxIZmVrWDVxb1pkUU9iSkZ5dW5rejhRV094V3dKOWViLXFwM3N6WC1LVHBjMEQ2Zm0?oc=5",
+        "date": "Thu, 12 Nov 2026",
+        "source": "CMoney投資網誌"
+       },
+       {
+        "title": "天品7月營收雙增；伺服器液冷清洗能見度達Q4 - MoneyDJ",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDJ1NlM5cS1KZ1hlMTlVQU1vdkRDLURMZ1kxQ2NJQ1dwb0JsM0p0MU41WGctNk9ycDd2dnNISTRqZTlabTV4aDJySTQtZzlpT2E0UmpMTkxBbkJlQ1poMnc5NTZrTUZJLTRGbDlsVUZ0QmxVaTF0cVBnZThoWXJkanBSdmtOeExlSG1WVHZfUUJMUQ?oc=5",
+        "date": "Tue, 11 Aug 2026",
+        "source": "MoneyDJ"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "營收速報 - 天品(6199)10月營收9,218萬元年增率高達143.5％｜新聞快訊｜豐雲學堂 - 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WY0oya19CS01mUkxtOUVPeXpPZHBvZ1QtWkVlbG1nOUZrUklZTG1uMzZzbWtDcURKSkFUekVGNW1tQ0RLUmtfUWx5N3h0bWpJcE5rNEFwMnRfdTI5N0Zac1Y1R1lGV0R6cXBtNTBkWG9mcDhydlE?oc=5",
+        "date": "Tue, 10 Nov 2026",
+        "source": "永豐金證券"
+       },
+       {
+        "title": "天品營收／8月8,294萬元創單月新高 新產能開出、稼動率衝高 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHSzlfUzFvOTRzbjNfQ2lYdEtSYk5GX2tOOGxKOXFXeTd6TWllX3dMa0lFWUljeDVTWGlfVHpycFpYSkdFVU1fNnd1SEpWS2VvUVV1ZUZQX3FjUUnSAWBBVV95cUxPczB2eUF2aGloSlYzRkFVVDQ0UHd2QWtldnZGMUEwdXRBNXRZZjVIakIyMzRlcUF5b1NTcW9ydHlDVGVHWnNuaV92R0tjcFFPTXgzdE0zRWx4Q0VQVnl1bFI?oc=5",
+        "date": "Fri, 11 Sep 2026",
+        "source": "經濟日報"
+       },
+       {
+        "title": "【即時新聞】最新天品財報出爐，資產活化與液冷助攻EPS達9.53元飆增1091%！ - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFlMekNvTzgxaThiWnZOR0U4dGtXR2hCQ0ZfSWU2Zi10TzVjQ1p4VUNOQm00dU5zZFZtSmFtR1M0V3l1VDJvcndOZnoya2wwUEZtTllOSS0tWmlwMktsWUxIZmVrWDVxb1pkUU9iSkZ5dW5rejhRV094V3dKOWViLXFwM3N6WC1LVHBjMEQ2Zm0?oc=5",
+        "date": "Thu, 12 Nov 2026",
+        "source": "CMoney投資網誌"
+       },
+       {
+        "title": "天品7月營收雙增；伺服器液冷清洗能見度達Q4 - MoneyDJ",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDJ1NlM5cS1KZ1hlMTlVQU1vdkRDLURMZ1kxQ2NJQ1dwb0JsM0p0MU41WGctNk9ycDd2dnNISTRqZTlabTV4aDJySTQtZzlpT2E0UmpMTkxBbkJlQ1poMnc5NTZrTUZJLTRGbDlsVUZ0QmxVaTF0cVBnZThoWXJkanBSdmtOeExlSG1WVHZfUUJMUQ?oc=5",
+        "date": "Tue, 11 Aug 2026",
+        "source": "MoneyDJ"
+       },
+       {
+        "title": "AI伺服器清洗添動能 天品去年Q4獲利季增近3成 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOSWpUOXpXOTV5ZXVtSEJxQ0p3ZEpvSHlHQmszcENwUFVEVmpRUl9hM2V5SmZ2S1U3djliNlJoaUlMc3pfMFlYNnI5eFZXalB4MHJRMUVkaHl0MXcyVGY0cFdlX1ZqbVc0ZWR6T000RUE4bnlaSFBqVnNsWl91U09vXzhpMEdpWkdCQUlpSjV1d0hvS19zNWQ2OTUyN2VuUVV6dDVvTGtSUjE0cHZ2U3VyRWxrYkpUMjZodG5GbkQ4Z1hubWgzbjlzOEZxOU5LbnhLWmxCTFhCMjgtUnhUN3l5b290UUlaeTVINjZPUW1SRWNnMEFpT0ZMQ3FGYmtrUjROSVRQNlg0UnZZTkRXdFVJenl6Smo4TFN3emZKa2tDWndaam5ZYkp5R1E1STZoUnNTN2EyLW15aEJBTWM?oc=5",
+        "date": "Wed, 04 Mar 2026",
+        "source": "Yahoo股市"
+       },
+       {
+        "title": "天品財報／第3季EPS 9.53元、年增1091.25% 資產活化＋AI 液冷助攻 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYcVpycjVkRGZfa3dMMVpmUHIzNTZoMGx2dTI5a2RPUXlYQjVPTmh4eDRCX094aXFXSW1qZnliRkE1aS12bzRqTDAzSzZ5aUI5ckhLUE5Ga3h5Y03SAWBBVV95cUxOcFBMN0h2dHFyd0RuRy1kUUluR0UyYlZ1VktWMVRfNFNJbklEV1JXMTZsV3FmZkFNQnRmRDY1TDQySnZZT3hSQTlrbzNNUW40d1NaeTUwRW1QRmNnZWdhdDY?oc=5",
+        "date": "Thu, 12 Nov 2026",
+        "source": "經濟日報"
+       },
+       {
+        "title": "(6199) 天品聯合企業法說會 2026/04、天品財報、天品展望、天品財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SMS0xME5nZnIxRUN4RWFLcFdselNtdk5nSFdONUZPRVZibFQzVDhLUzZ0LU5wb3dXQjRkWWtfa2JVRGxUNHJkVGhlVlZydkJ6UVpOZEhhS3BPSWtOWFHSAWNBVV95cUxOYW1tbGRoUVVMN3lhaDBrRFRQd3dMckU2d1hBcWdjZmVCYnhscEI4dnNUSUNGZUNpaTQ1NDJVRVBOU1dVNG55Z3JvdFlwNWVhMmk0dWlhWjlMZmhlLVlHeU42ZWM?oc=5",
+        "date": "Thu, 16 Apr 2026",
+        "source": "vocus.cc"
+       },
+       {
+        "title": "營收速報 - 天品(6199)9月營收8,573萬元年增率高達146.61％｜新聞快訊｜豐雲學堂 - 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HaFJOcnB6N25ITDk0T0pVMldCd3ZyMFF2Q0RvMTg5MWRpeGZrTEZYVjBPZGxFVGxab3Zib0p1RTA3Mmt3ZGhFN1lFVUFqZHpjSEgzbXVMcHJ0T2YtY3l3dWxEVTF0QVhUdE1RZmZwbS01akk0QVE?oc=5",
+        "date": "Mon, 12 Oct 2026",
+        "source": "永豐金證券"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-02 06:09"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 15.3 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 0.32%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 31 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 82,
+   "verdict": "強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "market": "台股",
+  "type": "箱型訊號",
+  "ticker": "1730.TW",
+  "name": "花仙子",
+  "note": "準備交叉向上，距3年收盤高 95.76%（K 44.43／D 45.96）"
+ },
+ {
+  "date": "2026-12-02",
+  "market": "台股",
+  "type": "箱型訊號",
+  "ticker": "9925.TW",
+  "name": "新保",
+  "note": "準備交叉向上，距3年收盤高 95.41%（K 65.49／D 66.65）"
  }
 ]
