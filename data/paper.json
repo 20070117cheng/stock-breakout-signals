@@ -2377,7 +2377,7 @@
  },
  "us": {
   "start_capital": 30000,
-  "cash": 23994.786594286954,
+  "cash": 22881.323444881415,
   "positions": [
    {
     "ticker": "NDAQ",
@@ -2385,7 +2385,7 @@
     "shares": 12.6618,
     "buy_price": 105.0,
     "buy_date": "2026-10-27",
-    "last_price": 111.51799774169922,
+    "last_price": 113.06500244140625,
     "signal_date": "2026-10-26",
     "status": "HOLD",
     "status_note": ""
@@ -2396,22 +2396,24 @@
     "shares": 7.6295,
     "buy_price": 374.7300109863281,
     "buy_date": "2026-11-12",
-    "last_price": 364.6549987792969,
+    "last_price": 372.4599914550781,
     "signal_date": "2026-11-11",
+    "status": "HOLD",
+    "status_note": ""
+   },
+   {
+    "ticker": "DIS",
+    "name": "Walt Disney Company (The)",
+    "shares": 8.5183,
+    "buy_price": 130.71499633789062,
+    "buy_date": "2026-12-02",
+    "last_price": 130.40499877929688,
+    "signal_date": "2026-12-01",
     "status": "HOLD",
     "status_note": ""
    }
   ],
-  "pending_buys": [
-   {
-    "ticker": "DIS",
-    "name": "Walt Disney Company (The)",
-    "light": "yellow",
-    "score": 79,
-    "signal_date": "2026-12-01",
-    "signal_close": 131.3
-   }
-  ],
+  "pending_buys": [],
   "pending_sells": [],
   "trades": [
    {
@@ -3425,6 +3427,17 @@
     "amount": 1037.62,
     "pnl_pct": -0.08194029983372775,
     "reason": "停損：現價 32.04 低於買價 36.49 達 12.2%（門檻 8%），立即賣出"
+   },
+   {
+    "date": "2026-12-02",
+    "action": "BUY",
+    "ticker": "DIS",
+    "name": "Walt Disney Company (The)",
+    "price": 130.71499633789062,
+    "shares": 8.5183,
+    "amount": 1113.46,
+    "signal_date": "2026-12-01",
+    "reason": "買進訊號（黃燈基準 × 檢核79分 → 部位 4.0%，訊號日 2026-12-01）"
    }
   ],
   "equity_history": [
@@ -4095,6 +4108,10 @@
    {
     "date": "2026-12-01",
     "equity": 28188.94
+   },
+   {
+    "date": "2026-12-02",
+    "equity": 28265.44
    }
   ]
  }
