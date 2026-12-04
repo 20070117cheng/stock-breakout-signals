@@ -2401,7 +2401,7 @@
     "shares": 12.6618,
     "buy_price": 105.0,
     "buy_date": "2026-10-27",
-    "last_price": 111.58000183105469,
+    "last_price": 111.23999786376953,
     "signal_date": "2026-10-26",
     "status": "HOLD",
     "status_note": ""
@@ -2412,7 +2412,7 @@
     "shares": 7.6295,
     "buy_price": 374.7300109863281,
     "buy_date": "2026-11-12",
-    "last_price": 369.7300109863281,
+    "last_price": 371.25,
     "signal_date": "2026-11-11",
     "status": "HOLD",
     "status_note": ""
@@ -2423,13 +2423,22 @@
     "shares": 8.5183,
     "buy_price": 130.71499633789062,
     "buy_date": "2026-12-02",
-    "last_price": 129.9499969482422,
+    "last_price": 130.02999877929688,
     "signal_date": "2026-12-01",
     "status": "HOLD",
     "status_note": ""
    }
   ],
-  "pending_buys": [],
+  "pending_buys": [
+   {
+    "ticker": "GEN",
+    "name": "Gen Digital",
+    "light": "yellow",
+    "score": 92,
+    "signal_date": "2026-12-04",
+    "signal_close": 32.27
+   }
+  ],
   "pending_sells": [],
   "trades": [
    {
@@ -4140,6 +4149,10 @@
    {
     "date": "2026-12-03",
     "equity": 28221.94
+   },
+   {
+    "date": "2026-12-04",
+    "equity": 28229.91
    }
   ]
  }
