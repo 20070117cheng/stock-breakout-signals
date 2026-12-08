@@ -1,7 +1,7 @@
 {
  "tw": {
   "start_capital": 1000000,
-  "cash": 694866.7604275628,
+  "cash": 734563.8681170108,
   "positions": [
    {
     "ticker": "6782.TW",
@@ -9,7 +9,7 @@
     "shares": 196.2733,
     "buy_price": 271.0,
     "buy_date": "2026-10-23",
-    "last_price": 315.5,
+    "last_price": 328.5,
     "signal_date": "2026-10-22",
     "status": "HOLD",
     "status_note": ""
@@ -20,7 +20,7 @@
     "shares": 612.4464,
     "buy_price": 85.0999984741211,
     "buy_date": "2026-10-27",
-    "last_price": 206.0,
+    "last_price": 202.0,
     "signal_date": "2026-10-28",
     "status": "HOLD",
     "status_note": ""
@@ -42,7 +42,7 @@
     "shares": 826.737,
     "buy_price": 56.5,
     "buy_date": "2026-11-06",
-    "last_price": 60.5,
+    "last_price": 60.599998474121094,
     "signal_date": "2026-11-04",
     "status": "HOLD",
     "status_note": ""
@@ -53,7 +53,7 @@
     "shares": 218.1288,
     "buy_price": 192.5,
     "buy_date": "2026-11-10",
-    "last_price": 210.0,
+    "last_price": 207.5,
     "signal_date": "2026-11-11",
     "status": "HOLD",
     "status_note": ""
@@ -64,7 +64,7 @@
     "shares": 272.8071,
     "buy_price": 169.5,
     "buy_date": "2026-11-16",
-    "last_price": 176.5,
+    "last_price": 178.0,
     "signal_date": "2026-11-13",
     "status": "HOLD",
     "status_note": ""
@@ -75,30 +75,14 @@
     "shares": 1414.3299,
     "buy_price": 37.70000076293945,
     "buy_date": "2026-11-16",
-    "last_price": 48.20000076293945,
+    "last_price": 48.45000076293945,
     "signal_date": "2026-11-17",
     "status": "HOLD",
     "status_note": ""
-   },
-   {
-    "ticker": "2355.TW",
-    "name": "敬鵬",
-    "shares": 589.8454,
-    "buy_price": 74.19999694824219,
-    "buy_date": "2026-12-02",
-    "last_price": 67.0,
-    "signal_date": "2026-12-01",
-    "status": "SELL_NOW",
-    "status_note": "已排明日開盤賣出。停損：現價 67 低於買價 74.2 達 9.7%（門檻 8%），立即賣出"
    }
   ],
   "pending_buys": [],
-  "pending_sells": [
-   {
-    "ticker": "2355.TW",
-    "reason": "停損：現價 67 低於買價 74.2 達 9.7%（門檻 8%），立即賣出"
-   }
-  ],
+  "pending_sells": [],
   "trades": [
    {
     "date": "2026-07-06",
@@ -1583,6 +1567,17 @@
     "amount": 43828.89,
     "signal_date": "2026-12-01",
     "reason": "買進訊號（黃燈基準 × 檢核75分 → 部位 3.8%，訊號日 2026-12-01）"
+   },
+   {
+    "date": "2026-12-08",
+    "action": "SELL",
+    "ticker": "2355.TW",
+    "name": "敬鵬",
+    "price": 67.5999984741211,
+    "shares": 589.8454,
+    "amount": 39697.11,
+    "pnl_pct": -0.08894877015594604,
+    "reason": "停損：現價 67 低於買價 74.2 達 9.7%（門檻 8%），立即賣出"
    }
   ],
   "equity_history": [
@@ -2401,6 +2396,10 @@
    {
     "date": "2026-12-07",
     "equity": 1183371.42
+   },
+   {
+    "date": "2026-12-08",
+    "equity": 1183950.79
    }
   ]
  },
