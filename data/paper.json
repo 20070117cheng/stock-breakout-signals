@@ -1,7 +1,7 @@
 {
  "tw": {
   "start_capital": 1000000,
-  "cash": 734563.8681170108,
+  "cash": 689792.7072228995,
   "positions": [
    {
     "ticker": "6782.TW",
@@ -9,7 +9,7 @@
     "shares": 196.2733,
     "buy_price": 271.0,
     "buy_date": "2026-10-23",
-    "last_price": 347.0,
+    "last_price": 340.0,
     "signal_date": "2026-10-22",
     "status": "HOLD",
     "status_note": ""
@@ -20,7 +20,7 @@
     "shares": 612.4464,
     "buy_price": 85.0999984741211,
     "buy_date": "2026-10-27",
-    "last_price": 192.0,
+    "last_price": 182.0,
     "signal_date": "2026-10-28",
     "status": "HOLD",
     "status_note": ""
@@ -42,7 +42,7 @@
     "shares": 826.737,
     "buy_price": 56.5,
     "buy_date": "2026-11-06",
-    "last_price": 61.900001525878906,
+    "last_price": 61.099998474121094,
     "signal_date": "2026-11-04",
     "status": "HOLD",
     "status_note": ""
@@ -53,7 +53,7 @@
     "shares": 218.1288,
     "buy_price": 192.5,
     "buy_date": "2026-11-10",
-    "last_price": 231.0,
+    "last_price": 204.0,
     "signal_date": "2026-11-11",
     "status": "HOLD",
     "status_note": ""
@@ -75,22 +75,24 @@
     "shares": 1414.3299,
     "buy_price": 37.70000076293945,
     "buy_date": "2026-11-16",
-    "last_price": 50.20000076293945,
+    "last_price": 49.95000076293945,
     "signal_date": "2026-11-17",
+    "status": "HOLD",
+    "status_note": ""
+   },
+   {
+    "ticker": "1232.TW",
+    "name": "大統益",
+    "shares": 259.1736,
+    "buy_price": 172.5,
+    "buy_date": "2026-12-11",
+    "last_price": 175.5,
+    "signal_date": "2026-12-10",
     "status": "HOLD",
     "status_note": ""
    }
   ],
-  "pending_buys": [
-   {
-    "ticker": "1232.TW",
-    "name": "大統益",
-    "light": "yellow",
-    "score": 75,
-    "signal_date": "2026-12-10",
-    "signal_close": 172.0
-   }
-  ],
+  "pending_buys": [],
   "pending_sells": [],
   "trades": [
    {
@@ -1587,6 +1589,17 @@
     "amount": 39697.11,
     "pnl_pct": -0.08894877015594604,
     "reason": "停損：現價 67 低於買價 74.2 達 9.7%（門檻 8%），立即賣出"
+   },
+   {
+    "date": "2026-12-11",
+    "action": "BUY",
+    "ticker": "1232.TW",
+    "name": "大統益",
+    "price": 172.5,
+    "shares": 259.1736,
+    "amount": 44771.16,
+    "signal_date": "2026-12-10",
+    "reason": "買進訊號（黃燈基準 × 檢核75分 → 部位 3.8%，訊號日 2026-12-10）"
    }
   ],
   "equity_history": [
@@ -2425,6 +2438,10 @@
    {
     "date": "2026-12-10",
     "equity": 1192198.74
+   },
+   {
+    "date": "2026-12-11",
+    "equity": 1178509.72
    }
   ]
  },
