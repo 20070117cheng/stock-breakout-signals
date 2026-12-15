@@ -2504,7 +2504,7 @@
  },
  "us": {
   "start_capital": 30000,
-  "cash": 20407.912415207087,
+  "cash": 21485.052592129694,
   "positions": [
    {
     "ticker": "NDAQ",
@@ -2512,7 +2512,7 @@
     "shares": 12.6618,
     "buy_price": 105.0,
     "buy_date": "2026-10-27",
-    "last_price": 109.37000274658203,
+    "last_price": 109.51000213623047,
     "signal_date": "2026-10-26",
     "status": "HOLD",
     "status_note": ""
@@ -2523,7 +2523,7 @@
     "shares": 7.6295,
     "buy_price": 374.7300109863281,
     "buy_date": "2026-11-12",
-    "last_price": 367.3599853515625,
+    "last_price": 368.5199890136719,
     "signal_date": "2026-11-11",
     "status": "HOLD",
     "status_note": ""
@@ -2534,7 +2534,7 @@
     "shares": 8.5183,
     "buy_price": 130.71499633789062,
     "buy_date": "2026-12-02",
-    "last_price": 132.2100067138672,
+    "last_price": 131.09500122070312,
     "signal_date": "2026-12-01",
     "status": "HOLD",
     "status_note": ""
@@ -2545,30 +2545,14 @@
     "shares": 39.4728,
     "buy_price": 32.89799880981445,
     "buy_date": "2026-12-07",
-    "last_price": 31.0,
+    "last_price": 30.46500015258789,
     "signal_date": "2026-12-04",
     "status": "HOLD",
     "status_note": ""
-   },
-   {
-    "ticker": "SN",
-    "name": "SharkNinja",
-    "shares": 4.4652,
-    "buy_price": 263.1099853515625,
-    "buy_date": "2026-12-08",
-    "last_price": 239.25999450683594,
-    "signal_date": "2026-12-07",
-    "status": "SELL_NOW",
-    "status_note": "已排明日開盤賣出。停損：現價 239.26 低於買價 263.11 達 9.1%（門檻 8%），立即賣出"
    }
   ],
   "pending_buys": [],
-  "pending_sells": [
-   {
-    "ticker": "SN",
-    "reason": "停損：現價 239.26 低於買價 263.11 達 9.1%（門檻 8%），立即賣出"
-   }
-  ],
+  "pending_sells": [],
   "trades": [
    {
     "date": "2026-07-06",
@@ -3614,6 +3598,17 @@
     "amount": 1174.84,
     "signal_date": "2026-12-07",
     "reason": "買進訊號（黃燈基準 × 檢核83分 → 部位 4.2%，訊號日 2026-12-07）"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "SELL",
+    "ticker": "SN",
+    "name": "SharkNinja",
+    "price": 241.22999572753906,
+    "shares": 4.4652,
+    "amount": 1077.14,
+    "pnl_pct": -0.08315910015649086,
+    "reason": "停損：現價 239.26 低於買價 263.11 達 9.1%（門檻 8%），立即賣出"
    }
   ],
   "equity_history": [
@@ -4328,6 +4323,10 @@
    {
     "date": "2026-12-14",
     "equity": 28013.71
+   },
+   {
+    "date": "2026-12-15",
+    "equity": 28002.52
    }
   ]
  }
