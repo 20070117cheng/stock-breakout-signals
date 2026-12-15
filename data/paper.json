@@ -1,7 +1,7 @@
 {
  "tw": {
   "start_capital": 1000000,
-  "cash": 689792.7072228995,
+  "cash": 597056.4968595842,
   "positions": [
    {
     "ticker": "6782.TW",
@@ -9,7 +9,7 @@
     "shares": 196.2733,
     "buy_price": 271.0,
     "buy_date": "2026-10-23",
-    "last_price": 343.0,
+    "last_price": 327.5,
     "signal_date": "2026-10-22",
     "status": "HOLD",
     "status_note": ""
@@ -20,7 +20,7 @@
     "shares": 612.4464,
     "buy_price": 85.0999984741211,
     "buy_date": "2026-10-27",
-    "last_price": 174.0,
+    "last_price": 191.0,
     "signal_date": "2026-10-28",
     "status": "HOLD",
     "status_note": ""
@@ -42,7 +42,7 @@
     "shares": 826.737,
     "buy_price": 56.5,
     "buy_date": "2026-11-06",
-    "last_price": 61.29999923706055,
+    "last_price": 62.099998474121094,
     "signal_date": "2026-11-04",
     "status": "HOLD",
     "status_note": ""
@@ -53,10 +53,10 @@
     "shares": 218.1288,
     "buy_price": 192.5,
     "buy_date": "2026-11-10",
-    "last_price": 195.0,
+    "last_price": 191.0,
     "signal_date": "2026-11-11",
-    "status": "HOLD",
-    "status_note": ""
+    "status": "SELL_SIGNAL",
+    "status_note": "已排明日開盤賣出。技術面：賣壓比例 120% ≥ 117%，股價可能已達中長期高點"
    },
    {
     "ticker": "6199.TWO",
@@ -64,7 +64,7 @@
     "shares": 272.8071,
     "buy_price": 169.5,
     "buy_date": "2026-11-16",
-    "last_price": 183.5,
+    "last_price": 184.0,
     "signal_date": "2026-11-13",
     "status": "HOLD",
     "status_note": ""
@@ -75,7 +75,7 @@
     "shares": 1414.3299,
     "buy_price": 37.70000076293945,
     "buy_date": "2026-11-16",
-    "last_price": 51.0,
+    "last_price": 50.79999923706055,
     "signal_date": "2026-11-17",
     "status": "HOLD",
     "status_note": ""
@@ -90,27 +90,37 @@
     "signal_date": "2026-12-10",
     "status": "HOLD",
     "status_note": ""
-   }
-  ],
-  "pending_buys": [
+   },
    {
     "ticker": "7714.TWO",
     "name": "創泓科技",
-    "light": "yellow",
-    "score": 79,
+    "shares": 211.915,
+    "buy_price": 218.5,
+    "buy_date": "2026-12-15",
+    "last_price": 213.5,
     "signal_date": "2026-12-14",
-    "signal_close": 211.0
+    "status": "HOLD",
+    "status_note": ""
    },
    {
     "ticker": "6183.TW",
     "name": "關貿",
-    "light": "yellow",
-    "score": 79,
+    "shares": 443.0701,
+    "buy_price": 104.5,
+    "buy_date": "2026-12-15",
+    "last_price": 112.0,
     "signal_date": "2026-12-14",
-    "signal_close": 107.5
+    "status": "HOLD",
+    "status_note": ""
    }
   ],
-  "pending_sells": [],
+  "pending_buys": [],
+  "pending_sells": [
+   {
+    "ticker": "5209.TWO",
+    "reason": "技術面：賣壓比例 120% ≥ 117%，股價可能已達中長期高點"
+   }
+  ],
   "trades": [
    {
     "date": "2026-07-06",
@@ -1617,6 +1627,28 @@
     "amount": 44771.16,
     "signal_date": "2026-12-10",
     "reason": "買進訊號（黃燈基準 × 檢核75分 → 部位 3.8%，訊號日 2026-12-10）"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "BUY",
+    "ticker": "7714.TWO",
+    "name": "創泓科技",
+    "price": 218.5,
+    "shares": 211.915,
+    "amount": 46369.41,
+    "signal_date": "2026-12-14",
+    "reason": "買進訊號（黃燈基準 × 檢核79分 → 部位 4.0%，訊號日 2026-12-14）"
+   },
+   {
+    "date": "2026-12-15",
+    "action": "BUY",
+    "ticker": "6183.TW",
+    "name": "關貿",
+    "price": 104.5,
+    "shares": 443.0701,
+    "amount": 46366.8,
+    "signal_date": "2026-12-14",
+    "reason": "買進訊號（黃燈基準 × 檢核79分 → 部位 4.0%，訊號日 2026-12-14）"
    }
   ],
   "equity_history": [
@@ -2463,6 +2495,10 @@
    {
     "date": "2026-12-14",
     "equity": 1172238.68
+   },
+   {
+    "date": "2026-12-15",
+    "equity": 1181381.94
    }
   ]
  },
