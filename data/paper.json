@@ -2526,7 +2526,7 @@
     "shares": 7.6295,
     "buy_price": 374.7300109863281,
     "buy_date": "2026-11-12",
-    "last_price": 367.3599853515625,
+    "last_price": 365.4024963378906,
     "signal_date": "2026-11-11",
     "status": "HOLD",
     "status_note": ""
@@ -2537,7 +2537,7 @@
     "shares": 8.5183,
     "buy_price": 130.71499633789062,
     "buy_date": "2026-12-02",
-    "last_price": 132.2100067138672,
+    "last_price": 125.99500274658203,
     "signal_date": "2026-12-01",
     "status": "HOLD",
     "status_note": ""
@@ -2548,14 +2548,19 @@
     "shares": 39.4728,
     "buy_price": 32.89799880981445,
     "buy_date": "2026-12-07",
-    "last_price": 31.0,
+    "last_price": 30.200000762939453,
     "signal_date": "2026-12-04",
-    "status": "HOLD",
-    "status_note": ""
+    "status": "SELL_NOW",
+    "status_note": "已排明日開盤賣出。停損：現價 30.195 低於買價 32.898 達 8.2%（門檻 8%），立即賣出"
    }
   ],
   "pending_buys": [],
-  "pending_sells": [],
+  "pending_sells": [
+   {
+    "ticker": "GEN",
+    "reason": "停損：現價 30.195 低於買價 32.898 達 8.2%（門檻 8%），立即賣出"
+   }
+  ],
   "trades": [
    {
     "date": "2026-07-06",
@@ -4334,6 +4339,10 @@
    {
     "date": "2026-12-14",
     "equity": 28022.51
+   },
+   {
+    "date": "2026-12-16",
+    "equity": 27923.05
    }
   ]
  }
