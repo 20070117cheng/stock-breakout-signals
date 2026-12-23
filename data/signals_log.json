@@ -2,102 +2,6 @@
  {
   "date": "2026-12-18",
   "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "VLTO",
-  "name": "Veralto",
-  "note": "剛黃金交叉，距3年收盤高 95.94%（K 26.75／D 23.9）"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "DD",
-  "name": "DuPont",
-  "note": "剛黃金交叉，距3年收盤高 95.92%（K 34.36／D 30.55）"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "EXPD",
-  "name": "Expeditors International",
-  "note": "準備交叉向上，距3年收盤高 95.92%（K 33.45／D 35.16）"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "ECL",
-  "name": "Ecolab",
-  "note": "剛黃金交叉，距3年收盤高 95.88%（K 40.65／D 33.35）"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "NDSN",
-  "name": "Nordson Corporation",
-  "note": "準備交叉向上，距3年收盤高 95.86%（K 35.99／D 36.68）"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "WTW",
-  "name": "Willis Towers Watson",
-  "note": "剛黃金交叉，距3年收盤高 95.85%（K 42.77／D 40.12）"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "MCK",
-  "name": "McKesson",
-  "note": "準備交叉向上，距3年收盤高 95.83%（K 36.59／D 37.89）"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "SN",
-  "name": "SharkNinja",
-  "note": "剛黃金交叉，距3年收盤高 95.76%（K 38.52／D 36.88）"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "MMM",
-  "name": "3M",
-  "note": "剛黃金交叉，距3年收盤高 95.61%（K 33.47／D 30.99）"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "WM",
-  "name": "Waste Management",
-  "note": "剛黃金交叉，距3年收盤高 95.58%（K 25.87／D 24.48）"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "綜合訊號",
-  "ticker": "DRI",
-  "name": "Darden Restaurants",
-  "note": "雙策略檢核通過：檢核 54/100，剛黃金交叉，距3年高 100.0%"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
-  "type": "綜合訊號",
-  "ticker": "GEN",
-  "name": "Gen Digital",
-  "note": "雙策略檢核通過：準備交叉向上，距3年高 97.53%"
- },
- {
-  "date": "2026-12-18",
-  "market": "美股",
   "type": "綜合訊號",
   "ticker": "TRGP",
   "name": "Targa Resources",
@@ -16146,5 +16050,581 @@
   "ticker": "5538.TW",
   "name": "東明-KY",
   "note": "雙策略檢核通過：準備交叉向上，距3年高 95.23%"
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "TKO",
+  "name": "TKO Group Holdings",
+  "note": "檢核 79/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 223.87 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 78%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近5年平均年成長 -142%，成長年份占 0%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "N",
+     "symbol": "—",
+     "detail": "資料不足",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1期季營收年增 21%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1季獲利年增 169%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）：公司成長來自稀缺性體育資產的媒體權益與全球現場活動擴張等結構性驅動因素。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": "公司成長來自稀缺性體育資產的媒體權益與全球現場活動擴張等結構性驅動因素。",
+      "analysis": "根據新聞證據，投資人主因是看好其體育資產的稀缺性而建倉，且Paramount等權利交易與UFC業務推動了營收成長。近期的財務數據亦顯示近一期季營收年增21%及獲利年增169%。這符合透過商業模式與資產稀缺性帶動結構性成長的標準。",
+      "risks": "獲利預估可能遭下修，且股價在大幅獲利後可能面臨估值過高與地緣政治不安的壓力。",
+      "sources": [
+       {
+        "title": "Fund Initiates Position in TKO Group Holdings (TKO), Citing Scarcity of Live Sports Assets - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeUZib195eVpSZzhVVndWaWVUbjBXQjB0aERmM0xXZmJRUUkxOTJkekZGUUQ2U1dadVVXZU55enRlOVo4aGZpUktXYU1LV1llUllCbmg5X0psbDNUWkFYenVBRU5RbWRBaEc2Q1ZTWlhtOEUweWkwX0NlNG5ncG56S3p3TnVHMzFlbVhtQkpNQzhZQVd0SWpWdHRHcjZnZEk?oc=5",
+        "date": "Tue, 22 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "How Lowered Earnings Estimates At TKO Group Holdings Stock Have Changed Its Investment Story - Webull",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vNHlRUVp1eHZXN0k3cHFKTkdxZkt4Smd0dlZNa1FhRmhHRUVLaVVEdU00NktUdjJlSGxBaFhiU1JHbnBqZkNDWE9xa3JnWlNTWnNkNmpxOFE?oc=5",
+        "date": "Fri, 30 Oct 2026",
+        "source": "Webull"
+       },
+       {
+        "title": "Ari Emanuel’s TKO Group Holdings Matches Q1 Expectations As Paramount Rights Deal Boosts UFC - Deadline",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGdkU1BXa1Q4RElMRjVLU3gzUnM5SVowZzQxai0xdzhDTElfS0Z1ZFVqWWZFX0RGTmRtR0llbm5zRzE2eE5BQ0NweGEyN29tck9JSFc2RVh3MFRPZks5eGNSWHVuSHllS01jVl9sMWpJNkJkajVtUjU3eXNJamphRDU2TTdWZjVzT1h6UzEtQjhGQQ?oc=5",
+        "date": "Wed, 06 May 2026",
+        "source": "Deadline"
+       },
+       {
+        "title": "TKO beats analyst expectations in Q3 earnings despite unease over geopolitical backdrop - Sports Business Journal",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZkJLV29Da2YxQmsyYVlMRzZoelZmVzJoNUFlMXA3TlQxVEE2NUwwU2p3QjIzS2lmT0Mtb1JxTnpDbUFyZlN1R0pvNURuTkx2UkRxUUg1Y0hRRkNTb1J5RUNQN1o4ME9aem5NUjZqbnlxUXZBNFRJVi1yRDlFQU85Q2NsazhIYWhxb2ZRMklFbnNOWEJuZFg3czd4X0R1NHFQR3NHSlFjX09VRWZhQTRnNF9yN2l0NUVPSnprX0E4SFBTdjZrTDB0dGY5d0R6NHZzTGhLRERXRU1CYXNIanJz?oc=5",
+        "date": "Wed, 04 Nov 2026",
+        "source": "Sports Business Journal"
+       },
+       {
+        "title": "Is TKO Group Holdings (TKO) Above Fair Value After 268% Gains? - Webull",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EOWsyRXlqWE5hQTNRdy1lUFdtWUd5V3g2dEZ5LWMwdmNaNDBBc0JzV0NsNTIzM3laZzJTeXMyTWFOS3hzaTFfNkdRNnRqR3hYMzlJX2NvU3Y?oc=5",
+        "date": "Sun, 08 Nov 2026",
+        "source": "Webull"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "Fund Initiates Position in TKO Group Holdings (TKO), Citing Scarcity of Live Sports Assets - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeUZib195eVpSZzhVVndWaWVUbjBXQjB0aERmM0xXZmJRUUkxOTJkekZGUUQ2U1dadVVXZU55enRlOVo4aGZpUktXYU1LV1llUllCbmg5X0psbDNUWkFYenVBRU5RbWRBaEc2Q1ZTWlhtOEUweWkwX0NlNG5ncG56S3p3TnVHMzFlbVhtQkpNQzhZQVd0SWpWdHRHcjZnZEk?oc=5",
+        "date": "Tue, 22 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "TKO Group Holdings (TKO) is a Great Momentum Stock: Should You Buy? - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTc2T1BZNms2X0dFVU9yRktxaTRvenhxdktHODZSWDJzMVlwUGhEWG5maU5uc0c0R1BlZmlZc0FCbTRqRDBLSlVkM1d6OFdtSWg2bWluT252aXZXWHJhOGtmOHE4Ry1FSFBTSzVHdU9RUUY1ZmtUcDl4MzZqMnRlN2paYmZrLVhfNFBUUWduREFMRWdT?oc=5",
+        "date": "Tue, 15 Dec 2026",
+        "source": "Nasdaq"
+       },
+       {
+        "title": "How Lowered Earnings Estimates At TKO Group Holdings Stock Have Changed Its Investment Story - Webull",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vNHlRUVp1eHZXN0k3cHFKTkdxZkt4Smd0dlZNa1FhRmhHRUVLaVVEdU00NktUdjJlSGxBaFhiU1JHbnBqZkNDWE9xa3JnWlNTWnNkNmpxOFE?oc=5",
+        "date": "Fri, 30 Oct 2026",
+        "source": "Webull"
+       },
+       {
+        "title": "Ari Emanuel’s TKO Group Holdings Matches Q1 Expectations As Paramount Rights Deal Boosts UFC - Deadline",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGdkU1BXa1Q4RElMRjVLU3gzUnM5SVowZzQxai0xdzhDTElfS0Z1ZFVqWWZFX0RGTmRtR0llbm5zRzE2eE5BQ0NweGEyN29tck9JSFc2RVh3MFRPZks5eGNSWHVuSHllS01jVl9sMWpJNkJkajVtUjU3eXNJamphRDU2TTdWZjVzT1h6UzEtQjhGQQ?oc=5",
+        "date": "Wed, 06 May 2026",
+        "source": "Deadline"
+       },
+       {
+        "title": "TKO Group Holdings (NYSE:TKO) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6eV9tTnhfcWU3anZRWkYybnFCcHRiZXFFaXhzY0V1b3NIUUdGc0Z2UGIyZ0YtM1ltSjd3RG4zY2lqQjV2Qk1wbnFqVzE4aWU4M01IQjJiQ2lTUnpnM1QtMXFkU0F6YTQ4VUY2S3ZocHpTSHdoWURobW5NdWQ?oc=5",
+        "date": "Wed, 16 Dec 2026",
+        "source": "Simply Wall St"
+       },
+       {
+        "title": "TKO beats analyst expectations in Q3 earnings despite unease over geopolitical backdrop - Sports Business Journal",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZkJLV29Da2YxQmsyYVlMRzZoelZmVzJoNUFlMXA3TlQxVEE2NUwwU2p3QjIzS2lmT0Mtb1JxTnpDbUFyZlN1R0pvNURuTkx2UkRxUUg1Y0hRRkNTb1J5RUNQN1o4ME9aem5NUjZqbnlxUXZBNFRJVi1yRDlFQU85Q2NsazhIYWhxb2ZRMklFbnNOWEJuZFg3czd4X0R1NHFQR3NHSlFjX09VRWZhQTRnNF9yN2l0NUVPSnprX0E4SFBTdjZrTDB0dGY5d0R6NHZzTGhLRERXRU1CYXNIanJz?oc=5",
+        "date": "Wed, 04 Nov 2026",
+        "source": "Sports Business Journal"
+       },
+       {
+        "title": "Is TKO Group Holdings (TKO) Above Fair Value After 268% Gains? - Webull",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EOWsyRXlqWE5hQTNRdy1lUFdtWUd5V3g2dEZ5LWMwdmNaNDBBc0JzV0NsNTIzM3laZzJTeXMyTWFOS3hzaTFfNkdRNnRqR3hYMzlJX2NvU3Y?oc=5",
+        "date": "Sun, 08 Nov 2026",
+        "source": "Webull"
+       },
+       {
+        "title": "TKO Group Holdings, Inc. (TKO) Company Profile & Facts - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zUjd2TmRNYmtDczRfQ3k1Yzl0WnN6U1F1Yl95R1lock9nUHQ1Z2Ryc2U4SjJQZ05lMEE0amRCUXltUVRrMGY4eDBwNVI0dXRZdXI0R1VPVQ?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "Yahoo Finance"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-23 23:51"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 59.9 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 0.62%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 79,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "DIS",
+  "name": "Walt Disney Company (The)",
+  "note": "檢核 75/100，強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 134.94 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "反彈幅度 50%（目標≥60%），平穩期品質 83%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近5年平均年成長 45%，成長年份占 100%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "近四季獲利年增 18%（接近 20% 門檻）",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "N",
+     "symbol": "—",
+     "detail": "營收資料不足",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1季獲利年增 71%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）：公司受惠於強大的智慧財產權與穩健的串流媒體競爭力，帶動票房與營收結構性成長。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": "公司受惠於強大的智慧財產權與穩健的串流媒體競爭力，帶動票房與營收結構性成長。",
+      "analysis": "根據新聞證據顯示，迪士尼的電影《Avengers: Doomsday》在短時間內創下極佳的票房紀錄，並被分析機構點名具備防禦AI衝擊的優勢。此外，公司在串流媒體領域持續與同業競爭，且交付了強勁的2026年營收成長表現。這些跡象顯示其成長來自內容優勢與商業模式的穩固，符合結構性成長標準。",
+      "risks": "串流媒體市場競爭激烈，且票房收入容易受到單一強檔電影表現的波動影響。",
+      "sources": [
+       {
+        "title": "Disney (DIS) Delivered Strong 2026 Revenue Growth. Odds Are 2027 Will Be Even Better - TipRanks",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcjFhU04xRVRwNDlfTF9GenZqdmRUYU53UFA1TW9YcmhQZkNtS2VuWjZ1ZUR3bFdVVW1Pb1l3U0VVdzZ1RDVCQzRfMzZ3SS05dnZLRzlaWmV0ZEpmT1R3SEF0MkdROGVQZEhMcW5senBYeWdwbUFKTUpVejRPbVdMNDFzVXN1Z0hfaXh3SGVrTXlpVXVhT3VmeWtzUk1PU1BSRnNiN2FHLVo2Z095anl4aTE5UFIxcE1QaVdr?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "TipRanks"
+       },
+       {
+        "title": "Morgan Stanley Calls Disney Stock \"AI-Safe\" as Avengers: Doomsday Makes $1 Billion in 6 Days - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcTh0VXN3TjgtYkNVU0FIbC1vRHBXcFdRd0VBTExtdlN0bEFVQnc4dTN2dFVRd3RRSFFrMXNmOUhkeFRaWEpoTmpNWmJ1MkJabVk1bC02ZjRYSk9Qd2dtaDh0MFppSTBOTncwVEREME8xdFR1VGR2LWtkUjBpLVJjU25pU0lJTU0wNmUxRXdIUW1samhucWtiM0cyODRjQTBUZkE4UDNVazJoNXJ2V2RJWTBreTEwU2RVNE9fSVhDYURDcElQa2VIWlZCb0w?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "24/7 Wall St."
+       },
+       {
+        "title": "Disney Stock Moves Higher as 'Avengers: Doomsday' Joins $1 Billion Club - Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMDdzWWVteWpZMEctQmY5X3l1TG9EaVczRktGeFpzUkU2M01KUmkwc2pIRVZQYlZ5RW9jMG5zZ0d4ZmNvWm9VQ0swbEZMTXFFdlJMYlM5bnFOV3owNWRWZC1WRlRnM1lrdHBqelZvdGxIY3pxT18xTUJGN3JaV2E5dzlKS2VSNllYVVRhb2VDZzZCOExPTGJ5ZGh5eFZjSWZoNnRFYnE5MUd2OU5XOElnMHJ6WTZXQWtNUzJudzMwOHB3TUxWZE9j?oc=5",
+        "date": "Tue, 22 Dec 2026",
+        "source": "Benzinga"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "Disney vs. Netflix: Which Streaming Stock Has a Better Edge Right Now? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVE0eFR1X0N5cXFmVWp0Uk9CRXBJS1p0WnBQS3JzSTBCTFZNeXJFNEhxQWZaTExXNGlzWG81OXpVa2VxMXRGd0MyRWk5ckVXb1Z5S2hWcVpDd0dmNVJBUE1EVktwWVhpUTU0dFlTT2xnY3c5d0V6SnZqcGdyVXB1UGRIZkFuTy1Pdmd5RGRRU1FVQWhUbTVYcVZGeFZEMHM?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Disney (DIS) Delivered Strong 2026 Revenue Growth. Odds Are 2027 Will Be Even Better - TipRanks",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcjFhU04xRVRwNDlfTF9GenZqdmRUYU53UFA1TW9YcmhQZkNtS2VuWjZ1ZUR3bFdVVW1Pb1l3U0VVdzZ1RDVCQzRfMzZ3SS05dnZLRzlaWmV0ZEpmT1R3SEF0MkdROGVQZEhMcW5senBYeWdwbUFKTUpVejRPbVdMNDFzVXN1Z0hfaXh3SGVrTXlpVXVhT3VmeWtzUk1PU1BSRnNiN2FHLVo2Z095anl4aTE5UFIxcE1QaVdr?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "TipRanks"
+       },
+       {
+        "title": "Buy Disney (DIS) Stock for Higher Highs? - Zacks Investment Research",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1pBRmhYMldlQ3RyMnVFTURlREplOFVzTXVmRFdwUUZJM2hNOUl3c1RieDlNVzFWNnF5dk1lSThhTUhfV0NtU3RKbk5UTnZkczkteElqSzJwaUtPSl9STnowRUZrQ25fWG5Gb0VSM1YtR3lUWkduUXZsRmtHN01aLVRIdFU?oc=5",
+        "date": "Mon, 21 Dec 2026",
+        "source": "Zacks Investment Research"
+       },
+       {
+        "title": "Morgan Stanley Calls Disney Stock \"AI-Safe\" as Avengers: Doomsday Makes $1 Billion in 6 Days - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcTh0VXN3TjgtYkNVU0FIbC1vRHBXcFdRd0VBTExtdlN0bEFVQnc4dTN2dFVRd3RRSFFrMXNmOUhkeFRaWEpoTmpNWmJ1MkJabVk1bC02ZjRYSk9Qd2dtaDh0MFppSTBOTncwVEREME8xdFR1VGR2LWtkUjBpLVJjU25pU0lJTU0wNmUxRXdIUW1samhucWtiM0cyODRjQTBUZkE4UDNVazJoNXJ2V2RJWTBreTEwU2RVNE9fSVhDYURDcElQa2VIWlZCb0w?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "24/7 Wall St."
+       },
+       {
+        "title": "Disney Stock Moves Higher as 'Avengers: Doomsday' Joins $1 Billion Club - Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMDdzWWVteWpZMEctQmY5X3l1TG9EaVczRktGeFpzUkU2M01KUmkwc2pIRVZQYlZ5RW9jMG5zZ0d4ZmNvWm9VQ0swbEZMTXFFdlJMYlM5bnFOV3owNWRWZC1WRlRnM1lrdHBqelZvdGxIY3pxT18xTUJGN3JaV2E5dzlKS2VSNllYVVRhb2VDZzZCOExPTGJ5ZGh5eFZjSWZoNnRFYnE5MUd2OU5XOElnMHJ6WTZXQWtNUzJudzMwOHB3TUxWZE9j?oc=5",
+        "date": "Tue, 22 Dec 2026",
+        "source": "Benzinga"
+       },
+       {
+        "title": "Walt Disney (NYSE:DIS) Sets New 12-Month High After Analyst Upgrade - MarketBeat",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVEVaZkxzdi1TaGNYdlRIQ2pRdE1GUXZqZk9PY09McGhEXzQxaGRlQVF4M2w1QkdMOFkxWFlHUXZQZlEwQW1IRW9QWW1ieERuU0otcWY4LUMyckFDQjVhSVZKZFNoR0Iwd0NyWXBuZWpZbXB0YnkwbkQ1OUQzS3lNSGctejRPVmNNcUtmOTRndlBRemtXcmRuXzYzaVd5cjQ5VFp5WXR2QUFEYlFjN1NjZnpQdzNTOWs1aWhwc1QyeTJwTmM?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "MarketBeat"
+       },
+       {
+        "title": "Why Wall Street suddenly can’t get enough of Disney - TheStreet",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVEtNOGpoWlVLVmhGc2FWdjQyYXA3UnV1cnZ0OGdpdldSZTZZVHd4X0RWbzllUUh1bkF0Y0hidVFweTFvV29SRmNKcnBFVkVxaFp0NVg1d25fSEZUY2FuZE4xQkhRSjFOWVB2QUJyLVVuTU95Szh1MEstcGdoZi1LaGd6dVR2dw?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "TheStreet"
+       },
+       {
+        "title": "Should Analyst Upgrades Require Action From Disney Stock Investors? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2xPcnh4LXZYWURxMGU5UUZqUGhaZVhFTU9talhCR2MtdGhPTUNidEllY1IzS3B0OURFQjZqdXd0TUg4M29tZHV5WTBGNWRmWjNlUE5lakVnSUtUZzJIN2xiMXNReS1jT1ltVlNHTWpteGQ1dFNqTUhRRnpLOHAtNEYyNzZyanhPdEdPaGhYc2tCZXZRdGFrZE1NcTh0NVlubzBWRjdR?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "Yahoo Finance"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-23 23:52"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 23.7 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 0.62%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 75,
+   "verdict": "強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量"
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "V",
+  "name": "Visa Inc.",
+  "note": "檢核 75/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 440.76 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 83%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近4年平均年成長 10%，成長年份占 100%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "近四季獲利年增 16%（接近 20% 門檻）",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1期季營收年增 13%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1季獲利年增 18%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）： Visa 藉由持續擴展線上消費支出與支付科技網路，推動長期穩健的結構性成長。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": " Visa 藉由持續擴展線上消費支出與支付科技網路，推動長期穩健的結構性成長。",
+      "analysis": "根據近四年營運數字顯示，該公司平均年成長達 10%，且成長年份佔比 100%，近期營收與獲利亦維持雙位數年增。新聞指出線上消費支出強勁（如新聞 1），且客戶維持穩定支出（如新聞 5），展現出良好的業務韌性。此成長基於支付網路與數位消費趨勢的結構性變化，符合標準要求。整體財務表現與市場動能皆支持其未來獲利能穩健成長。",
+      "risks": "總體經濟放緩可能削弱消費者支出意願，以及監管政策對支付手續費的潛在壓力。",
+      "sources": [
+       {
+        "title": "Can Stronger Online Spending Support Visa's Growth in 2027? - The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU0JjZUpONzhGY3ZXU2p2RlNLLThja0lSQlhiU19XUGtFS0RIcjBwR2hLNjd0UWlwaDE2TTlrNjRUU3lnZ1RHcmpIV0d5NUFLdmVrNGJVTV8xLWdwZXFDVEI0YWcwaVdxLVk0YmMyWUN0ZGw5N1FTc2plQ1hlaS1rUlZqTUZXU01mTGQ5WlYtSURkVERiaUxFSmlrNlV5dml0OXllcURZeXppRWJINmFPM3VWd18xb1FzN0R2NXBxS2JCU0F6YzNTdXVxb1ZzbC1wN0dxWllB?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "The Globe and Mail"
+       },
+       {
+        "title": "Visa results beat estimates as resilient customers keep up spending - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTks0TEhNcDhhU2VhLXNYanZDVXI2eWRLVVVULUd4M3JueFQ1TDNCTFJ6YkxFVjk0SW1iblY5Q21oRDJaczVBTTBtYXA1dmR3WHFNT1dtQm1vSUg2Z3RxcDMxSjBzMk9yR3JiaDdKNmpKMnMwRWl6Y3Y1RWRxcDlZQWhFYk1zdDRYY1llZy1iUGlJWGwtSVA0MVBYMnpHVkFkTnBTRw?oc=5",
+        "date": "Tue, 27 Oct 2026",
+        "source": "Reuters"
+       },
+       {
+        "title": "Visa Earnings: Solid Finish to a Strong Fiscal Year - Morningstar",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY1A2NDd0TlhtMmFyVDNfenlIQUstOFh3ZlBRSzNLejFkbVAtc0d2R2hURGtyb0tOdEdnVE9iZ1psZnRKOEJxd2Z0UHRUMVN3Nmt6WWtvVnRPS0UtQ1B4ZE0yNWZGV2JSdmFqcVFYUjRRUUVrQnFIcUJ3MUNySjVhS0p1b1pnN2s?oc=5",
+        "date": "Wed, 28 Oct 2026",
+        "source": "Morningstar"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "Can Stronger Online Spending Support Visa's Growth in 2027? - The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU0JjZUpONzhGY3ZXU2p2RlNLLThja0lSQlhiU19XUGtFS0RIcjBwR2hLNjd0UWlwaDE2TTlrNjRUU3lnZ1RHcmpIV0d5NUFLdmVrNGJVTV8xLWdwZXFDVEI0YWcwaVdxLVk0YmMyWUN0ZGw5N1FTc2plQ1hlaS1rUlZqTUZXU01mTGQ5WlYtSURkVERiaUxFSmlrNlV5dml0OXllcURZeXppRWJINmFPM3VWd18xb1FzN0R2NXBxS2JCU0F6YzNTdXVxb1ZzbC1wN0dxWllB?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "The Globe and Mail"
+       },
+       {
+        "title": "Mastercard, Visa lead financial stocks with highest dividend growth grades (XLF) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSERwTDlLdWQ4aURMYVJncTV5NHltRmotUUFhS05qM2FHTHZubDRaVlJ5eU1PWHJYTTNRbnZIcVdlNzRLcXRtMlFhUHVlZzE3TGtKNGVDekVuMEFDOG9BaFVGQVluUjdtLXM4V1NVem9VWDFIV0VrLWFJSU5UQndZZlBWdjY1Zm1mMUgwbEcxeldHek5LNkJaN1FwQ19hQ24yWVlpd2JOc0tlRVNaeVRzTQ?oc=5",
+        "date": "Tue, 22 Dec 2026",
+        "source": "Seeking Alpha"
+       },
+       {
+        "title": "Mastercard, Visa lead financial stocks with highest dividend growth grades - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZE1qZGJwSFMxVVJOR1V4N2lIZ0paLXIxWXJaajZYaFNYeldOeUZlUFlxTE8taTkzQTJOWVZ1RzlKenhpN1h4MlhUcHRwclZEQXJJMl90emtkQjNFUmM2S051N0NvaTVud0xmLS1tYkFESEt5MjQ2cEhQSDZudmZSclpqalk0RVF5T2xQT3NGY0gxUmQ4LUs0WDkyME5uSkdLMS01alRnYmRuZTgtM1NEaGltc1k1M0lKekJkZldwTFNkeTJpUmVOUVFKNkhhUjU4cVE?oc=5",
+        "date": "Tue, 22 Dec 2026",
+        "source": "TradingView"
+       },
+       {
+        "title": "Visa Likely to Beat Q4 Earnings, but is That Enough to Buy the Stock? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV1VnaEpnX3ZSRGtnMUtIRGw0MzZFU1FoR0xlT0l2R1M1WUl1WkphUnEyM2xGeV9GY0VkT1R2SmZqLTdyalVKdVNfRnJlNVE4di0tNGdHUW1GdWlnanNoNmM5WVA4dW1LQ3FaVllwTk9WWEJ6YUQwWHZoTEZRZTJiTmxmWHgyaXdHRV9nRGw3Mmo1MUF0M0UzWQ?oc=5",
+        "date": "Mon, 26 Oct 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Visa results beat estimates as resilient customers keep up spending - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTks0TEhNcDhhU2VhLXNYanZDVXI2eWRLVVVULUd4M3JueFQ1TDNCTFJ6YkxFVjk0SW1iblY5Q21oRDJaczVBTTBtYXA1dmR3WHFNT1dtQm1vSUg2Z3RxcDMxSjBzMk9yR3JiaDdKNmpKMnMwRWl6Y3Y1RWRxcDlZQWhFYk1zdDRYY1llZy1iUGlJWGwtSVA0MVBYMnpHVkFkTnBTRw?oc=5",
+        "date": "Tue, 27 Oct 2026",
+        "source": "Reuters"
+       },
+       {
+        "title": "Visa Earnings: Solid Finish to a Strong Fiscal Year - Morningstar",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY1A2NDd0TlhtMmFyVDNfenlIQUstOFh3ZlBRSzNLejFkbVAtc0d2R2hURGtyb0tOdEdnVE9iZ1psZnRKOEJxd2Z0UHRUMVN3Nmt6WWtvVnRPS0UtQ1B4ZE0yNWZGV2JSdmFqcVFYUjRRUUVrQnFIcUJ3MUNySjVhS0p1b1pnN2s?oc=5",
+        "date": "Wed, 28 Oct 2026",
+        "source": "Morningstar"
+       },
+       {
+        "title": "Visa (NYSE:V) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlQnVXVm5lQkhyNVRTRVp5elhZd2E1MTliOUlEajU5enp6dHk3dzY0S3ppTjV6Ni0xdXJRdy1najhwNllKdHBvVWhNRWFmZTB0YUZmTHh2M0VfRmV6ZVNfUmdTTGRWeGVhcDhrQVl6LVhoN2NiV0FMbFN6TTlpdw?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "Simply Wall St"
+       },
+       {
+        "title": "Visa Inc Class A Shares Earnings — 2026-12-09 Analysis & Highlights - Smartkarma",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXVDeE0wX0lXa0kzbnpGSVlOLXF1bTYxei1yeC1fQzc2d2JWUWd5bnZuME1RMjNmVmZmNmQ5d3NiMWpRa1VoRXpuWHZEaW9lQk41SnYxUUxoZnVQYVJrT2JtNFk3Y2c0LWVXVUJXUjJyRmwwVmR5VHpIMmZXZGtDaEQ0R2hIdEE?oc=5",
+        "date": "Wed, 09 Dec 2026",
+        "source": "Smartkarma"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-23 23:52"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 35.4 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 0.62%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 75,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "TKO",
+  "name": "TKO Group Holdings",
+  "note": "剛黃金交叉，距3年收盤高 100.0%（K 79.67／D 78.53）"
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "LYV",
+  "name": "Live Nation Entertainment",
+  "note": "剛黃金交叉，距3年收盤高 99.98%（K 53.16／D 49.83）"
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "EW",
+  "name": "Edwards Lifesciences",
+  "note": "準備交叉向上，距3年收盤高 98.04%（K 43.9／D 44.84）"
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "ICE",
+  "name": "Intercontinental Exchange",
+  "note": "剛黃金交叉，距3年收盤高 96.88%（K 43.97／D 35.88）"
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "COR",
+  "name": "Cencora",
+  "note": "剛黃金交叉，距3年收盤高 96.69%（K 49.56／D 46.5）"
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "CBOE",
+  "name": "Cboe Global Markets",
+  "note": "剛黃金交叉，距3年收盤高 95.98%（K 37.43／D 35.52）"
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "MSCI",
+  "name": "MSCI",
+  "note": "剛黃金交叉，距3年收盤高 95.44%（K 38.1／D 32.63）"
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "綜合訊號",
+  "ticker": "TKO",
+  "name": "TKO Group Holdings",
+  "note": "雙策略檢核通過：檢核 79/100，剛黃金交叉，距3年高 100.0%"
+ },
+ {
+  "date": "2026-12-23",
+  "market": "美股",
+  "type": "綜合訊號",
+  "ticker": "CBOE",
+  "name": "Cboe Global Markets",
+  "note": "雙策略檢核通過：剛黃金交叉，距3年高 95.98%"
  }
 ]
