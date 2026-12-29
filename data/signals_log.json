@@ -2,86 +2,6 @@
  {
   "date": "2026-12-21",
   "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "EW",
-  "name": "Edwards Lifesciences",
-  "note": "準備交叉向上，距3年收盤高 98.12%（K 44.62／D 45.31）"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "MA",
-  "name": "Mastercard",
-  "note": "剛黃金交叉，距3年收盤高 97.28%（K 39.76／D 35.11）"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "CME",
-  "name": "CME Group",
-  "note": "剛黃金交叉，距3年收盤高 96.97%（K 35.83／D 34.12）"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "NDSN",
-  "name": "Nordson Corporation",
-  "note": "剛黃金交叉，距3年收盤高 96.91%（K 46.34／D 39.9）"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "NDAQ",
-  "name": "Nasdaq, Inc.",
-  "note": "剛黃金交叉，距3年收盤高 96.77%（K 33.99／D 32.46）"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "MCK",
-  "name": "McKesson",
-  "note": "剛黃金交叉，距3年收盤高 95.84%（K 43.07／D 39.61）"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "EXPD",
-  "name": "Expeditors International",
-  "note": "剛黃金交叉，距3年收盤高 95.83%（K 36.52／D 35.61）"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "ICE",
-  "name": "Intercontinental Exchange",
-  "note": "準備交叉向上，距3年收盤高 95.39%（K 30.14／D 31.83）"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "箱型訊號",
-  "ticker": "FOX",
-  "name": "Fox Corporation (Class B)",
-  "note": "剛黃金交叉，距3年收盤高 95.15%（K 50.15／D 48.83）"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "綜合訊號",
-  "ticker": "GEN",
-  "name": "Gen Digital",
-  "note": "雙策略檢核通過：剛黃金交叉，距3年高 98.32%"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
   "type": "綜合訊號",
   "ticker": "DIS",
   "name": "Walt Disney Company (The)",
@@ -18875,6 +18795,414 @@
  },
  {
   "date": "2026-12-29",
+  "market": "台股",
+  "type": "綜合訊號",
+  "ticker": "6581.TW",
+  "name": "鋼聯",
+  "note": "雙策略檢核通過：準備交叉向上，距3年高 96.46%"
+ },
+ {
+  "date": "2026-12-28",
+  "market": "台股",
+  "type": "買進候選",
+  "ticker": "6416.TW",
+  "name": "瑞祺電通",
+  "note": "檢核 82/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 194.5 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 66%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近8年平均年成長 4%，成長年份占 43%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近四季獲利年增 72%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "近3期季營收年增 -5%、26%、77%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近3季獲利年增 27%、124%、147%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）：受惠資安升級與防火牆換機潮帶動，客戶提前預訂全年訂單並簽署長期新約，推動結構性成長。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": "受惠資安升級與防火牆換機潮帶動，客戶提前預訂全年訂單並簽署長期新約，推動結構性成長。",
+      "analysis": "根據新聞證據顯示，瑞祺電通近期不僅迎來客戶提前預訂全年訂單與急單，更於11月簽署了9億元的五年新約，顯示其業務擴張具備實質合約支撐。產業面則有資安需求帶動網通硬體升級及防火牆換機潮的結構性趨勢，而非單純的景氣循環。近期的營收與獲利數據亦呈現顯著的高速年增，符合未來獲利能穩健成長的標準。整體成長理由明確，且完全基於提供的具體新聞與財務數據。",
+      "risks": "客戶訂單時程變化及供應鏈缺料狀況可能影響實際出貨進度。",
+      "sources": [
+       {
+        "title": "瑞祺電客戶 預定整年訂單 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxV0VMV2tFZ2dBa3hOeTNWVTNuT1BEUjUzc1paeFEzQ3pkUHNZdERlSzJMQUl5T3pWZ2ZaWGNkeFo0R0tIblpISmZhVG1sRFhtTUJuWDJuQUZKUdIBX0FVX3lxTE5WSFNpMlZKV2hhazRyU1RjR1A0cFc4d2otZlJ4dG9ocjVCaEhOYkFXWmQ4N01ydnlzT1hzTlRiYUdvbDhqbmtUblFsMFNiVHhSeVhXTjZhaTJ0T0w0XzhR?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "經濟日報"
+       },
+       {
+        "title": "資安帶動網通硬體升級？防火牆換機潮、PQC 時程與立端、瑞祺電通、其陽、合勤控、智易等概念股受惠程度解析｜產業熱話 - 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMiswVBVV95cUxNWWVDbkhBcDNLbzFUa2NfZlJ6RjBRRE5MZ3kyWC1ZWkcwY0psNXZzaUFRTHJMXzczdnV4OEVLQ3BsMUdPSHd6NTA5ZkVGZHR3dHhwUUhSaEM5TnNYRVNqV0E3ZndSeWNCdm5LWGY2NEFGUldZbGUxSzVJZ1ZTYXJ4bE1sQ085TFFLSnlxYkVaYnlWc0tESGt3ei1YUkNUMGNSbXk5MUZBM0txNHlHV1Ftc2Q1VFpHRmpkUGN6RVE3UTFjMWNLZkdsN21ST2ZIN05IUThBTXdDR2s1VU12dm5FSXRrZTllMVV4NXpzMV9vTzBZV3ZWRHZOdmswOHFMbTFkWjNiVW5hQm5hTWpuZ0c3cVo4cTAxeGNTZFFvQmtDcnBKZzliRXdPUnB2cEJoM1EyUHhDTjlfUEdPc0w4THRjTVVXSm0zS1o0Vm1zMFZ5ZlhfUFRTandFblV5M0k1NC00LWhDWWl6OFVLRVhZX253TVVNOGxETV8zTTd2UkhZZndOZTc2T1FTaHJmTXEtTVJ2emZiY1p4YjNKNkpZUk9ldUJMbU1zQjlMcDFrSkwtOU94X0F4NHpEcy16cFNYSFV2LUVZdHY2dmozeHFCTUt0cXhlRTRHdXNGa2FqaXMyY1NvbmNpOWVZMlJjS2QzNlBjZURjZ01LWnlnNERHd1lOc1lnbFBkSGNGRldzc0x6YlpBQUVOS09STzFOdXNJN3pqR3R4N1RFVlk1QVFid1NkUlVhZXJwVmcwY1hja2N3X3N1MXVSdHk2ZXdvZ0hRRzM1ekRlVTFwUk5sV21nMnpjdzlGN0x0TVpaempOd2JiZzNpZ2c0VE0xZ3E2MVBqcEI4Rnp6Snd3QzlfZWh5SHFGZ3dvUkV3NXgzWG5XVWlIT2NzVjNadTdfSHhuazZtcmJObG9r?oc=5",
+        "date": "Tue, 22 Dec 2026",
+        "source": "永豐金證券"
+       },
+       {
+        "title": "台股急殺 832 點收跌 169 點失守 3.8 萬！12/28 盤後整理＋熱門股瑞祺電營收年增 40% 漲停創高 - vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zNzFhOEdQdzdmRmR6bFVwQmdQcUNsY1dleTFsUEwyOXZzS0pXWkxPQzNxbDdRUFZLOVg1MWJCT2xzdXg2aDB6QXUyLTRySUgxMklnS21GZElRdUdUaWZXc0Vxd2lvaFVuT0xFQ281cHFuSmZaODFwdNIBeEFVX3lxTE9zNzFhOEdQdzdmRmR6bFVwQmdQcUNsY1dleTFsUEwyOXZzS0pXWkxPQzNxbDdRUFZLOVg1MWJCT2xzdXg2aDB6QXUyLTRySUgxMklnS21GZElRdUdUaWZXc0Vxd2lvaFVuT0xFQ281cHFuSmZaODFwdA?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "vocus.cc"
+       },
+       {
+        "title": "【瑞祺電通FY2026 Q3 法說會】瑞祺電通Q3營收17.06億元年增76.6%創新高，11月再簽9億元五年新約，2027年營收拚雙位數高成長 - BigGo 財經",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdUI0cTRiZUVZbFdtNEI5cE11MUhDVDZrLVBVMG4wWjE5dWVpdGhwdnA5ZUs5MXNKVVYyUjQ0NEx2ZTcxMGswNmtBVTBzbG9YSWJUbjBWcld6aXdCa0R3NF8tNkVBdw?oc=5",
+        "date": "Tue, 08 Dec 2026",
+        "source": "BigGo 財經"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "【即時新聞】瑞祺電通客戶提前預訂全年訂單，股價攻上194.5元漲停創歷史新高！ - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODRCMWFZUkZXNUIzaGdjM0MtbFVkMEFnd1Q0MlU5VzBzVkgzZFNZUVJ0WGN5anRoYzRrdW5rMHNjc0xSanJYYTh6enpHU3VZcDVVd3Y3Q1pfX1FCbVZaSGRHcFAtQVRnbUJYNTM2VHpGTnpqYXRnWkdJNG1ZZmEtcVN1MGYwOFNTeS1jX3Bpb3Q?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "CMoney投資網誌"
+       },
+       {
+        "title": "瑞祺電客戶 預定整年訂單 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxV0VMV2tFZ2dBa3hOeTNWVTNuT1BEUjUzc1paeFEzQ3pkUHNZdERlSzJMQUl5T3pWZ2ZaWGNkeFo0R0tIblpISmZhVG1sRFhtTUJuWDJuQUZKUdIBX0FVX3lxTE5WSFNpMlZKV2hhazRyU1RjR1A0cFc4d2otZlJ4dG9ocjVCaEhOYkFXWmQ4N01ydnlzT1hzTlRiYUdvbDhqbmtUblFsMFNiVHhSeVhXTjZhaTJ0T0w0XzhR?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "經濟日報"
+       },
+       {
+        "title": "瑞祺電通2027賺8塊 、2028 10-12塊 - CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uSkZfNEU2TXdiUldJbVJkeXZGTElsZWZxTUZHZEdHaHpfSklXMEY2NVBXbTdiNFVBZ19YS3I4eHAwOEw5ODZwVC03WWFnUUlxMHkxM3p6Wnk?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "CMoney"
+       },
+       {
+        "title": "資安帶動網通硬體升級？防火牆換機潮、PQC 時程與立端、瑞祺電通、其陽、合勤控、智易等概念股受惠程度解析｜產業熱話 - 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMiswVBVV95cUxNWWVDbkhBcDNLbzFUa2NfZlJ6RjBRRE5MZ3kyWC1ZWkcwY0psNXZzaUFRTHJMXzczdnV4OEVLQ3BsMUdPSHd6NTA5ZkVGZHR3dHhwUUhSaEM5TnNYRVNqV0E3ZndSeWNCdm5LWGY2NEFGUldZbGUxSzVJZ1ZTYXJ4bE1sQ085TFFLSnlxYkVaYnlWc0tESGt3ei1YUkNUMGNSbXk5MUZBM0txNHlHV1Ftc2Q1VFpHRmpkUGN6RVE3UTFjMWNLZkdsN21ST2ZIN05IUThBTXdDR2s1VU12dm5FSXRrZTllMVV4NXpzMV9vTzBZV3ZWRHZOdmswOHFMbTFkWjNiVW5hQm5hTWpuZ0c3cVo4cTAxeGNTZFFvQmtDcnBKZzliRXdPUnB2cEJoM1EyUHhDTjlfUEdPc0w4THRjTVVXSm0zS1o0Vm1zMFZ5ZlhfUFRTandFblV5M0k1NC00LWhDWWl6OFVLRVhZX253TVVNOGxETV8zTTd2UkhZZndOZTc2T1FTaHJmTXEtTVJ2emZiY1p4YjNKNkpZUk9ldUJMbU1zQjlMcDFrSkwtOU94X0F4NHpEcy16cFNYSFV2LUVZdHY2dmozeHFCTUt0cXhlRTRHdXNGa2FqaXMyY1NvbmNpOWVZMlJjS2QzNlBjZURjZ01LWnlnNERHd1lOc1lnbFBkSGNGRldzc0x6YlpBQUVOS09STzFOdXNJN3pqR3R4N1RFVlk1QVFid1NkUlVhZXJwVmcwY1hja2N3X3N1MXVSdHk2ZXdvZ0hRRzM1ekRlVTFwUk5sV21nMnpjdzlGN0x0TVpaempOd2JiZzNpZ2c0VE0xZ3E2MVBqcEI4Rnp6Snd3QzlfZWh5SHFGZ3dvUkV3NXgzWG5XVWlIT2NzVjNadTdfSHhuazZtcmJObG9r?oc=5",
+        "date": "Tue, 22 Dec 2026",
+        "source": "永豐金證券"
+       },
+       {
+        "title": "台股急殺 832 點收跌 169 點失守 3.8 萬！12/28 盤後整理＋熱門股瑞祺電營收年增 40% 漲停創高 - vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zNzFhOEdQdzdmRmR6bFVwQmdQcUNsY1dleTFsUEwyOXZzS0pXWkxPQzNxbDdRUFZLOVg1MWJCT2xzdXg2aDB6QXUyLTRySUgxMklnS21GZElRdUdUaWZXc0Vxd2lvaFVuT0xFQ281cHFuSmZaODFwdNIBeEFVX3lxTE9zNzFhOEdQdzdmRmR6bFVwQmdQcUNsY1dleTFsUEwyOXZzS0pXWkxPQzNxbDdRUFZLOVg1MWJCT2xzdXg2aDB6QXUyLTRySUgxMklnS21GZElRdUdUaWZXc0Vxd2lvaFVuT0xFQ281cHFuSmZaODFwdA?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "vocus.cc"
+       },
+       {
+        "title": "網通3檔收漲停！瑞祺電通飆194.5元創新高 | NOWNEWS今日新聞 - LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10MUxJSnhMczBDalNRcnRHbnlsTlhtTzM3SXJiZmJRNlBmZlM5Uno5QmlrTnpmNDBvQkNsbzFVTE5yZE1jeEx0cUdVNkpIWUh3MzR4VkJB?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "LINE TODAY"
+       },
+       {
+        "title": "市場變化日報︱順達再等一年，瑞祺電通迎急單，光通訊缺料還沒解決？還有哪些期待正在改變？ - 優分析 UAnalyze",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZy0tUVJXc29EQ2o3UmQxRjM4cXdhSWlwVnlQcjNEMTBaOU96REpmZExHeUlmMkxhYnJYMVdzeWFmMDh5ZDAyb0hVY2hWVjJRSjNtdGtn?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "優分析 UAnalyze"
+       },
+       {
+        "title": "【瑞祺電通FY2026 Q3 法說會】瑞祺電通Q3營收17.06億元年增76.6%創新高，11月再簽9億元五年新約，2027年營收拚雙位數高成長 - BigGo 財經",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdUI0cTRiZUVZbFdtNEI5cE11MUhDVDZrLVBVMG4wWjE5dWVpdGhwdnA5ZUs5MXNKVVYyUjQ0NEx2ZTcxMGswNmtBVTBzbG9YSWJUbjBWcld6aXdCa0R3NF8tNkVBdw?oc=5",
+        "date": "Tue, 08 Dec 2026",
+        "source": "BigGo 財經"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-29 17:01"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 28.6 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率 1.2%，上漲力道普通——書中建議減少單次購買量",
+     "starred": true
+    }
+   ],
+   "score": 82,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "market": "台股",
+  "type": "買進候選",
+  "ticker": "6199.TWO",
+  "name": "天品",
+  "note": "檢核 75/100，強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 190.5 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 59%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "近9年平均年成長 37%，成長年份占 43%（成長不夠穩定）",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近四季獲利年增 2277%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近3期季營收年增 1172%、558%、193%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "近3季獲利年增 -185%、45%、1016%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "AI 判斷（僅供參考，請複核依據）：證據不足，無法確認其獲利成長是否來自結構性變化。",
+     "starred": true,
+     "ai": {
+      "grade": "T",
+      "one_line": "證據不足，無法確認其獲利成長是否來自結構性變化。",
+      "analysis": "根據提供的證據，天品近期的營收與獲利雖有劇烈波動，但缺乏具體的新聞或財報細節來解釋其成長驅動力。提供的業務簡介僅提及殯葬與相關服務，並無說明市占率提升或商業模式變革等結構性因素。由於證據完全不足以判斷成長是否來自結構性變化，無法給予 O 或 X 的評級。因此依規定判定為 T。",
+      "risks": "1. 營運數字波動劇烈，缺乏穩定性。2. 缺乏公開新聞與詳細業務數據支持，資訊透明度不足。",
+      "sources": [],
+      "all_news": [],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-29 17:01"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 16.6 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率 1.2%，上漲力道普通——書中建議減少單次購買量",
+     "starred": true
+    }
+   ],
+   "score": 75,
+   "verdict": "強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量"
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "market": "台股",
+  "type": "買進候選",
+  "ticker": "5353.TWO",
+  "name": "台林",
+  "note": "檢核 71/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 38.25 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 71%（目標≥60%），平穩期品質 81%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近9年平均年成長 33%，成長年份占 62%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近四季獲利年增 31%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "近3期季營收年增 -4%、16%、12%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近3季獲利年增 16%、-5%、-15%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "M",
+     "symbol": "人工",
+     "detail": "需人工確認：看公司法說會/財報說明，判斷成長理由能否用一句話說清楚（書 p.131-146）",
+     "starred": true
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 22.0 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率 1.2%，上漲力道普通——書中建議減少單次購買量",
+     "starred": true
+    }
+   ],
+   "score": 71,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "market": "台股",
+  "type": "箱型訊號",
+  "ticker": "2254.TW",
+  "name": "巨鎧精密-創",
+  "note": "準備交叉向上，距3年收盤高 100.0%（K 97.26／D 97.87）"
+ },
+ {
+  "date": "2026-12-28",
+  "market": "台股",
+  "type": "箱型訊號",
+  "ticker": "4198.TWO",
+  "name": "欣大健康",
+  "note": "準備交叉向上，距3年收盤高 100.0%（K 95.31／D 95.84）"
+ },
+ {
+  "date": "2026-12-28",
+  "market": "台股",
+  "type": "箱型訊號",
+  "ticker": "4105.TWO",
+  "name": "東洋",
+  "note": "準備交叉向上，距3年收盤高 99.89%（K 88.47／D 88.82）"
+ },
+ {
+  "date": "2026-12-28",
+  "market": "台股",
+  "type": "箱型訊號",
+  "ticker": "1730.TW",
+  "name": "花仙子",
+  "note": "剛黃金交叉，距3年收盤高 97.3%（K 76.33／D 74.17）"
+ },
+ {
+  "date": "2026-12-28",
+  "market": "台股",
+  "type": "箱型訊號",
+  "ticker": "2033.TW",
+  "name": "佳大",
+  "note": "剛黃金交叉，距3年收盤高 97.02%（K 60.01／D 49.7）"
+ },
+ {
+  "date": "2026-12-28",
+  "market": "台股",
+  "type": "箱型訊號",
+  "ticker": "6581.TW",
+  "name": "鋼聯",
+  "note": "準備交叉向上，距3年收盤高 96.46%（K 32.21／D 33.27）"
+ },
+ {
+  "date": "2026-12-28",
   "market": "台股",
   "type": "綜合訊號",
   "ticker": "6581.TW",
