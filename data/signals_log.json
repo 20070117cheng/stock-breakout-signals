@@ -1,1617 +1,5 @@
 [
  {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "綜合訊號",
-  "ticker": "DIS",
-  "name": "Walt Disney Company (The)",
-  "note": "雙策略檢核通過：剛黃金交叉，距3年高 98.24%"
- },
- {
-  "date": "2026-12-21",
-  "market": "美股",
-  "type": "綜合訊號",
-  "ticker": "NDAQ",
-  "name": "Nasdaq, Inc.",
-  "note": "雙策略檢核通過：剛黃金交叉，距3年高 96.77%"
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "6782.TW",
-  "name": "視陽",
-  "note": "檢核 93/100，強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 347.5 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 61%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近4年平均年成長 45%，成長年份占 67%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近四季獲利年增 45%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近3期季營收年增 30%、18%、28%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近3季獲利年增 41%、54%、32%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：視陽受惠於矽水膠彩拋訂單爆單與新產能持續開出，帶動營收與獲利結構性成長。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "視陽受惠於矽水膠彩拋訂單爆單與新產能持續開出，帶動營收與獲利結構性成長。",
-      "analysis": "根據新聞證據，視陽近期的營運成長主要來自於「彩拋訂單爆單」以及「新產能挹注及擴產效益」（如第三廠啟動與月產能提升至8,000萬片），這屬於結構性的市占提升與產能擴張，而非單純的景氣循環。各項財務數據如近四季獲利年增45%及11月營收創高，皆與產能擴充和訂單強勁的業務面發展相符。因此，其成長理由符合單一明確且非景氣發言的標準。證據顯示公司正處於產能擴充與客戶出貨增加的上升軌道中。",
-      "risks": "1. 擴產後若終端需求不如預期可能面臨產能過剩與折舊壓力。 2. 訂單過度集中或少數客戶拉貨波動可能影響短期營收穩定度。",
-      "sources": [
-       {
-        "title": "視陽法說／Q3 EPS 衝 6.32 元創新高，彩拋訂單爆單！明年 Q1 月產能衝 8,000 萬片、啟動第三廠｜股市話題 - 永豐金證券",
-        "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxNcXEtaVFPd0p1cmF4SkJuTlRvOUNiVW5FaFJydlU2Y1FkcTlhMjRjd2E4dmdUcjR3Rl9EVDlTbkdvMnptNVRTcXRQdUlKTWZfWFU0al9nLXBEMXlZM3RxTUx2VUVSY2lpOHRFcE41WGlFampoNXZKN3pQYWxKdFIzY0d6X1piM0lfc2RYaDJRbDhRbWdOb2haU2dKdF9xREN3SEZVVm5xT0ZEa3FGUkR0U1phSUlLcEppQXVXQWk5NXVjVGM3cDl4eXl4SlB1bXZSZU5nSy1OSmxIVVI0S1hpVVBRVTJfUzJiVGlMMGhjcno1QmVTazBHQjg5Wl94dzc4c25BSHl2Z0RIUlVoN3FjUVZrakZzSWZqbFU5RU5QLWUzTnJIMkJBbVFObGNqcGhuWXZFM0x2TXI3N1RfUnNMSnRLZW1lTzJkMzFvSkZ0RWJjcmwzczBGYWdsWHpHQUFGRkc3ZngzTVc1Z1B6Rnh3RlEzUnI4ZGhhdEt0LUdvbVlyWTB3Y2FZQnVvM0xsY3JEZGh5QzY2bS04WDlpSkxwNXRvdUpkaGpwSEE2UjZkRGRkOU91SDV0N0NjNmUwVUVRLS1IYlRTQ0U2WkNOTFlQOWYtNVlYWXQzUmFIbVlmZG9HN3lQOXUwTGU2SjlnbFB5NmxsWnhJUmYxMXhtM2lZVEtNUThMLWFVa1JXYnA3X25xbThQSFJEM3YtcFMzYTFfMDZF?oc=5",
-        "date": "Thu, 19 Nov 2026",
-        "source": "永豐金證券"
-       },
-       {
-        "title": "【即時新聞】視陽受惠新產能挹注及客戶出貨增，11月營收衝破6.2億元創高 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWGs5dlBwcUVHd05EQVF1SF9fV3UxSG9kWWFpZVBVTHE1d1ROaXBxbGQ3b0lSZzdfRmVKNVRFM1ZiUHR1Nkg4VUxHZVQ4Q2tiT1lPd2xqTng4WkZXNjhEYmxDU3lxajk4dm5TckdfSXVOdE54SHliSE9Da1pRaGc0NkRzd0Z0MjJmQjB4bXoxeUo?oc=5",
-        "date": "Thu, 17 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "視陽擴產效益續顯，看Q4、明年Q1營收季季高 - 頭條新聞 - 新聞 - MoneyDJ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRGxneTVVb3ZTdGZHc0NGNngtV1FLbXZJclVSLVJ4eFBGaU9MM0tQTlVKdHVramd4blpzd002ZjNiUHV5U2lYV0NNUERzZ0I3a1VvaWtoNklIRlVDb2RTcWNldl96RDRmY2hZUVgyTWJPWGNFVnRrUlFKWkNYdVd4N3lMTHBpUGdCREtzcnI0empIZw?oc=5",
-        "date": "Wed, 18 Nov 2026",
-        "source": "MoneyDJ"
-       },
-       {
-        "title": "《業績-生醫》視陽11月營收為6.24億元，年增55.57% - 富聯網",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWTktM1R5VFhNSVl2Znp2Zk5RUlFGNUhhYldKT1B4WHc4T2hFMGo5RnY4M0VBZEhlaEd2UllpaDZNS203UkpyQ3ItUmM5M1hla3ZzWTNTV3UtVUJYX0pqWWE0TndCWTRrYTZjNXFRYjVFZlZWeC1xRHowbEx4clFHS0wzYXlkZVJ0?oc=5",
-        "date": "Tue, 08 Dec 2026",
-        "source": "富聯網"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "視陽法說／Q3 EPS 衝 6.32 元創新高，彩拋訂單爆單！明年 Q1 月產能衝 8,000 萬片、啟動第三廠｜股市話題 - 永豐金證券",
-        "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxNcXEtaVFPd0p1cmF4SkJuTlRvOUNiVW5FaFJydlU2Y1FkcTlhMjRjd2E4dmdUcjR3Rl9EVDlTbkdvMnptNVRTcXRQdUlKTWZfWFU0al9nLXBEMXlZM3RxTUx2VUVSY2lpOHRFcE41WGlFampoNXZKN3pQYWxKdFIzY0d6X1piM0lfc2RYaDJRbDhRbWdOb2haU2dKdF9xREN3SEZVVm5xT0ZEa3FGUkR0U1phSUlLcEppQXVXQWk5NXVjVGM3cDl4eXl4SlB1bXZSZU5nSy1OSmxIVVI0S1hpVVBRVTJfUzJiVGlMMGhjcno1QmVTazBHQjg5Wl94dzc4c25BSHl2Z0RIUlVoN3FjUVZrakZzSWZqbFU5RU5QLWUzTnJIMkJBbVFObGNqcGhuWXZFM0x2TXI3N1RfUnNMSnRLZW1lTzJkMzFvSkZ0RWJjcmwzczBGYWdsWHpHQUFGRkc3ZngzTVc1Z1B6Rnh3RlEzUnI4ZGhhdEt0LUdvbVlyWTB3Y2FZQnVvM0xsY3JEZGh5QzY2bS04WDlpSkxwNXRvdUpkaGpwSEE2UjZkRGRkOU91SDV0N0NjNmUwVUVRLS1IYlRTQ0U2WkNOTFlQOWYtNVlYWXQzUmFIbVlmZG9HN3lQOXUwTGU2SjlnbFB5NmxsWnhJUmYxMXhtM2lZVEtNUThMLWFVa1JXYnA3X25xbThQSFJEM3YtcFMzYTFfMDZF?oc=5",
-        "date": "Thu, 19 Nov 2026",
-        "source": "永豐金證券"
-       },
-       {
-        "title": "營運動能續強 法人調升視陽獲利預估值及目標價 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12NTBSbFQzSEVNSUNpUmtrWnMwZFFVUnN0MW9UUzh6ZkFXY0Jwb1Z2dTVrWUpBOGs2aGZlRmZZSVZIWGVCR29OS3F1VUNobHhFTlNKOGFnWGI4QdIBX0FVX3lxTFB1TkJNb3RxT3BEeHVVZmNKTTh5RzRYTG5pNkc2azNNZDROejdLbXhqUFlIRV9hckYwTGlfRjNiZi1LVmJKbTNnUlNRQXpob2M5SV9kWFF2bTNCLTdHeVhF?oc=5",
-        "date": "Thu, 17 Dec 2026",
-        "source": "經濟日報"
-       },
-       {
-        "title": "【即時新聞】視陽受惠新產能挹注及客戶出貨增，11月營收衝破6.2億元創高 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWGs5dlBwcUVHd05EQVF1SF9fV3UxSG9kWWFpZVBVTHE1d1ROaXBxbGQ3b0lSZzdfRmVKNVRFM1ZiUHR1Nkg4VUxHZVQ4Q2tiT1lPd2xqTng4WkZXNjhEYmxDU3lxajk4dm5TckdfSXVOdE54SHliSE9Da1pRaGc0NkRzd0Z0MjJmQjB4bXoxeUo?oc=5",
-        "date": "Thu, 17 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "視陽擴產效益續顯，看Q4、明年Q1營收季季高 - 頭條新聞 - 新聞 - MoneyDJ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRGxneTVVb3ZTdGZHc0NGNngtV1FLbXZJclVSLVJ4eFBGaU9MM0tQTlVKdHVramd4blpzd002ZjNiUHV5U2lYV0NNUERzZ0I3a1VvaWtoNklIRlVDb2RTcWNldl96RDRmY2hZUVgyTWJPWGNFVnRrUlFKWkNYdVd4N3lMTHBpUGdCREtzcnI0empIZw?oc=5",
-        "date": "Wed, 18 Nov 2026",
-        "source": "MoneyDJ"
-       },
-       {
-        "title": "6782 視陽- 【即時新聞】視陽受惠新產能挹注及客戶出貨增，11月營收衝破6.2億元創高- 股市爆料同學會 - CMoney",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yT3BHMUtLY1AtSklaaDktYzBiWWRxSW1mM0VMMGpDeDF5OXhDY0tsNm9JTURFTG00alpfUkxlemcyZGJfMTFDdmotM0V6RkVHTVc1czJKSDI?oc=5",
-        "date": "Thu, 17 Dec 2026",
-        "source": "CMoney"
-       },
-       {
-        "title": "視陽 2026-08-21 法說會 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMzRtUE5wdkxYSUpWTVk4TDQ2LTd3YjNVb0ZTMXRWbUltSHRJM3hQdDVUSFpUdjY4SGd2NGlWWmMzZERQMHYxM2tyaUl0T1kwQ1F5eW5QY2c5MExuN0ZnVHJoU1liM1NRZUVuZFk2QXFIeFlvaVVpMDg0ZzV5TnE5WG54NDE?oc=5",
-        "date": "Fri, 21 Aug 2026",
-        "source": "BigGo 財經"
-       },
-       {
-        "title": "《業績-生醫》視陽11月營收為6.24億元，年增55.57% - 富聯網",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWTktM1R5VFhNSVl2Znp2Zk5RUlFGNUhhYldKT1B4WHc4T2hFMGo5RnY4M0VBZEhlaEd2UllpaDZNS203UkpyQ3ItUmM5M1hla3ZzWTNTV3UtVUJYX0pqWWE0TndCWTRrYTZjNXFRYjVFZlZWeC1xRHowbEx4clFHS0wzYXlkZVJ0?oc=5",
-        "date": "Tue, 08 Dec 2026",
-        "source": "富聯網"
-       },
-       {
-        "title": "【視陽法說會重點內容備忘錄】20260313 - 富果直送",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53SWlfbnU1ajJoODR0aHdmYTZ5OWlCc3FyNGUzTGlicHVLUFA5eG1jd1gzTU96NXQ5cGdTX20tVXFEZHl1SkRjT3hoZWo5UUlDbGJ3bE9HTXg1am5uUC1kZUgtdGJIMnc?oc=5",
-        "date": "Fri, 13 Mar 2026",
-        "source": "富果直送"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-12-22 04:14"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 18.5 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 93,
-   "verdict": "強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "6183.TW",
-  "name": "關貿",
-  "note": "檢核 82/100，強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 122.5 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 91%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近9年平均年成長 12%，成長年份占 100%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近四季獲利年增 26%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3期季營收年增 6%、12%、21%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3季獲利年增 16%、50%、28%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：關貿未來獲利將受惠於AI與資安應用的落地而穩健成長。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "關貿未來獲利將受惠於AI與資安應用的落地而穩健成長。",
-      "analysis": "根據提供的證據，關貿近9年獲利維持100%正成長且近期營收與獲利持續創高，顯示具備長期成長軌跡。成長理由並非僅依賴景氣循環，而是來自結構性變化，即AI與資安技術落地（AI Family）帶動的業務升級與動能。新聞明確指出AI與資安落地為後續成長動能，符合以一句話說清楚且非景氣發言的標準。因此，本分析師判定其符合第⑦項標準。",
-      "risks": "AI與資安相關新服務的實際變現進度不如預期，以及資安技術競爭加劇可能侵蝕毛利率。",
-      "sources": [
-       {
-        "title": "關貿受惠AI/資安落地，助後續成長動能 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlBrTGZodzMzYjNWZGFOZV95TlVnWk03bHliWmhabEVRdHdDZWFaSWtINDZJbWV6akM0U0JFWFZEUW1WOUxYOE5BVU13LU5GMU9WLTRJbmtCMHJVUUZWd0l3REFUMmJwSlpRWHJ5UFV0T1JLbTZ1XzVkM1ZkbVdNLWk5bTUzSXZPWjhxUDV5dTZUZw?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "MoneyDJ理財網"
-       },
-       {
-        "title": "關貿網路營收獲利雙創高每股配息3.55元 AI Family為未來成長動能 - 中華新聞雲／中華日報",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MdXlwMUx4WDFsOG84c2Iwdk5DeXI0a09mbGI3OG55QlFSV3didmhaZEFibF9RZGxMei00UUN2dEJOdlFaWEhwazhDX2ZpUHJQdVE?oc=5",
-        "date": "Tue, 30 Jun 2026",
-        "source": "中華新聞雲／中華日報"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "關貿受惠AI/資安落地，助後續成長動能 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlBrTGZodzMzYjNWZGFOZV95TlVnWk03bHliWmhabEVRdHdDZWFaSWtINDZJbWV6akM0U0JFWFZEUW1WOUxYOE5BVU13LU5GMU9WLTRJbmtCMHJVUUZWd0l3REFUMmJwSlpRWHJ5UFV0T1JLbTZ1XzVkM1ZkbVdNLWk5bTUzSXZPWjhxUDV5dTZUZw?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "MoneyDJ理財網"
-       },
-       {
-        "title": "【關貿FY2026 H1 法說會】獲利飆33%締新猷、股利3.55元9月發放，7月營收激增42.5%點燃下半年動能 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mRFN2RWsyMG1mUnRNX29JTHVTSjhNOUZJQ280RXUzeFItVXp5NnV5eDJOQ1lvVUJiYnhyVHFIakVjTHJSQlFHakp5Q2pnYzJyVW9yQ241aUYwVDNhbFJPVGFnUDY1QQ?oc=5",
-        "date": "Tue, 11 Aug 2026",
-        "source": "BigGo 財經"
-       },
-       {
-        "title": "【關貿法說會重點內容備忘錄】20260512 - 富果直送",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTeXZqa3k2ZFZqSzFiWWUyS1M3WFBDTGdxMXRGbnFrYWEwZ09pMEtMZGhZOHQ3OU53aVVwUkc2U0VtMEYwNmZJZUhhcEhyLTRXYUJMeTJtUnpXR281MklIbkx2MXlKcWM?oc=5",
-        "date": "Tue, 12 May 2026",
-        "source": "富果直送"
-       },
-       {
-        "title": "關貿網路營收獲利雙創高每股配息3.55元 AI Family為未來成長動能 - 中華新聞雲／中華日報",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MdXlwMUx4WDFsOG84c2Iwdk5DeXI0a09mbGI3OG55QlFSV3didmhaZEFibF9RZGxMei00UUN2dEJOdlFaWEhwazhDX2ZpUHJQdVE?oc=5",
-        "date": "Tue, 30 Jun 2026",
-        "source": "中華新聞雲／中華日報"
-       },
-       {
-        "title": "關貿營收、獲利續創新高 今年3大主軸拼成長 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxVUY5Ykc0SXZFeWtrUk9DOXM4RlA5LUxyLW9YMW4zaEhCWUZHRTIyLVY1czRZSjdWNExnZ056Q1k5OFp3OUljUGlKRTExU2poenA0aG5XVjNOUGl3SWZR0gFkQVVfeXFMUHZGS3VvWl8yWURtdzVqX2t5SWt4VnF4Mm5IeC04cllid3h6OXJoNHRLTGhGNXRPcmN0MFlmNGYzM3pQc3pXbFEyckVxOHlRNUJfdXFkY1A5d0I2a3JjWlV2RE9rZg?oc=5",
-        "date": "Fri, 13 Mar 2026",
-        "source": "自由財經"
-       },
-       {
-        "title": "關貿11月營收3.06億元年增36.13% 1—11月達27.47億元 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wMElQM0FLUFlENW05ZFJCMmZoZW1uLVVESWFUOXNhY0lQbUg4LTh2UHN5VXNHbnhEbC1HTXEwR09OLVBEcS1fQ0lKcjlqajQ?oc=5",
-        "date": "Wed, 09 Dec 2026",
-        "source": "鉅亨網"
-       },
-       {
-        "title": "營收：關貿(6183)11月營收3億550萬元，月增率34.71%，年增率36.13% - 富聯網",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNFdyeTEtSHg0LWZ0cktfWW4yeW01ams0aHF3ZXpVNjJ2LUhKMlJ5Wk96TE01Q3BzS3JlR3V3cWtWMUw1OFd2Sk5lcjM4aWxFQk9KUlhxNUdLRmNPOFptSDgwUVVYdjV5V0p1UXZMSVI4d1JkT2lWZGk2amJXazlxaml3YV8xa2M2?oc=5",
-        "date": "Tue, 08 Dec 2026",
-        "source": "富聯網"
-       },
-       {
-        "title": "營收速報 - 關貿(6183)7月營收3.47億元年增率高達42.52％｜新聞快訊｜豐雲學堂 - 永豐金證券",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxTWVFa1JvZmpzNlk5R0pOUDhGNHpGOE82cjZ5ZUhYelk4UXplbHM1VGpyQkVNcFVmMm1TemItMkpPYzRuRWF0QzFaSG8wb2JwcnNSdFpSdE9oMlZQZ0ZtTnVSYlprazZIN1pVZjBYaThQakduSkE?oc=5",
-        "date": "Fri, 07 Aug 2026",
-        "source": "永豐金證券"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-12-22 04:15"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 25.3 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 82,
-   "verdict": "強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "6199.TWO",
-  "name": "天品",
-  "note": "檢核 82/100，強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 188.5 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 60%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近9年平均年成長 37%，成長年份占 43%（成長不夠穩定）",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近四季獲利年增 2277%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近3期季營收年增 1172%、558%、193%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3季獲利年增 -185%、45%、1016%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：天品受惠於AI伺服器液冷設備清洗訂單的大舉挹注，推動業務轉型與獲利結構性成長。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "天品受惠於AI伺服器液冷設備清洗訂單的大舉挹注，推動業務轉型與獲利結構性成長。",
-      "analysis": "根據新聞證據，天品雖然傳統業務為生命紀念服務，但近期營收與獲利暴增主因來自AI伺服器液冷潔淨訂單的強勁挹注。此成長動能來自於AI伺服器基礎建設的產業趨勢與市占提升，屬於商業模式與產品線擴展的結構性變化。近四季獲利與營收年增率皆呈現顯著爆發，且訂單能見度延續至第四季，符合標準中要求的一句話說清楚且非單純景氣發言的條件。因此判定其未來獲利能穩健成長。",
-      "risks": "AI液冷清洗訂單的續航力與毛利率變動、新業務轉型後的營運穩定度。",
-      "sources": [
-       {
-        "title": "【10:58 即時新聞】天品(6199)平盤小漲，AI液冷與獲利爆發成焦點 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0hCaEtvTGJOWm9lNDc0YXNtR2R6WjVla2tsdjlfLXYxRUdmN3J5NDBLSWE3SFRTYzdZN0FsVHhoOW5kNE5TMFA5WEpJZy1lTmFoczVETDV5T3BNeGFaUDhzVVh1ZUpUVlZ4eTh5WFN2Q2JOQUFFLTlDUEt6THI5eURQdTlHdHYxQVp1akln?oc=5",
-        "date": "Mon, 07 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "6199 天品- 【即時新聞】天品11月營收飆增117%！AI伺服器液冷潔淨訂單大舉挹注- 股市爆料同學會 - CMoney",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HVll1T2ZTbWRBVnNzZlpDRGpzZ0sxSk83ZURHVEtaVWtqaUxWbEZMSFY4VGpxQ0NLLWRocTJSTDA0V3dFT0VZdDVCa0tuOTBHblVEc2pXSk8?oc=5",
-        "date": "Thu, 10 Dec 2026",
-        "source": "CMoney"
-       },
-       {
-        "title": "天品7月營收雙增；伺服器液冷清洗能見度達Q4 - MoneyDJ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDJ1NlM5cS1KZ1hlMTlVQU1vdkRDLURMZ1kxQ2NJQ1dwb0JsM0p0MU41WGctNk9ycDd2dnNISTRqZTlabTV4aDJySTQtZzlpT2E0UmpMTkxBbkJlQ1poMnc5NTZrTUZJLTRGbDlsVUZ0QmxVaTF0cVBnZThoWXJkanBSdmtOeExlSG1WVHZfUUJMUQ?oc=5",
-        "date": "Tue, 11 Aug 2026",
-        "source": "MoneyDJ"
-       },
-       {
-        "title": "【天品 FY2026 Q3 法說會】AI清洗業務爆發 前三季EPS 11.6元 年增逾25倍 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsWTdzVTc2QVBlRzNNeTRUaTFQSWZobEZSRXUzNGs3dXpYQUZUN2dxaU9fZ2JyOS1yaXdubDlmcFNFWUw5dW91bkNxVkhuU083QW05SzI3aGNwc0JwSktTdnUySjZ6QQ?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "BigGo 財經"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "天品 2026-12-21 法說會 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQXzJ4bW9fR19rWmJXejlWaWdFZzF2YnJuQ1hsWEI1MUFMT3Rlc3Fyc0hSWUJ6SGhUNTY0Vk44NEx2Q2wyX1hsRjh3eFdtbkF5RXo4ejhLZmcwaWljekc2enZvXzhYZ1FVMkV5VEhsYmR4TkhGMm9ybEU2YnA0bnk3YWdRN1M?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "BigGo 財經"
-       },
-       {
-        "title": "【天品法說會重點內容備忘錄】未來展望趨勢 20261221 - 富果直送",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85amFsQ3BqUlJpYjFHWG9XeHlwcjczWWxacUJYelN5SWN0X0twYjQ3OUVmdmxKVTVSeFhYY2J5UE4zZzZUVFRvNVlPN1pvZG12YU5iSGJKdEZHUDFaeGN3dWRTTFdRWkk?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "富果直送"
-       },
-       {
-        "title": "天品營收／11月0.94億元 月增2.03%、年增117.19% - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIR19GSGFGU3hYTXY3ZGRRMEswOWs3RVBoSnZVLU9wWWh5Vl9iNzcweWtNc2QwR1NsYjU0NXZZeTVTYjdPQVIyck92R2g4R1l4N2t4WDhfaDlIZWvSAWBBVV95cUxOZzUwOVp1R0dzN01IdTFRN2k3bzUtMVp4TkNwcGVna3pLb1F5T21HWU5QZU9pSzVtMzE0Tm5kcXRJeXNYaWdEcWRKQ3dpdW05Y1huQ1FyRFpQMnRnWWVVU3U?oc=5",
-        "date": "Thu, 10 Dec 2026",
-        "source": "經濟日報"
-       },
-       {
-        "title": "營收速報 - 天品(6199)9月營收8,573萬元年增率高達146.61％｜新聞快訊｜豐雲學堂 - 永豐金證券",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HaFJOcnB6N25ITDk0T0pVMldCd3ZyMFF2Q0RvMTg5MWRpeGZrTEZYVjBPZGxFVGxab3Zib0p1RTA3Mmt3ZGhFN1lFVUFqZHpjSEgzbXVMcHJ0T2YtY3l3dWxEVTF0QVhUdE1RZmZwbS01akk0QVE?oc=5",
-        "date": "Mon, 12 Oct 2026",
-        "source": "永豐金證券"
-       },
-       {
-        "title": "【10:58 即時新聞】天品(6199)平盤小漲，AI液冷與獲利爆發成焦點 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0hCaEtvTGJOWm9lNDc0YXNtR2R6WjVla2tsdjlfLXYxRUdmN3J5NDBLSWE3SFRTYzdZN0FsVHhoOW5kNE5TMFA5WEpJZy1lTmFoczVETDV5T3BNeGFaUDhzVVh1ZUpUVlZ4eTh5WFN2Q2JOQUFFLTlDUEt6THI5eURQdTlHdHYxQVp1akln?oc=5",
-        "date": "Mon, 07 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "6199 天品- 【即時新聞】天品11月營收飆增117%！AI伺服器液冷潔淨訂單大舉挹注- 股市爆料同學會 - CMoney",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HVll1T2ZTbWRBVnNzZlpDRGpzZ0sxSk83ZURHVEtaVWtqaUxWbEZMSFY4VGpxQ0NLLWRocTJSTDA0V3dFT0VZdDVCa0tuOTBHblVEc2pXSk8?oc=5",
-        "date": "Thu, 10 Dec 2026",
-        "source": "CMoney"
-       },
-       {
-        "title": "天品7月營收雙增；伺服器液冷清洗能見度達Q4 - MoneyDJ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDJ1NlM5cS1KZ1hlMTlVQU1vdkRDLURMZ1kxQ2NJQ1dwb0JsM0p0MU41WGctNk9ycDd2dnNISTRqZTlabTV4aDJySTQtZzlpT2E0UmpMTkxBbkJlQ1poMnc5NTZrTUZJLTRGbDlsVUZ0QmxVaTF0cVBnZThoWXJkanBSdmtOeExlSG1WVHZfUUJMUQ?oc=5",
-        "date": "Tue, 11 Aug 2026",
-        "source": "MoneyDJ"
-       },
-       {
-        "title": "【天品 FY2026 Q3 法說會】AI清洗業務爆發 前三季EPS 11.6元 年增逾25倍 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsWTdzVTc2QVBlRzNNeTRUaTFQSWZobEZSRXUzNGs3dXpYQUZUN2dxaU9fZ2JyOS1yaXdubDlmcFNFWUw5dW91bkNxVkhuU083QW05SzI3aGNwc0JwSktTdnUySjZ6QQ?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "BigGo 財經"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-12-22 04:15"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 16.4 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 82,
-   "verdict": "強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "7714.TWO",
-  "name": "創泓科技",
-  "note": "檢核 82/100，強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 240 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 52%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "N",
-     "symbol": "—",
-     "detail": "年度獲利資料不足",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近四季獲利年增 38%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3期季營收年增 6%、41%、38%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近3季獲利年增 54%、53%、70%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：網攻頻傳帶動資安需求，推升公司專業資安軟硬體代理業務展現結構性成長。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "網攻頻傳帶動資安需求，推升公司專業資安軟硬體代理業務展現結構性成長。",
-      "analysis": "根據新聞證據，創泓科技的獲利成長來自於資安需求帶動，而非單純的景氣循環。近四季獲利年增達到38%，且最新11月單月EPS創掛牌新高、淨利年增134%，顯示企業與組織對資訊安全的持續投入已轉化為實質的業績表現。此成長源自資安威脅增加的結構性產業趨勢，符合保守分析師對長期需求穩健成長的要求。成長理由明確且能用一句話完整說明。",
-      "risks": "資安代理產品線競爭加劇可能侵蝕毛利率；若資安預算增長放緩，將直接影響未來營運動能。",
-      "sources": [
-       {
-        "title": "【即時新聞】創泓科技11月EPS達1.25元創掛牌新高！資安需求帶動獲利年增134% - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ0hlSFB3UUpwUVZmXzhtRkJiVkpmWFkySGtfZzB3SnlGRF9FYlQtb1NjckNXRDZ1M3pqSzE1R0YtRzlkcnJsYTFnVFN2TW1VTkF3RFB2cDhWbzJtNUdIc041eGI0bG1ZOFRYWTJ1M2VtNktISDdjZ0N0LWxKOEdpQlN2MVBobWRtNFljVjY3REE?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "創泓科11月EPS 1.25元，今/明年營運看增雙位數 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1REc1ctRmlkNjVpNExfdktWaVh5Vjh0WDZ6d3Rfam1TRTVqaERNNjFMbW52ZGZrTFJkZ09Jek5zNzR4SmtIbU9IQzAzMHFZQjFHMFRfMmZBT3ZwMnM0WlI0M0czdUZXZ3VfMlZ2QnpCQ0lVNDk3X1htY2ZzdXFkbnhsQWVSclpKeGFTVXEyN3NvUQ?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "MoneyDJ理財網"
-       },
-       {
-        "title": "飆股幕後》網攻頻傳帶動資安商機 創泓一個月漲近一倍 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEUExXTUUzYlJTcGlNcnYxN0VIVUoybTVyNFFBWFB2Yk5MMDVuVEFRNWVSZXFjOGYzcUREY1ZnRXA0OW4tZW9sMHJrWUpfejNlQ1gwcTd30gFbQVVfeXFMT2s4Yzh2NWxVeW80UWZrdmFSa0tHdGI0RU04U19GMWJ0aE8tZmZoYnd1Mzl1eXJPcVUxNWlhQlBHM0tjWXAzMldTaE9ydTl1Z1B4ZjVLZDVUdkVFWQ?oc=5",
-        "date": "Fri, 18 Dec 2026",
-        "source": "自由財經"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "【即時新聞】創泓科技11月EPS達1.25元創掛牌新高！資安需求帶動獲利年增134% - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ0hlSFB3UUpwUVZmXzhtRkJiVkpmWFkySGtfZzB3SnlGRF9FYlQtb1NjckNXRDZ1M3pqSzE1R0YtRzlkcnJsYTFnVFN2TW1VTkF3RFB2cDhWbzJtNUdIc041eGI0bG1ZOFRYWTJ1M2VtNktISDdjZ0N0LWxKOEdpQlN2MVBobWRtNFljVjY3REE?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "創泓科技獲利／11月淨利2,627萬元、年增134% 每股純益1.25元 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KSmhRU0VoOEkweXNjYk8zRVRqb1ZuZFphalVkN2lELWRpNGdQd3lMNzF5ektnaEl5clhjdlNGY0xDenlSTWNOSUNGa24zSkxaMW5ENkhnbkRpYTDSAWBBVV95cUxPbWUxQV9mcktVWk5aWGxlZkFILXl3NnFORThEMkE4OXdvRW9ESEN0VGl6Tm5GaDVhRjdkM1pESmhhejR1YnJDRUNNZ0RsWS10Wms1bE9iUVhqbUgxaFduRlk?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "經濟日報"
-       },
-       {
-        "title": "創泓科11月EPS 1.25元，今/明年營運看增雙位數 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1REc1ctRmlkNjVpNExfdktWaVh5Vjh0WDZ6d3Rfam1TRTVqaERNNjFMbW52ZGZrTFJkZ09Jek5zNzR4SmtIbU9IQzAzMHFZQjFHMFRfMmZBT3ZwMnM0WlI0M0czdUZXZ3VfMlZ2QnpCQ0lVNDk3X1htY2ZzdXFkbnhsQWVSclpKeGFTVXEyN3NvUQ?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "MoneyDJ理財網"
-       },
-       {
-        "title": "【即時新聞】創泓科技公告11月自結獲利，淨利年增134%每股賺1.25元 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRjJ6MkVrY0Zsb0k5S3hVOHV2WGtaQzI0VzNYSHdMSkdobWNubF9VbXVvZzhyOWo2c1g1NXVnbTNMX3JRU25OYXJlWjhSV0tSWTZFdGR4YXNKZHE2TU4tV2taNnE3WUZRd0VsTEhNN3NDWjNrQTFWemIwZnVtVHp2Z0tOeFI0WE1rZm1EZDFXNk0?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "盈餘：創泓科技股價遭警示，自結11月歸屬母公司淨利2627萬元，EPS 1.25元 - 富聯網",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmx2TDRuTzdWTDVJZ1dpUE1JVnBkNkotek9rNGRLS2hqTnFuV0o1Y3RuN282V3BQZW43NzNwZ2M5LW80S2U2aGtEclpSS3hnak9YYTVXLUxFYUVxdjdIWEt4aldydXhRMkNSbzlVamZqdXlxemVlNncxV3RrdmhDSmtJOFJ2MlFw?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "富聯網"
-       },
-       {
-        "title": "飆股幕後》網攻頻傳帶動資安商機 創泓一個月漲近一倍 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEUExXTUUzYlJTcGlNcnYxN0VIVUoybTVyNFFBWFB2Yk5MMDVuVEFRNWVSZXFjOGYzcUREY1ZnRXA0OW4tZW9sMHJrWUpfejNlQ1gwcTd30gFbQVVfeXFMT2s4Yzh2NWxVeW80UWZrdmFSa0tHdGI0RU04U19GMWJ0aE8tZmZoYnd1Mzl1eXJPcVUxNWlhQlBHM0tjWXAzMldTaE9ydTl1Z1B4ZjVLZDVUdkVFWQ?oc=5",
-        "date": "Fri, 18 Dec 2026",
-        "source": "自由財經"
-       },
-       {
-        "title": "盤中速報 - 創泓科技(7714)股價拉至漲停，漲停價235.0元，成交2,736張 - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XaldLaS1YX3otMW9NSWVSZXkyYWUtczhRV210MGdraUlFSkZnMEtVamFwb2ZQVm1icmV2dGQyT0pJRzl0ODBWcDFPVXFWUG9LaTdrbDhhOG8xNUJRXzNaQk9JZVY?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "TradingView"
-       },
-       {
-        "title": "創泓上月 EPS 1.25元 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUktOQmRXU0JwUWk4dlY4dk1DaUZTdS1udXMySnpScmNZRzZRaVplZnZJa2djV2Z3RXlLdW5mN29wb3ZBVjE2MVU2dGJkcmFwZ2R5SDRDaUVmVGQ2c2laWk1RUXI0TXVFeDlkcEJIN0VSby10U2pVb0ZQQk5rampDbENR0gFgQVVfeXFMTm5tTDM1Z0ZwWk1sbUwyVkVkVTlKblRtTlpSelhvR1Zkd3JSWXBLYXFja3J3QUVvM3Fmd0UtSVB0V1BTb2VIa2NSVnpWYWVlamF5ZFBKaFFLTFc2SzJKWngt?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "經濟日報"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-12-22 04:16"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 26.8 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 82,
-   "verdict": "強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "6263.TWO",
-  "name": "普萊德",
-  "note": "檢核 71/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 218 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 77%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近9年平均年成長 8%，成長年份占 75%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近四季獲利年增 13%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3期季營收年增 -2%、8%、12%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3季獲利年增 -1%、27%、27%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：公司受惠於工業級網通、AI資安及400G等結構性技術升級需求，推動未來獲利穩健成長。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "公司受惠於工業級網通、AI資安及400G等結構性技術升級需求，推動未來獲利穩健成長。",
-      "analysis": "根據新聞證據，普萊德近期營收與前三季獲利創同期新高，展現成長動能。其成長並非依賴景氣循環，而是來自工業級網通、AI資安布局、400G及後量子資安商機等結構性產業趨勢發酵。近四季獲利年增13%及近期單月營收年增率亮眼，驗證了此轉型與市占提升的成效。因此，其未來獲利成長符合結構性變化的標準。",
-      "risks": "高階網通技術競爭加劇可能侵蝕毛利率，以及全球總體經濟波動對企業資本支出的影響。",
-      "sources": [
-       {
-        "title": "普萊德(6263)工業級網通與AI資安布局發酵 前三季獲利創同期新高 - 理財周刊",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xX21EckEwY1BJeEMya2hzTG1Pall2NUptWGZwaEdaRDBvb2I3ZEZsWWZ0bFIwbEdwQVFDY3QwWDFEV2IzMFdhU0lqRW54U3ZzWUVDS3NqOTEwaWpCTmZsc2Uyc2dqYnRHdEFKbjRWcw?oc=5",
-        "date": "Tue, 08 Dec 2026",
-        "source": "理財周刊"
-       },
-       {
-        "title": "普萊德11月營收寫次高；拓400G及後量子資安商機- 新聞 - MoneyDJ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTEI2bTNYY0ZCTm9QRWx4aTVzMUxiTXF3TlY4OEV4WklCSFpkdUNCelJ5LWNMSDVDS3dnRFRSdUo1WTVuOXNoT18tQkp5LUpENE9VOFM1ZzRVamx5UEprXzVMNS0xNkJhek1TZzlsUmtHenA5WkUtYnNpWmIyc01rLU9DV1g3YUNIc2ZoS1M3SnV3Zw?oc=5",
-        "date": "Tue, 08 Dec 2026",
-        "source": "MoneyDJ"
-       },
-       {
-        "title": "營收：普萊德(6263)11月營收2億0424萬元，月增率-1.57%，年增率28.84% - 富聯網",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzk2TkZ1MjZoWk53WjhUSFBsSXJOY2VUc1FMS0JnTk9VclRHUUNTSG1DN055WFNJdno0LUY4UEFhUlZkRUV1SWpZaGVjUGFxM0JhQXhxZ3h0MjZ2S2k1dVZsMTlfWXFlcWt5MldGUnFYZGlWWjNCRlFMbTBUTWRuemJlZENoZjlI?oc=5",
-        "date": "Mon, 07 Dec 2026",
-        "source": "富聯網"
-       },
-       {
-        "title": "【普萊德FY2026 Q2 法說會】7 月營收2.01 億創歷史新高！Q2 毛利率48% 颳近5 年高點，董事長喊「下半年看好」 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1SDRWaE5oTUg1MGwyenpzelYyNS1WRFZqN2FXQ00xWVpYM2s0MWhwNnRXYU9ya0NYSGtkc2ZkS1M0SXkwb3NuWlZ5VUVyM3Fqb0pHWDVKdjUzSWJLUFdTeFRyekNjZw?oc=5",
-        "date": "Wed, 12 Aug 2026",
-        "source": "BigGo 財經"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "【09:48 即時新聞】普萊德(6263)亮燈漲停，工業級網通成盤中焦點 - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMkVjUThGc1kwdkdodUNXRmlzUEZXSkp1RW5uZUNDNEZyX1c4eW5XTkZJVUhCSHB6ZmRPNVBQdVV4eHhfcTl0TVpGQjg3bE9MLVZ4YkhfY3FDWUU5bmc1MG9kU2xZNzJZZjZ0QWcyODJnR181ZFQ3d1ZUWm81NzZyajdxUVR5dzRjZFQwQ25B?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "【普萊德法說會重點內容備忘錄】未來展望趨勢 20260812 - 富果直送",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VZ1B1Qk94TUxVN0NGNVVuWWlJUUZ0ZTVhNU1feVFzLTBzdURoLXRCdEVwY1k1cm1UVWp4Sk9sY3M1MlVNdkFKanFEZ3BEeUVaRUUtZ21mSzdNR041b1FGNHQtZlRyaTg?oc=5",
-        "date": "Wed, 12 Aug 2026",
-        "source": "富果直送"
-       },
-       {
-        "title": "普萊德(6263)工業級網通與AI資安布局發酵 前三季獲利創同期新高 - 理財周刊",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xX21EckEwY1BJeEMya2hzTG1Pall2NUptWGZwaEdaRDBvb2I3ZEZsWWZ0bFIwbEdwQVFDY3QwWDFEV2IzMFdhU0lqRW54U3ZzWUVDS3NqOTEwaWpCTmZsc2Uyc2dqYnRHdEFKbjRWcw?oc=5",
-        "date": "Tue, 08 Dec 2026",
-        "source": "理財周刊"
-       },
-       {
-        "title": "普萊德11月營收寫次高；拓400G及後量子資安商機- 新聞 - MoneyDJ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTEI2bTNYY0ZCTm9QRWx4aTVzMUxiTXF3TlY4OEV4WklCSFpkdUNCelJ5LWNMSDVDS3dnRFRSdUo1WTVuOXNoT18tQkp5LUpENE9VOFM1ZzRVamx5UEprXzVMNS0xNkJhek1TZzlsUmtHenA5WkUtYnNpWmIyc01rLU9DV1g3YUNIc2ZoS1M3SnV3Zw?oc=5",
-        "date": "Tue, 08 Dec 2026",
-        "source": "MoneyDJ"
-       },
-       {
-        "title": "營收：普萊德(6263)11月營收2億0424萬元，月增率-1.57%，年增率28.84% - 富聯網",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzk2TkZ1MjZoWk53WjhUSFBsSXJOY2VUc1FMS0JnTk9VclRHUUNTSG1DN055WFNJdno0LUY4UEFhUlZkRUV1SWpZaGVjUGFxM0JhQXhxZ3h0MjZ2S2k1dVZsMTlfWXFlcWt5MldGUnFYZGlWWjNCRlFMbTBUTWRuemJlZENoZjlI?oc=5",
-        "date": "Mon, 07 Dec 2026",
-        "source": "富聯網"
-       },
-       {
-        "title": "普萊德法說會／看好 AI、後量子資安、低軌衛星等商機 未來持續成長 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SZWNFNE1aaVZBRHR1M0ZmZFduSjJPbmNnY3g1dVZZem5lZ1J1cjBmOTAxVWU5QWZaYjJZaDhlVDFJcWFvdElVWFVkZkpCUTFadkhlZHI0ZW1oZ9IBX0FVX3lxTE9zMEc2aXl2ZDJIdmVBMm05Xy1uVmhNdDltRUp4Vm5RLWFhdGpZazl5NXo4MDJ4M3JBWkp5c0VzY09BNm9ydmRaNTJLdnIyZkc2cHNybG5DYVdLWEJrXzVN?oc=5",
-        "date": "Wed, 12 Aug 2026",
-        "source": "經濟日報"
-       },
-       {
-        "title": "普萊德9月營收年增近一成，前三季創同期新高 - 台視全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLVg0T0NkckFtMTJZa3c5RjBiaUVnX1ZHM0YtbGdhWDlpbW5ENzdPczhoSE5YbWxTM05oRWhsX0F6LW1rQktaY1lKNE90ZVZkNC1jV3AydXdnd3BqZG8yWGRIY21QTVZNLVVRQ2h5NXI5U1VydVQ4M0hUUXF3NkpCZXB0UWNfUW1TX0kwdUFyX19Ldw?oc=5",
-        "date": "Wed, 07 Oct 2026",
-        "source": "台視全球資訊網"
-       },
-       {
-        "title": "【普萊德FY2026 Q2 法說會】7 月營收2.01 億創歷史新高！Q2 毛利率48% 颳近5 年高點，董事長喊「下半年看好」 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1SDRWaE5oTUg1MGwyenpzelYyNS1WRFZqN2FXQ00xWVpYM2s0MWhwNnRXYU9ya0NYSGtkc2ZkS1M0SXkwb3NuWlZ5VUVyM3Fqb0pHWDVKdjUzSWJLUFdTeFRyekNjZw?oc=5",
-        "date": "Wed, 12 Aug 2026",
-        "source": "BigGo 財經"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-12-22 04:17"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 23.4 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 71,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "6245.TWO",
-  "name": "立端",
-  "note": "檢核 71/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 159 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 70%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近9年平均年成長 10%，成長年份占 50%（成長不夠穩定）",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近四季獲利年增 4%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3期季營收年增 -10%、20%、42%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3季獲利年增 -30%、117%、78%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：立端受惠於AI代理與資安事件頻傳所引發的網安硬體換機潮，帶動B/B值破1.5並驅動營收與獲利結構性成長。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "立端受惠於AI代理與資安事件頻傳所引發的網安硬體換機潮，帶動B/B值破1.5並驅動營收與獲利結構性成長。",
-      "analysis": "根據新聞證據顯示，立端的核心成長動能來自於資安事件頻傳與AI代理（AI Agent）技術引發的網安硬體升級與防火牆換機潮。公司法說會明確指出B/B值已突破1.5，且近期單月營收年增率高達67.42%，第3季EPS季增70%，顯示此波成長並非單純景氣循環，而是由資安與AI應用帶動的結構性需求。成長理由能用一句話清楚說明，符合保守分析標準。過往財報顯示其成長穩定度稍低（近9年成長年份占50%），但近期結構性換機潮已明確顯現。",
-      "risks": "供應鏈缺料狀況可能影響訂單出貨進度；網通與資安硬體市場競爭可能加劇。",
-      "sources": [
-       {
-        "title": "資安會帶動網通硬體升級嗎？防火牆換機潮、PQC 時程與立端、瑞祺電通、其陽、合勤控、智易受惠程度解析｜產業熱話 - 永豐金證券",
-        "link": "https://news.google.com/rss/articles/CBMimwVBVV95cUxPcFRtYXdrM2lMUDhGOEtLN0VrSGdYLUhCQmVUVVMyczN0SnNUbWhualJGaUQ1Wl93aVEyalVqb1B3eG1Qb21LZFBOc2JPSTdMX1JQdkxGN0YxZm5IdFBNc1BPV3hUckhXUU1RbGUwSXFkb0RfUTVIWXIyMlNMamsyNmFjWHF4N0oxeG5lcHJqT0VNWnVRLTZCNEtKZXZiRzcwTmw2QkgzSDJOTV9udFJsUVFBREJaa2JSeERONGtnY3BDU3BnZHozQ1Y1VllqVWxMY2V5VkNWeTdwY1ZJTmhJODVvMDRuTklHT1BlQlZQdDlCa2hIRjdjNUFuZ3pmQjRDUlRra2gwU3h2Sm51LXgzOTdfbUVkQ3JKXzVaRWN1UjBCaGI5TFE5MTI3WmQwN0FGN01pWERVSHNiU2ttRVFfMS14OXh1UTNjUnlNNUFhQnZHR3JUQ1czOU1xVllLUDEzMHJiMHFRNDlZTnd2bGR5Tk5mbVU5UV9DV3Jfc3ZwSUNGYTRMa3ZzcnAtZF9zbmZsYUFoM1RoUXFsY2FFOGUtcGlHV2VJNDZ1X19teXc5Q3l0LUE3QTJrT2M2STh3N3dDTFY3aVh6RHIwWWYzRUxHX0NpalRHbk83TmVGM0tOTWV0aTNnQkw1MFdpdmZKMkZrWUNPT0dBbE9EWkZsNXgwcHpob255THFycVNXeDJsb2JnTzFOSnUzVFFNWmx3TUNlTjMxRlFsY0tWNzZac1JMZENpaF93ZTBlOHdyYWgwUkVVdGkyUndaLWhVRnAzRWNwX2gxM2huZlEteTZHMjdHTXRHQlBLeDdTWURObkx2UVVGOXlQTXliV01GSVpNM1ktTkFSYVcwbzZJZzlhaUw5N2RrZDkzM1FtSTJr?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "永豐金證券"
-       },
-       {
-        "title": "資安事件頻傳有利聚焦市場，立端今年營收拚次高 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPeHFpMFpuNGhzN2RROW00UEl2LWhwcC15TkV1SVB1Vm1ZdEpsRFJMdXJSM3dELVktR3htdjh6eHR4NWdmUkJhdjFLcWlaZkluc0pXSGt1TGhYaGZFVnhBRlVPSnJqQTZXa2k2V3VsX3dZbUhxWTh3TVNya1pJUXNWMUtGSnV4UHQtZmdyY24yZWxLYWluUHA0RHFROGtXYmFqNy11cXlkMGJzS2NBYWdXZDJ3cm5MZ3VsUXZpTEQtODIxN19ZS1JrSnE3TWRsLTlyU0cyZTk3SkFqS2dCLXV5eWdMWExqa09uRi13Mmh5dHYzbnJ6c2oxbXVRR3A0dFZHeTlibnJLWVNtVXhpUnNfdWZ5TzdyS2JGRkxXOHZfVVpYbGctRE5RbW1mNmJGd3Y0TkxfZjhpSXZ4LTU0SUUweHIway15VkJMTWE2VkhHZEFUOHh2M0xNRw?oc=5",
-        "date": "Wed, 02 Dec 2026",
-        "source": "Yahoo股市"
-       },
-       {
-        "title": "立端法說會／AI代理引爆資安換機潮 BB值破1.5、明年營收看增高雙位數 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DbVdYbjBFUlRENXRVQVRtLV85bngyOUJOQURJSWttZmZSdGpScWtzLS1ubFdWNWpOWHBGSGdVNVZJbDBWTmhtR2JLNFRBWU1I0gFWQVVfeXFMT2xUa21zbm9Sdmtqa0FGS3VhRnhSOXppUHlJdW85WWs3UXJJNXc1TWZ5VXlYSUNFVFFVbEZYdTJZQ0VPUURRYmRZR1B1cW5BU25QbHpnZXc?oc=5",
-        "date": "Fri, 04 Dec 2026",
-        "source": "UDN"
-       },
-       {
-        "title": "【立端FY2026 Q3 法說會】立端Q3營收26.56億元季增38%創兩年新高，EPS 1.80元季增70%，副總喊2027年高雙位數成長 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43eTNqa0x0M2dMazZuaFYxN09nQ05odVp6aHJmRDFBVDBWczA3aWxTT1lUai05YzVYc3hVajZDWnNWYVRLMl9aa1pQVDFiaUxHYkVXRmR5RDZQSkw1ZWZUVHBDRVhzQQ?oc=5",
-        "date": "Tue, 08 Dec 2026",
-        "source": "BigGo 財經"
-       },
-       {
-        "title": "營收速報 - 立端(6245)11月營收8.62億元年增率高達67.42％ - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zbWV4NGRwMlNPVUFLcHNoX3dfTDBHb1RRdVByYWdkOFlkTVRuYk1UV1F5dGlHbUlrTVJjMExNeHM5cUVUS3V5Y0xhejJWUGlmbndLRnBSWGloU3lSaWZwNWZlZkc?oc=5",
-        "date": "Thu, 10 Dec 2026",
-        "source": "TradingView"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "資安會帶動網通硬體升級嗎？防火牆換機潮、PQC 時程與立端、瑞祺電通、其陽、合勤控、智易受惠程度解析｜產業熱話 - 永豐金證券",
-        "link": "https://news.google.com/rss/articles/CBMimwVBVV95cUxPcFRtYXdrM2lMUDhGOEtLN0VrSGdYLUhCQmVUVVMyczN0SnNUbWhualJGaUQ1Wl93aVEyalVqb1B3eG1Qb21LZFBOc2JPSTdMX1JQdkxGN0YxZm5IdFBNc1BPV3hUckhXUU1RbGUwSXFkb0RfUTVIWXIyMlNMamsyNmFjWHF4N0oxeG5lcHJqT0VNWnVRLTZCNEtKZXZiRzcwTmw2QkgzSDJOTV9udFJsUVFBREJaa2JSeERONGtnY3BDU3BnZHozQ1Y1VllqVWxMY2V5VkNWeTdwY1ZJTmhJODVvMDRuTklHT1BlQlZQdDlCa2hIRjdjNUFuZ3pmQjRDUlRra2gwU3h2Sm51LXgzOTdfbUVkQ3JKXzVaRWN1UjBCaGI5TFE5MTI3WmQwN0FGN01pWERVSHNiU2ttRVFfMS14OXh1UTNjUnlNNUFhQnZHR3JUQ1czOU1xVllLUDEzMHJiMHFRNDlZTnd2bGR5Tk5mbVU5UV9DV3Jfc3ZwSUNGYTRMa3ZzcnAtZF9zbmZsYUFoM1RoUXFsY2FFOGUtcGlHV2VJNDZ1X19teXc5Q3l0LUE3QTJrT2M2STh3N3dDTFY3aVh6RHIwWWYzRUxHX0NpalRHbk83TmVGM0tOTWV0aTNnQkw1MFdpdmZKMkZrWUNPT0dBbE9EWkZsNXgwcHpob255THFycVNXeDJsb2JnTzFOSnUzVFFNWmx3TUNlTjMxRlFsY0tWNzZac1JMZENpaF93ZTBlOHdyYWgwUkVVdGkyUndaLWhVRnAzRWNwX2gxM2huZlEteTZHMjdHTXRHQlBLeDdTWURObkx2UVVGOXlQTXliV01GSVpNM1ktTkFSYVcwbzZJZzlhaUw5N2RrZDkzM1FtSTJr?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "永豐金證券"
-       },
-       {
-        "title": "缺料影響下，立端明年營收增幅仍優今年 - 頭條新聞 - 新聞 - MoneyDJ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWl4c25aQzcycWVzVDV2T0RaZFVHc3JlV2owV0htYndSdEVpZXRvbm5TbjRQaUd5TGNCRktmSGtBYnNudDFWZU5JWFZ6ZDNTcEVxVF9GNzRfZFhpMk5jb1M2UG1mb0ZJSkNNN1laRnhTOHRIS1NIVklPUWxEa0FjeXlRZG1ESVk3RFBwVGZpUXVzZw?oc=5",
-        "date": "Mon, 07 Dec 2026",
-        "source": "MoneyDJ"
-       },
-       {
-        "title": "資安事件頻傳有利聚焦市場，立端今年營收拚次高 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPeHFpMFpuNGhzN2RROW00UEl2LWhwcC15TkV1SVB1Vm1ZdEpsRFJMdXJSM3dELVktR3htdjh6eHR4NWdmUkJhdjFLcWlaZkluc0pXSGt1TGhYaGZFVnhBRlVPSnJqQTZXa2k2V3VsX3dZbUhxWTh3TVNya1pJUXNWMUtGSnV4UHQtZmdyY24yZWxLYWluUHA0RHFROGtXYmFqNy11cXlkMGJzS2NBYWdXZDJ3cm5MZ3VsUXZpTEQtODIxN19ZS1JrSnE3TWRsLTlyU0cyZTk3SkFqS2dCLXV5eWdMWExqa09uRi13Mmh5dHYzbnJ6c2oxbXVRR3A0dFZHeTlibnJLWVNtVXhpUnNfdWZ5TzdyS2JGRkxXOHZfVVpYbGctRE5RbW1mNmJGd3Y0TkxfZjhpSXZ4LTU0SUUweHIway15VkJMTWE2VkhHZEFUOHh2M0xNRw?oc=5",
-        "date": "Wed, 02 Dec 2026",
-        "source": "Yahoo股市"
-       },
-       {
-        "title": "立端法說會／AI代理引爆資安換機潮 BB值破1.5、明年營收看增高雙位數 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DbVdYbjBFUlRENXRVQVRtLV85bngyOUJOQURJSWttZmZSdGpScWtzLS1ubFdWNWpOWHBGSGdVNVZJbDBWTmhtR2JLNFRBWU1I0gFWQVVfeXFMT2xUa21zbm9Sdmtqa0FGS3VhRnhSOXppUHlJdW85WWs3UXJJNXc1TWZ5VXlYSUNFVFFVbEZYdTJZQ0VPUURRYmRZR1B1cW5BU25QbHpnZXc?oc=5",
-        "date": "Fri, 04 Dec 2026",
-        "source": "UDN"
-       },
-       {
-        "title": "【即時新聞】立端法說會釋出網安換機潮利多，B/B值逾1.5帶動股價飆漲停收97.4元！ - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUzVsZkF1bjktTnQwZi1IRGxzYlAzWnZ6cXBabjV3ZW14OXFrdDhVWU1Hb2JqbnJ1b09SbEFGR3ZtdjFRdUZ5eU5NTnQ0dThQZE1QU2M3UkdsSDZjek0zT0NwbXZYQW9tc2RBMGk2M3ZpMHo0WTVsTEs4d29wWm5KQkVzbkhKRlY2eFpBS2VHeWM?oc=5",
-        "date": "Sat, 05 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "【立端FY2026 Q3 法說會】立端Q3營收26.56億元季增38%創兩年新高，EPS 1.80元季增70%，副總喊2027年高雙位數成長 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43eTNqa0x0M2dMazZuaFYxN09nQ05odVp6aHJmRDFBVDBWczA3aWxTT1lUai05YzVYc3hVajZDWnNWYVRLMl9aa1pQVDFiaUxHYkVXRmR5RDZQSkw1ZWZUVHBDRVhzQQ?oc=5",
-        "date": "Tue, 08 Dec 2026",
-        "source": "BigGo 財經"
-       },
-       {
-        "title": "營收速報 - 立端(6245)11月營收8.62億元年增率高達67.42％ - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zbWV4NGRwMlNPVUFLcHNoX3dfTDBHb1RRdVByYWdkOFlkTVRuYk1UV1F5dGlHbUlrTVJjMExNeHM5cUVUS3V5Y0xhejJWUGlmbndLRnBSWGloU3lSaWZwNWZlZkc?oc=5",
-        "date": "Thu, 10 Dec 2026",
-        "source": "TradingView"
-       },
-       {
-        "title": "研華飆漲停853元創天價！帶動凌華、立端、其陽等 IPC 族群齊亮燈 | 經濟日報 - LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFQW9CbXRkaXA0SnVEOXl6NWlNOU9aem5GV3kwYjJ5dUtBU0l4Mnh1Y3ZlN0xYVEpYZlFYNng4c3ZUM2Z2OEYzd2hLMzAyR2lpLTRVbm1R?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "LINE TODAY"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-12-22 04:18"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 31.2 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 71,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "3704.TW",
-  "name": "合勤控",
-  "note": "檢核 68/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 55.8 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 87%（目標≥60%），平穩期品質 68%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近9年平均年成長 3%，成長年份占 60%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近四季獲利年增 32%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3期季營收年增 -10%、41%、21%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3季獲利年增 -58%、-68%、-14%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：合勤控受惠於資安需求與後量子密碼（PQC）題材帶動網通硬體升級的結構性轉變。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "合勤控受惠於資安需求與後量子密碼（PQC）題材帶動網通硬體升級的結構性轉變。",
-      "analysis": "根據新聞證據，合勤控近期大漲與營收成長主要來自於資安會帶動的網通硬體升級及後量子密碼（PQC）題材發酵。這屬於資安產業結構性升級的趨勢，而非單純的景氣回升。雖然近三季獲利年增率呈現衰退，但其核心成長理由符合結構性變化標準。因此，依據《大漲的訊號》標準判定為合格。",
-      "risks": "1. 新題材如 PQC 的實際獲利貢獻時程具不確定性。 2. 近期單季獲利年增率先前呈現連續衰退，本業獲利穩健性仍待觀察。",
-      "sources": [
-       {
-        "title": "資安會帶動網通硬體升級嗎？防火牆換機潮、PQC 時程與立端、瑞祺電通、其陽、合勤控、智易受惠程度解析｜產業熱話 - 永豐金證券",
-        "link": "https://news.google.com/rss/articles/CBMimwVBVV95cUxPcFRtYXdrM2lMUDhGOEtLN0VrSGdYLUhCQmVUVVMyczN0SnNUbWhualJGaUQ1Wl93aVEyalVqb1B3eG1Qb21LZFBOc2JPSTdMX1JQdkxGN0YxZm5IdFBNc1BPV3hUckhXUU1RbGUwSXFkb0RfUTVIWXIyMlNMamsyNmFjWHF4N0oxeG5lcHJqT0VNWnVRLTZCNEtKZXZiRzcwTmw2QkgzSDJOTV9udFJsUVFBREJaa2JSeERONGtnY3BDU3BnZHozQ1Y1VllqVWxMY2V5VkNWeTdwY1ZJTmhJODVvMDRuTklHT1BlQlZQdDlCa2hIRjdjNUFuZ3pmQjRDUlRra2gwU3h2Sm51LXgzOTdfbUVkQ3JKXzVaRWN1UjBCaGI5TFE5MTI3WmQwN0FGN01pWERVSHNiU2ttRVFfMS14OXh1UTNjUnlNNUFhQnZHR3JUQ1czOU1xVllLUDEzMHJiMHFRNDlZTnd2bGR5Tk5mbVU5UV9DV3Jfc3ZwSUNGYTRMa3ZzcnAtZF9zbmZsYUFoM1RoUXFsY2FFOGUtcGlHV2VJNDZ1X19teXc5Q3l0LUE3QTJrT2M2STh3N3dDTFY3aVh6RHIwWWYzRUxHX0NpalRHbk83TmVGM0tOTWV0aTNnQkw1MFdpdmZKMkZrWUNPT0dBbE9EWkZsNXgwcHpob255THFycVNXeDJsb2JnTzFOSnUzVFFNWmx3TUNlTjMxRlFsY0tWNzZac1JMZENpaF93ZTBlOHdyYWgwUkVVdGkyUndaLWhVRnAzRWNwX2gxM2huZlEteTZHMjdHTXRHQlBLeDdTWURObkx2UVVGOXlQTXliV01GSVpNM1ktTkFSYVcwbzZJZzlhaUw5N2RrZDkzM1FtSTJr?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "永豐金證券"
-       },
-       {
-        "title": "熱門股》PQC題材發酵 合勤控外資連4買 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fY0pPZlpRNHhCOUgtNkZZbXNIaUJFdWlmOFlFRWFTTzNBSlUzeFZMRzhLWjVhVjlIdlNGdHhIM3d4a2FmZ1JSSm5xMVpGbzVGOTg0YWxR0gFbQVVfeXFMTXZ6ZjlKZ3h4QWlja0drNTVDYlM4ckY3RjZEMVY1RERJRUFWejBpRjdaNGhuUXFBQjFjY0VpdmtuX2xCdEhseDBwQjJ4cDcyT2Y1X1ZyUnNJTlFmZw?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "自由財經"
-       },
-       {
-        "title": "〈焦點股〉後量子密碼題材點火 合勤控連兩日亮燈漲停衝上55元再創波段高點 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2QlJOM0hPc2E3dVNZNkZOVmt0OGVEVnNlb0ZGSjZTbW9YUEVjS3ZEd0IzY0pCOC1XeDJFeURCLXFrMHlja2FNUUJsc0htNmM?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "鉅亨網"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "【即時新聞】合勤控(3704)營收飆78%大漲9%，外資狂卡位還能追？ - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOTlMOFpCZjJvMlFqenpEZml2OUdYZjRuOXhrSWNsdXZrYVdhYkQ4Vkx6bVNDOG5keWFmY0xaeWMxMXNvcHZvb0N5TWxoUEl0YU05U0N1bVlIMmVNR0NTYUJmcmFWal9KQ0NJUUZ0TFRMNmZjOE9kcDFWQnhQM0hmVWdINlJUT3JUUFExTFJOVng?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "資安會帶動網通硬體升級嗎？防火牆換機潮、PQC 時程與立端、瑞祺電通、其陽、合勤控、智易受惠程度解析｜產業熱話 - 永豐金證券",
-        "link": "https://news.google.com/rss/articles/CBMimwVBVV95cUxPcFRtYXdrM2lMUDhGOEtLN0VrSGdYLUhCQmVUVVMyczN0SnNUbWhualJGaUQ1Wl93aVEyalVqb1B3eG1Qb21LZFBOc2JPSTdMX1JQdkxGN0YxZm5IdFBNc1BPV3hUckhXUU1RbGUwSXFkb0RfUTVIWXIyMlNMamsyNmFjWHF4N0oxeG5lcHJqT0VNWnVRLTZCNEtKZXZiRzcwTmw2QkgzSDJOTV9udFJsUVFBREJaa2JSeERONGtnY3BDU3BnZHozQ1Y1VllqVWxMY2V5VkNWeTdwY1ZJTmhJODVvMDRuTklHT1BlQlZQdDlCa2hIRjdjNUFuZ3pmQjRDUlRra2gwU3h2Sm51LXgzOTdfbUVkQ3JKXzVaRWN1UjBCaGI5TFE5MTI3WmQwN0FGN01pWERVSHNiU2ttRVFfMS14OXh1UTNjUnlNNUFhQnZHR3JUQ1czOU1xVllLUDEzMHJiMHFRNDlZTnd2bGR5Tk5mbVU5UV9DV3Jfc3ZwSUNGYTRMa3ZzcnAtZF9zbmZsYUFoM1RoUXFsY2FFOGUtcGlHV2VJNDZ1X19teXc5Q3l0LUE3QTJrT2M2STh3N3dDTFY3aVh6RHIwWWYzRUxHX0NpalRHbk83TmVGM0tOTWV0aTNnQkw1MFdpdmZKMkZrWUNPT0dBbE9EWkZsNXgwcHpob255THFycVNXeDJsb2JnTzFOSnUzVFFNWmx3TUNlTjMxRlFsY0tWNzZac1JMZENpaF93ZTBlOHdyYWgwUkVVdGkyUndaLWhVRnAzRWNwX2gxM2huZlEteTZHMjdHTXRHQlBLeDdTWURObkx2UVVGOXlQTXliV01GSVpNM1ktTkFSYVcwbzZJZzlhaUw5N2RrZDkzM1FtSTJr?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "永豐金證券"
-       },
-       {
-        "title": "熱門股》PQC題材發酵 合勤控外資連4買 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fY0pPZlpRNHhCOUgtNkZZbXNIaUJFdWlmOFlFRWFTTzNBSlUzeFZMRzhLWjVhVjlIdlNGdHhIM3d4a2FmZ1JSSm5xMVpGbzVGOTg0YWxR0gFbQVVfeXFMTXZ6ZjlKZ3h4QWlja0drNTVDYlM4ckY3RjZEMVY1RERJRUFWejBpRjdaNGhuUXFBQjFjY0VpdmtuX2xCdEhseDBwQjJ4cDcyT2Y1X1ZyUnNJTlFmZw?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "自由財經"
-       },
-       {
-        "title": "〈焦點股〉後量子密碼題材點火 合勤控連兩日亮燈漲停衝上55元再創波段高點 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2QlJOM0hPc2E3dVNZNkZOVmt0OGVEVnNlb0ZGSjZTbW9YUEVjS3ZEd0IzY0pCOC1XeDJFeURCLXFrMHlja2FNUUJsc0htNmM?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "鉅亨網"
-       },
-       {
-        "title": "合勤控、藍新資訊等衝漲停、中華資安創高 美銀揭資安股「多空都能賺」秘密 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HUVljeUhaVTh1bXphRDNpZE14OGJ2X0NCLVlBQkpQb3daazF0QkI0ZDFtLUhGSU9NbWlGZWxBTWp2RXN5amtiRGxvamlDYnBiQ2NlWXcwWmt3S3Z0MUFB?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "工商時報"
-       },
-       {
-        "title": "營收速報 - 合勤控(3704)11月營收31.03億元年增率高達78.47％ - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ldV80NkNMX09fZnRPTktxdVVCOHFzeXVqRWRIMnNpR0FNTUo5OU1xVmtDNHlkMGlpQW1kUlBsU0hwSFpINGdXQVZzSGdLYlpIM1BYRXJhcDhlZi05QkJwM2MwdEM?oc=5",
-        "date": "Thu, 10 Dec 2026",
-        "source": "TradingView"
-       },
-       {
-        "title": "合勤控 Q3 EPS 1.15元 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rSlMtT2dfYWE2SXFpdjBFWlFPeUNJT1k5QVpYdU9La0hoWTV1WEl5bVl0TFpkV19CcFZpLTh0NEtTeDYyZFpGZVkzaThCeFh5cnZrZ3UzcVVrQdIBX0FVX3lxTE5wa2U3MjVxMTYxWGdreUV6TC1JbEJoTVlkMW40bjNyaU5adEYtcV9YYWFHQjgxODhmenc3X1lNbHhRN3FWRVpLSUwtY2NGTnM1cHMzVTU4NWZpRzlHemVj?oc=5",
-        "date": "Tue, 03 Nov 2026",
-        "source": "經濟日報"
-       },
-       {
-        "title": "【即時新聞】合勤控(3704)爆量衝近漲停，這「4檔網通概念股」大戶同步卡位！ - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUdvSE5NU3JoZjFEeWU2VkxkRlh4U09BWngtVlczTDdncThpZG5TZm5mc0k1U2ppTnllN0JMUjhLSlNwRk1ydHlhS3ZldmxBcDViVlhSbUZMTGtjeHhYTmF4NjN3SHJXRURSWkptdm9GamFQR2RtYk5xc2Y4RkJYZzZsQVhLWFR0eWo2bDBIa2M?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "CMoney投資網誌"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-12-22 04:18"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 17.8 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 68,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "6526.TW",
-  "name": "達發",
-  "note": "檢核 68/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 925 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 65%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近3年平均年成長 84%，成長年份占 100%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近四季獲利年增 12%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3期季營收年增 4%、14%、23%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3季獲利年增 8%、16%、27%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "AI 判斷（僅供參考，請複核依據）：達發受惠於光通訊業務進入出貨期，帶動營收與獲利結構性成長。",
-     "starred": true,
-     "ai": {
-      "grade": "O",
-      "one_line": "達發受惠於光通訊業務進入出貨期，帶動營收與獲利結構性成長。",
-      "analysis": "根據新聞證據，達發的光通訊業務（如100G晶片）開始出貨，且預期光通訊業務在明年將延續數倍成長，營收貢獻加速放大。近期的營運數字顯示近3季獲利持續年增（8%、16%、27%），近四季獲利年增12%，顯示此成長動能具備實質業績支撐。此成長來自特定新業務產品線的拓展與放量，屬於結構性變化，符合保守分析標準。因此判定未來獲利能穩健成長。",
-      "risks": "光通訊新業務放量不如預期，或總體經濟波動影響高階晶片需求。",
-      "sources": [
-       {
-        "title": "焦點股》達發：光通訊業務明年延續數倍成長 營收貢獻加速放大 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2UVotTnFqbG1fWVZFTHhmV2p4cmwwMWM2LXV5cnVocWZmSm1IckxiX1pxVWlMd012dWRWekxuRndjay1ONmVteHd3U3hoTnVoS2xNZ2dDV05jUHhwMmdB0gFkQVVfeXFMUDRxeV8tV0h2RHhHY3hmejQ2U0tZUEJGbFdxa2RmNmdYMWt2YVlWaTVfMGl6MzMtR1l6NklOVTJ4aHFJem9yZUx0SnltUGFnVEU5bmxKU3RyS0lkenFXaXB0bE0ySg?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "自由財經"
-       },
-       {
-        "title": "半導體產業鏈／達發Q3獲利創上市新高！光通訊100G晶片開始出貨 - 科技島",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80ZlYzY0J4MFcyMkl5ZkZhNnhnTERVS0N5NzlzejJ2NmQzLUg1ZktjQklGcUFNcXFZR1FNajcxNWNCMzYtYXN5LVBjbzBCWDYzSlBOOTZ3?oc=5",
-        "date": "Tue, 03 Nov 2026",
-        "source": "科技島"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "焦點股》達發：光通訊業務明年延續數倍成長 營收貢獻加速放大 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2UVotTnFqbG1fWVZFTHhmV2p4cmwwMWM2LXV5cnVocWZmSm1IckxiX1pxVWlMd012dWRWekxuRndjay1ONmVteHd3U3hoTnVoS2xNZ2dDV05jUHhwMmdB0gFkQVVfeXFMUDRxeV8tV0h2RHhHY3hmejQ2U0tZUEJGbFdxa2RmNmdYMWt2YVlWaTVfMGl6MzMtR1l6NklOVTJ4aHFJem9yZUx0SnltUGFnVEU5bmxKU3RyS0lkenFXaXB0bE0ySg?oc=5",
-        "date": "Mon, 21 Dec 2026",
-        "source": "自由財經"
-       },
-       {
-        "title": "【即時新聞】達發11月營收暴增58%，強攻漲停925元天價還能追？ - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1J2ZmpEUE1zQmxCMWdqX3FWNGRRamcxQnVyZmQ0cnp6cHpOa3I4UkRWcTMteUc1QXF6aWhncEsxYUlnVlI3U3ZaOEs4S1U0bGo3X2dmODBRUE1vQ2RWNXNOcnZJbzFxLTM2Z3ZBVElwOURWUXlSQ2RnTi1BMk43S2N6ZENpanRSb1dzcV9TZnY?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "達發Q3賺6.15元創高；Q4營收將大幅優往年- 新聞 - MoneyDJ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnpnTTNnckFjUHdxejY4LW1uZlJEQ3VpVFlBUGRDQS14OXVCREp4TWlGdi1YMzBoOTgtUjcwbl9mWmUwVWtfQ2ZacU92Mk1UVWlqWGk5dGpyNXJLdFNLMkNoSHdGczVIZWR2S0psSzBDSVBHOEdhOG91SGxsYmZTWjc1cm56RTZocmM3aEJzVEhLUQ?oc=5",
-        "date": "Tue, 03 Nov 2026",
-        "source": "MoneyDJ"
-       },
-       {
-        "title": "【達發法說會重點內容備忘錄】未來展望趨勢 20261103 - 富果直送",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85a1p3cTY0cE42ajNiM2g5TVFXZXhlR3F5aS1wR0o2ajBySHM1SnhmX2RFazBRMEhhOEpjZU9SczYwY2ZoelZSV0d4bmxGLWxXRXZsYmdhYmZBckdWRzBtbkFOVk1Za1E?oc=5",
-        "date": "Tue, 03 Nov 2026",
-        "source": "富果直送"
-       },
-       {
-        "title": "【即時新聞】達發(6526)強攻漲停創歷史天價！這「4檔概念股」買氣全面引爆！ - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUVBbmZ6WmZHYVFsaFlDRWVsWDlpWWxUVVJHQnFTaGpEUTVlUEZ3cEhseUxGZS1zTjc0dnFmWEp5b05pUk9IaXktOHVnX2U2dm11VnlvbktxcGVvanhjTy1ZLUktb1B4RElRbVE2MlFhOWFRZGtPQVVQWVc3NmhXb29qeUROTlpiZFFHeTM4cVM?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "法說精華：達發 Airoha（6526）｜FY2026 Q2 — 單季營收衝上 62.9 億創高，光通訊還沒進帳就先讓市場買單全年翻四倍 - Simple Tech Trend",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOHRIVGN2ajhUM01tWFdzejhnQ3Z4WS02eXNOTlpfdTBCUDlKM0pJY1Q3X0o1OF8xR3dXU09wZ1c2TV80MXZPM00tZ3RmVV8xX2JhRUtoS2FURFNBNlkyWFVDSmpJNG9BZ1JienZBd0d4NXkxemVJTzNra0hlWlB3U3VLVnZlT3c?oc=5",
-        "date": "Wed, 05 Aug 2026",
-        "source": "Simple Tech Trend"
-       },
-       {
-        "title": "達發營收／7月22.8億元、年增17.4％ 創歷史新高 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHOGs4YUVXYllzQ01fLWhITDZYZlZwbzhBWGJTUVZtQ1FEdDhmUUFGU29TakNWQ29Wek5MNG92Y2dJdWpGTS1DZEhsUFcxWWsxdGluc0cwaVZ5UdIBX0FVX3lxTE9IbnJXU25aeXFjQXZQWHBObThDalNEVlk5Rm9fY2ZkQlMyZmpvUVBlamR5akp2a2VWUzNOV2dldXNJYXhpdWUxLUhWczlaa094TVdvclpJUzVHRGY3SUJJ?oc=5",
-        "date": "Mon, 10 Aug 2026",
-        "source": "經濟日報"
-       },
-       {
-        "title": "半導體產業鏈／達發Q3獲利創上市新高！光通訊100G晶片開始出貨 - 科技島",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80ZlYzY0J4MFcyMkl5ZkZhNnhnTERVS0N5NzlzejJ2NmQzLUg1ZktjQklGcUFNcXFZR1FNajcxNWNCMzYtYXN5LVBjbzBCWDYzSlBOOTZ3?oc=5",
-        "date": "Tue, 03 Nov 2026",
-        "source": "科技島"
-       }
-      ],
-      "model": "gemini-2.5-flash",
-      "judged_at": "2026-12-22 04:19"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 48.2 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 68,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "6590.TWO",
-  "name": "普鴻",
-  "note": "檢核 62/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 232 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 52%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近7年平均年成長 23%，成長年份占 83%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近四季獲利年增 -1%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3期季營收年增 0%、23%、17%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3季獲利年增 -4%、8%、-2%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "M",
-     "symbol": "人工",
-     "detail": "需人工確認：看公司法說會/財報說明，判斷成長理由能否用一句話說清楚（書 p.131-146）",
-     "starred": true
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 46.2 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 62,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "5212.TWO",
-  "name": "凌網",
-  "note": "檢核 58/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 70.4 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 86%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近9年平均年成長 25%，成長年份占 88%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近四季獲利年增 13%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3期季營收年增 6%、11%、-16%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3季獲利年增 77%、2%、-57%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "M",
-     "symbol": "人工",
-     "detail": "需人工確認：看公司法說會/財報說明，判斷成長理由能否用一句話說清楚（書 p.131-146）",
-     "starred": true
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 15.3 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 58,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "7765.TW",
-  "name": "中華資安",
-  "note": "檢核 58/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 583 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 66%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "N",
-     "symbol": "—",
-     "detail": "年度獲利資料不足",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近四季獲利年增 -5%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近3期季營收年增 16%、26%、15%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3季獲利年增 12%、16%、10%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "M",
-     "symbol": "人工",
-     "detail": "需人工確認：看公司法說會/財報說明，判斷成長理由能否用一句話說清楚（書 p.131-146）",
-     "starred": true
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 49.8 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.1%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 58,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-22",
-  "market": "台股",
-  "type": "箱型訊號",
-  "ticker": "6199.TWO",
-  "name": "天品",
-  "note": "剛黃金交叉，距3年收盤高 100.0%（K 86.68／D 83.81）"
- },
- {
   "date": "2026-12-22",
   "market": "台股",
   "type": "箱型訊號",
@@ -19208,5 +17596,1587 @@
   "ticker": "6581.TW",
   "name": "鋼聯",
   "note": "雙策略檢核通過：準備交叉向上，距3年高 96.46%"
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "GEN",
+  "name": "Gen Digital",
+  "note": "檢核 93/100，強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 33.33 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 76%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近5年平均年成長 45%，成長年份占 67%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近四季獲利年增 47%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1期季營收年增 12%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1季獲利年增 66%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）：公司受惠於強勁的網路安全需求驅動，帶動獲利超越預期並上調財測。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": "公司受惠於強勁的網路安全需求驅動，帶動獲利超越預期並上調財測。",
+      "analysis": "根據新聞證據顯示，Gen Digital 的成長來自於持續的網路安全產業熱潮（Cyber Boom），驅動其獲利超越市場預期並實現多次上調財測。同時，近期營運數字顯示近四季獲利年增 47%、近 1 期季營收年增 12%，佐證了其穩健的成長動能。成長理由並非僅依賴景氣循環，而是基於網路安全結構性需求的推動，符合檢核標準。且相關成長趨勢已反映在財報優於預期及多次調高財測的實質表現上。",
+      "risks": "網路安全市場競爭激烈，若未來技術創新落後同業或併購整合不如預期，可能影響獲利穩健性。",
+      "sources": [
+       {
+        "title": "Gen Digital Surges. It Kills M&A Speculation While the Cyber Boom Drives an Earnings Beat. - Barron's",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU3JjVWZncmgyY1RRcm1GWFEzUVJvbnlJdWY4RlhURWNnQXRrcHRBbEc1N24tdTVCajdGbkhSaUNMWVVGb0FoMGc5eFRMM3g4Wk5mc21GVXdUMElhLWk2UXZUckpaMUNBaGxXT2tkT1RWc1drTFhKQmZUWDZfeDB2aVBSeFVKYWdtYU1VNQ?oc=5",
+        "date": "Thu, 29 Oct 2026",
+        "source": "Barron's"
+       },
+       {
+        "title": "Gen Digital: Guidance Raised Twice, At 10x Projected Earnings (NASDAQ:GEN) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmcxd2FwaEJ0azZjd2k2WXBVSW5qTjZCd25RYk9vQnF1a3lyQnNJclB0VExFQVRjU29jZ3IwcGhWcUF3YzcwdUJ2cmNWOF9QSGtEall6YUR5WFNTTGl2N083M0tiWUJFOGFObXozdVRRVUZteW0xS01CYXZFNW1hN01idTdpMlppRjhnTnJzY3Q0RHZNdkQyQk9MNlk4enRDcm5QZFVHbndHQQ?oc=5",
+        "date": "Wed, 11 Nov 2026",
+        "source": "Seeking Alpha"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "Gen Digital (GEN) Stock Trades Below Fair Value on Earnings - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGR6YU9scXdrcUJ5ZjJNYjBLNG9VNGgyMDh0Sl9wLUlPYk9mb2hVeTNMemdMOWJJLWN1S0tfcVRqWXlKZjhPVnNSclB0OWNRMjBwckVlUnlzQ2NOQ19DTC0wWXRjSFdiSkk1cVkxZkpxS3l2bWhiTDVnZ3RPQklQWnRKNXVYTlQ2T24wR0V5LTM2cC1idmlHbA?oc=5",
+        "date": "Tue, 08 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Gen Digital Surges. It Kills M&A Speculation While the Cyber Boom Drives an Earnings Beat. - Barron's",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU3JjVWZncmgyY1RRcm1GWFEzUVJvbnlJdWY4RlhURWNnQXRrcHRBbEc1N24tdTVCajdGbkhSaUNMWVVGb0FoMGc5eFRMM3g4Wk5mc21GVXdUMElhLWk2UXZUckpaMUNBaGxXT2tkT1RWc1drTFhKQmZUWDZfeDB2aVBSeFVKYWdtYU1VNQ?oc=5",
+        "date": "Thu, 29 Oct 2026",
+        "source": "Barron's"
+       },
+       {
+        "title": "Gen Digital (NasdaqGS:GEN) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PYjJiYlY5M1VlQ29QbHltMGJBSHh5dmJBMlVyYkQ2ZXdHbWZYV1BTREFmbEZxY08zWnBVVndMRzR4dE05ZkNhWVZ4VS1qVENnNHFrR1FnbHI4M2ZzRXlxSEFDdk1MYTN3cHVmNU5fU185ZUlCZTBraWln?oc=5",
+        "date": "Sat, 26 Dec 2026",
+        "source": "Simply Wall St"
+       },
+       {
+        "title": "Gen Digital (GEN) Q1 2027 Earnings Call Transcript - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMzBrSExseXlrbm50Nm05NHVEVzRVTHdJX042ZjlpUU45N2x4THdkcVQ2N2lsMnRoaFNtRVNvcW0yVjY3VmlTVnJNa1pjM25uR2NzdkIxbmtkVFdTOHU1czJDb2tLdEtMZmRTTHBmTFItaE1Nc181QkVaV18wTEl2VUgyY0ZhQzFKTC1HMGVrbElqQ2xfUDRvN3E4czhIVHQwemlGemdyclo4aVU?oc=5",
+        "date": "Thu, 13 Aug 2026",
+        "source": "The Motley Fool"
+       },
+       {
+        "title": "Gen Digital: Guidance Raised Twice, At 10x Projected Earnings (NASDAQ:GEN) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmcxd2FwaEJ0azZjd2k2WXBVSW5qTjZCd25RYk9vQnF1a3lyQnNJclB0VExFQVRjU29jZ3IwcGhWcUF3YzcwdUJ2cmNWOF9QSGtEall6YUR5WFNTTGl2N083M0tiWUJFOGFObXozdVRRVUZteW0xS01CYXZFNW1hN01idTdpMlppRjhnTnJzY3Q0RHZNdkQyQk9MNlk4enRDcm5QZFVHbndHQQ?oc=5",
+        "date": "Wed, 11 Nov 2026",
+        "source": "Seeking Alpha"
+       },
+       {
+        "title": "How Investors May Respond To Gen Digital Stock As Earnings Growth Holds Up - Webull",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oT3hndU9GOXl0ejY0NWdlNWZnSXc3b3pVN0hxRjhLenptWXBsN2RuUG5rT3lZWXBTVS04WTMtdVdleFF1VDFMUHQxTEtBVUdkNnkxblQ1eVI?oc=5",
+        "date": "Tue, 10 Nov 2026",
+        "source": "Webull"
+       },
+       {
+        "title": "Gen Digital (GEN) Up 7% Since Last Earnings Report: Can It Continue? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTFpd1BPYUpRVmVvamF3ZHhJZzRsQlZTclJERUdMaEFoeVpnMnE2bVpZckNiN04wMDFZMWFuZ3k2T240dXQ3VmtxZTRaMDBIbk9QdmFDNUFxd1hqUGNJS0ZpUHRaRERTTVpuLVVNOFhBdVNWYURWZi1kTnAtOG8zNWotaVBZUlhqakpTZ2VleXNUUQ?oc=5",
+        "date": "Fri, 27 Nov 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Gen Digital: A Cheap Stock With An Underappreciated Growth Opportunity (NASDAQ:GEN) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0VjNjdXcUR5dE5mZnpubGNmQ2tOT2dNY2xsT2tkSXNzb2JlcUNXLVdoRHVQY3JJVmJxWHV2b1hQV2lYX2NEWGEyYW1BRHVUUkp4X205RFBtWXE0WEFvTUxra3lxSVpQT3djX24zZk1Tc1lYd1VxYi1rQlFfWFYtczFWalRRbE15WXBtUjMzSEVRbU9YSHQ0bHMxdXJ3M0ViRlBTWTVxTDBfWUhsaXpV?oc=5",
+        "date": "Sat, 22 Aug 2026",
+        "source": "Seeking Alpha"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-29 23:51"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 16.9 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 93,
+   "verdict": "強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "TRGP",
+  "name": "Targa Resources",
+  "note": "檢核 86/100，強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 320.14 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 52%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近5年平均年成長 15%，成長年份占 67%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近四季獲利年增 28%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1期季營收年增 35%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1季獲利年增 37%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "AI 判斷（僅供參考，請複核依據）：證據不足，無法確認其成長是否完全來自結構性變化而非景氣循環。",
+     "starred": true,
+     "ai": {
+      "grade": "T",
+      "one_line": "證據不足，無法確認其成長是否完全來自結構性變化而非景氣循環。",
+      "analysis": "根據提供的證據，雖然公司近期的營運數字表現強勁，且有提及 Speedway 專案與 Kinetik 併購案等長期成長動能，但新聞標題與簡介並未提供足夠的詳細財報內文與結構性成長細節，無法完整驗證其獲利穩健成長是否完全排除景氣循環因素。身為保守的證券分析師，在資訊有限的情況下，依照標準應判定為 T 並指出證據不足之處。未來需進一步檢視專案細節與長期合約結構，才能給予 O 或 X 的明確評級。",
+      "risks": "能源產業高度依賴油氣價格波動的循環風險，以及大型基礎設施專案與併購後的整合風險。",
+      "sources": [
+       {
+        "title": "Why Speedway Project Is Central to Targa Resources' Long-Term Growth - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbGxDeThIOHJ0YUMySzk1WVU1M0RNS2xfdGF1azljWWdsOG9WQlFVb1o0RFNmMHM2bmFyalFEVzBRSk95QV9MemlJdzZLQ3V5LXc0aWgyRWZjUDdmVjlzXzV5SG9EY2FaM2ZTU0c2cUFhQjlzN3oybS1RWXN1Smd4cHI3eXN1QWsxbzlsOHhNdXBiTkg0U0E?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Is Targa Resources (TRGP) Fully Priced After The Kinetik Deal? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVNnLTlpVjRjTExVajZMRmx0cnVaVEVHYUhESUdKdUgtLXQ4d0t6SW1KYmhBQWx5XzlEVUFwRjRsMDdaU2M2QzJhb0tnblNCdzVXQnMxejlneHZNUXpncDk5bVM4d3RHSGFkNHNkRURiU2h4WEk1dXM2YVc0cGJVRjljV2dpc1QyM2I5VG5Uek9RVDBVNWJBYmlVVkhGXzQ?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Targa Resources: A Dividend Raise And A Gassier Permian Bode Well For Investors (TRGP) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGFQTktELTl4Mm5IZTAxTFFLdk91b1lxRVdpX2RSazd5Q3h2TTN5TTJQMnJyakFSOXl0M3BNaG9SamFKeXR3LVJHeDhiTzJkbGswMXV2aVZ3R2NDVmRBWFFjb2s5bGZtODhlazVwcUg2aVAtZmlJMFI0bWtQRlplYUhoa3hyRVpSUmxSUE1MRjdRVmJveE54RWZISWZreHYyVUlfQkh0ejVNQUoxN2Z1YTdaeWhRRHFDT3hz?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "Seeking Alpha"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "Why Speedway Project Is Central to Targa Resources' Long-Term Growth - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbGxDeThIOHJ0YUMySzk1WVU1M0RNS2xfdGF1azljWWdsOG9WQlFVb1o0RFNmMHM2bmFyalFEVzBRSk95QV9MemlJdzZLQ3V5LXc0aWgyRWZjUDdmVjlzXzV5SG9EY2FaM2ZTU0c2cUFhQjlzN3oybS1RWXN1Smd4cHI3eXN1QWsxbzlsOHhNdXBiTkg0U0E?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Why Speedway Project Is Central to Targa Resources' Long-Term Growth - Zacks Investment Research",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDVLaXU2YmpTdmluZWl5d3BveW5mYXpNejNUYUxDSG1ESW0waVI2OVFzZWVyaHRDVTd5NjUzSThxMEpEallkaFdPSnpoR3l6elZLS01Ia0ZTbnNlYV9RQ0c3aURteGxDcW1wN0dUeE0yc2lKZzM5bmFiWlZwZzU0Sy11RjE1R3lBYUxTOWFWZlhoX0JIN2xfVXBEZXYza0kzNG9VdWljbXpvOXpu?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "Zacks Investment Research"
+       },
+       {
+        "title": "Targa Resources (TRGP) Q3 2026 Earnings Call Transcript - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRERYVm95ZEl3RGNLaGdyNEk5VGNqSmtEaW5ENDBKUHNHS1Z3ajdUV2FpVGVSbWNIT1RDbGxwcGVLZzRRUTFpN182X00xWW94c1RaaENzU2N6cEhlaUtnMkVPWjM5bVJic0wxcHZ2SFg0RnVNS0N1NEJzNkxUQzNXMEI3cjRXTXVXajBwbXVqZkotR09tU2hOWk5hTXJtUWNzODloSUM4SWFINzlmMk1paEJB?oc=5",
+        "date": "Thu, 05 Nov 2026",
+        "source": "The Motley Fool"
+       },
+       {
+        "title": "Is Targa Resources (TRGP) Fully Priced After The Kinetik Deal? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVNnLTlpVjRjTExVajZMRmx0cnVaVEVHYUhESUdKdUgtLXQ4d0t6SW1KYmhBQWx5XzlEVUFwRjRsMDdaU2M2QzJhb0tnblNCdzVXQnMxejlneHZNUXpncDk5bVM4d3RHSGFkNHNkRURiU2h4WEk1dXM2YVc0cGJVRjljV2dpc1QyM2I5VG5Uek9RVDBVNWJBYmlVVkhGXzQ?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Targa Resources: A Dividend Raise And A Gassier Permian Bode Well For Investors (TRGP) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGFQTktELTl4Mm5IZTAxTFFLdk91b1lxRVdpX2RSazd5Q3h2TTN5TTJQMnJyakFSOXl0M3BNaG9SamFKeXR3LVJHeDhiTzJkbGswMXV2aVZ3R2NDVmRBWFFjb2s5bGZtODhlazVwcUg2aVAtZmlJMFI0bWtQRlplYUhoa3hyRVpSUmxSUE1MRjdRVmJveE54RWZISWZreHYyVUlfQkh0ejVNQUoxN2Z1YTdaeWhRRHFDT3hz?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "Seeking Alpha"
+       },
+       {
+        "title": "Targa Resources, Inc. (TRGP) Q3 Earnings and Revenues Top Estimates - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTdYcUxqU043cFJ3dnk0a19FWWtJeVZlSEphNllMbGdNVlRObF8wZUdOeVR4a2NjYkE0cHJiQUJwLUhLZHlhWjlHeUZlWE9DbXcxckFxWHpEODViM3hlRHNwbUxVRmUtTGE4LVlSQTBxMV9hcHF2NUlOZldXcmNfOGtnamY0c0NaM29ZOVBueWxSNFVWQmFlTGtRaw?oc=5",
+        "date": "Thu, 05 Nov 2026",
+        "source": "Nasdaq"
+       },
+       {
+        "title": "Targa Resources Rides Growth Momentum: Is It Time to Stay Invested? - Zacks Investment Research",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUEVXLVFsWmtteEgtUVpMRVNra0IxbGxoMm9zSlBEQkx1UGRuc0ZqWkc5bTRZb2RFQ2o0S1FiMlpsNy1mVDRpOHZiVkVGZ3FFVjVnbGxnU1BjT1FPclVxeEw3cllkSEFkTEJjS0RPOWxYVzV0dFZZRVVQNGdTMFdHVGpCWW9JTDNGUGJWZkw5T3ZSMV9xamEzaVNpSHdDV2VzTnFHeUt0Nkx6UQ?oc=5",
+        "date": "Wed, 25 Nov 2026",
+        "source": "Zacks Investment Research"
+       },
+       {
+        "title": "Targa Resources (TRGP) Q2 2026 Earnings Call Transcript - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc0ktaWVNc3FaaUlnWlZGN09YaHk1elZyNzBVV3p0bDZBeW5TeUNGck1qdm1ZUzhFU1dlQXlEVkpfa3Z5SFJBM1VaRDVyemZsNzlCbXpNbVZkY1FkeUJJTE5UajdCbGd3VExTb2d4ZVlVbUwtOFdMbWtFYmJZUTZjQU1LNnZBdHFHRjZ4NDRTS3A4eEhwQ0hGQVpRdmZHZG9lRGt2ZEo4QmllbTE1TDNWT1J3?oc=5",
+        "date": "Thu, 13 Aug 2026",
+        "source": "The Motley Fool"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-29 23:51"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 28.3 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 86,
+   "verdict": "強力候選：多數項目合格（⑦ 為 AI 參考意見，請複核其依據）後依⑨燈號決定買進量"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "CSCO",
+  "name": "Cisco",
+  "note": "檢核 86/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 134.95 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 47%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近4年平均年成長 5%，成長年份占 33%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近四季獲利年增 44%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1期季營收年增 24%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1季獲利年增 62%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）：成長來自人工智慧基礎設施需求的飆升，帶動相關營收倍數成長。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": "成長來自人工智慧基礎設施需求的飆升，帶動相關營收倍數成長。",
+      "analysis": "根據新聞證據顯示，Cisco在最新財報中擊敗預期並上調展望，主因是人工智慧基礎設施營收預期在本會計年度將實現翻倍成長。這反映出公司受惠於AI基礎設施建置的結構性產業趨勢，而非單純的景氣循環復甦。成長理由明確且具備結構性驅動因素，符合檢核表標準。近期的財務數據與新聞報導亦印證了其獲利與營收的強勁動能。",
+      "risks": "AI基礎設施需求若不如預期放緩，或面臨來自同業如ANET與NVDA的激烈競爭。",
+      "sources": [
+       {
+        "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQTRuMDVUbmcxcFZPVzJ0UnM5SkxEUTJwQ0h2ZF9ZTVF0d3BoZXM0TFhvdWdqcTg2VWFlZE1CTnVDYWhISFZ6cTAzVTdsY1pyZjJYYU5PdmNOWGxWOUttRXhjdkx1emN3NTI0X0JOLVN3bE12ck5ubkJQVWN6R1NUaHhhTTBUX0l1OTVFNGkyWWRNRS1qRGZIZ0Rmc3dDN053LWQw?oc=5",
+        "date": "Thu, 12 Nov 2026",
+        "source": "WSJ"
+       },
+       {
+        "title": "Cisco beats on earnings, says AI infrastructure revenue will double this fiscal year - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZ1VHS3FlM0xwR1ctNVZGd255am4zdHdQUUhBVjdyRmVoRy05RkZPcGQ2RUgzUFVsSlk1YTQ5aUZTM1lhZmFPT2lXUXY4NzcwanBweWVNN3RMSklUdzBfdDg5MUtfMzY0Qi1FMmpHT19sZ9IBd0FVX3lxTFB0dFNlWHZZSG04enVwQmRHZ3J3LUtIT3ZUdF9ESkVzZExBaWJFSTVjcGZxbkFxUVl2VFZ3dkFBTVFVc0dWTG5INTRlMDBqT1VudEJYZ0xOX0NiUzVPSEtoUzhfRlh5bmlMMWZjaHExV0dPTVBra2hv?oc=5",
+        "date": "Thu, 12 Nov 2026",
+        "source": "CNBC"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0xBMGFmVGE5UklIcUdrNmszaVBMVXREZ2RHVC1ZNTlOaHNjYVlMRFJ2MGZKUkI3UnVBYzZMYzVLVkdGbjNWTm1fekZHTUtOUndVZnQ2MDBwckZqZ1kwaENPd29kUFVVSGJLU2w4dTBuNkJlUlN1V1EtOW1sNGxmZ18zT3ZvM3loVDVGdS1GTGNIZTRCZUFvUUFDNXRweDdNdVJLcXJ0WE1MWUl0OWozRWd1ZUtvOHlNN09leA?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "Nasdaq"
+       },
+       {
+        "title": "Cisco Systems (CSCO)'s Technical Outlook is Bright After Key Golden Cross - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGxfSk5FU2ZnSTh3bVA1LWNjN3lUUXhvbWU4ZzJxbDR4Slc3T29ZOV9ySUw1cTFLR0NFY0h1OWppLUtkV1FuTndhbjdFRDMtSE44ekMxRHloelZxTTVaNVQ5RXBveTVXQ0hDaE1wUlU5Ym43QzZNSmVkanpVM0hIaW8wemctcDZnNWxrZU1JMUJuTzgtQ05MVXVaSURPaFBwaVhV?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Zacks.com featured highlights include Micron Technology, Cisco Systems and TD SYNNEX - The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMjE0N3pzOGptbURYRHRQUHJvV2FjLVNSVlBXd1lDcTRBUk55SGhCX2JxdXdKTEtSQV80bUhqbXROMGp0cXBQSFJjUGk5c1ZpOVEwRGoxdlR0dWxBVU10X1BOVTJpZWhWeUVGUzcwRFU4N3hSeXd6MmpfY0JvWGQ1d2VVUU5SSlZLNkJNOWZBN0FWMXhYV1FDTmt2U3V4Nk5JLUYwMXZPQkFfVlk1dEU2TGNDV3ppd3h3ek8wd202RVpVRHJnbjd3T3ZvbkJ3ckNFQWNMUDB5Y1MwdUhkYzVUclQ1TmZBc3dJcmloUWh6UWoyclF2YkN3Rw?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "The Globe and Mail"
+       },
+       {
+        "title": "Cisco, Amazon Lead 7 Newcomers To IBD Growth Stock Watchlists - Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1dBVDNwVTJDYlN3ZlY1cndCYTlfUGZ5UGpzcUNyR1hOVEtfVTVTWEU1NkRDM2NUV1BuQURjSmxDNFB0U1hEYWN6OFRLMXFRY1hQS2JTcU9XLXpLb2FhZTJlSE03N2J1TWtXY0NZVUw0RDZ3LXFGOWEyU0pxTU8wU2tfRFYzOS0zUVFGWnZNenBDc3lrQm5XVXFkYm0yUmVX?oc=5",
+        "date": "Thu, 24 Dec 2026",
+        "source": "Investor's Business Daily"
+       },
+       {
+        "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQTRuMDVUbmcxcFZPVzJ0UnM5SkxEUTJwQ0h2ZF9ZTVF0d3BoZXM0TFhvdWdqcTg2VWFlZE1CTnVDYWhISFZ6cTAzVTdsY1pyZjJYYU5PdmNOWGxWOUttRXhjdkx1emN3NTI0X0JOLVN3bE12ck5ubkJQVWN6R1NUaHhhTTBUX0l1OTVFNGkyWWRNRS1qRGZIZ0Rmc3dDN053LWQw?oc=5",
+        "date": "Thu, 12 Nov 2026",
+        "source": "WSJ"
+       },
+       {
+        "title": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA? - Zacks Investment Research",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbFFUS0N5ZXRZWXhuNXI2VnlnTURSRmY2ZTFmV052ZjVPSG5tLXZBR1E4ak02TUIxazhhWWlOaDBUTnVsTDJGM0ZtdzNXNklzVzNFMThqaHBkRElOMlFtWUdJc1ZDeUUxZkZKVHQ5TG9kOVp5dU9vZGV5U2VWNlIwR2pTYzNjMFBSbUtKaGVnRFBBLTJ0d3BmRlJUMVFadWFQ?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "Zacks Investment Research"
+       },
+       {
+        "title": "Cisco’s Next Big Move Could Catch Wall Street Off Guard - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaExLUWlsWEZpZkNBRnFJYzluZk9vMGpWeWtxWjNCVWxLMnpjTUY5S2NQZm1vWnV4R3JpUzR2UEg0TXdIczJoZXU3b29jbXV2ZjRjaWpFZmFjSWY1eVlYemZjc3RTRHdDWTc0OExIWGdrdzFqaDlJbkRvdUhmVmxKMGFGM2pjRm5OTDhBVWlpbGp6Mzl6R1ZTbDJPVEFoYkE?oc=5",
+        "date": "Sun, 27 Dec 2026",
+        "source": "24/7 Wall St."
+       },
+       {
+        "title": "Cisco beats on earnings, says AI infrastructure revenue will double this fiscal year - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZ1VHS3FlM0xwR1ctNVZGd255am4zdHdQUUhBVjdyRmVoRy05RkZPcGQ2RUgzUFVsSlk1YTQ5aUZTM1lhZmFPT2lXUXY4NzcwanBweWVNN3RMSklUdzBfdDg5MUtfMzY0Qi1FMmpHT19sZ9IBd0FVX3lxTFB0dFNlWHZZSG04enVwQmRHZ3J3LUtIT3ZUdF9ESkVzZExBaWJFSTVjcGZxbkFxUVl2VFZ3dkFBTVFVc0dWTG5INTRlMDBqT1VudEJYZ0xOX0NiUzVPSEtoUzhfRlh5bmlMMWZjaHExV0dPTVBra2hv?oc=5",
+        "date": "Thu, 12 Nov 2026",
+        "source": "CNBC"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-29 23:52"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 35.9 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 86,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "MSI",
+  "name": "Motorola Solutions",
+  "note": "檢核 79/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 573.73 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 80%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近5年平均年成長 25%，成長年份占 67%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近四季獲利年增 43%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1期季營收年增 12%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1季獲利年增 -6%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）：公司成長來自公共安全與企業安全解決方案的需求增長以及創紀錄的訂單背壓支持。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": "公司成長來自公共安全與企業安全解決方案的需求增長以及創紀錄的訂單背壓支持。",
+      "analysis": "根據新聞證據顯示，公司在獲利與營收皆有增長並上調了財測展望。新聞指出公司擁有創紀錄的訂單背壓（Record Backlog），且在強勁的需求支撐下帶動了財務表現。這種基於訂單累積與特定產品服務需求的增長，符合結構性業務擴張的特徵。因此，其未來獲利具備穩健成長的條件。",
+      "risks": "估值水準可能已處於偏高狀態，且需留意未來訂單轉化為實際營收的執行風險。",
+      "sources": [
+       {
+        "title": "Motorola Solutions: Record Backlog Meets Elevated Valuation (NYSE:MSI) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXVFNFVLdTJMV0xlYjhrY3NUeWpKdFVBaWFoTUpkYy1IZGV1X01fVmtmcjVGYkl3Rl9lcS1vYk5kTEk5SXVGWDRWeWVjVExSakVLLWdyYjNwWUJJeEdMWTVBRFdTYzN0aVJua3A0XzU1QXFkVGNTcC1hWFpsME1FenY5R1AxdFBubExIcnNVTEc5QUdvdVNtYUUtVWNCRndi?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "Seeking Alpha"
+       },
+       {
+        "title": "Motorola Solutions Lifts Outlook as Profit, Revenue Gain - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUnRBb2RuVmpDY042QjRDZTN5RG5BZTRZdTktMGVPVTBDUmltdmhlTzNoTHNBNWllOE1uc2JOa0ZqXzNWV0JrR3JNTmdSWFJaTUloQUkzNUNhcVVRMThhRWF0Y3VHMkk1VlB3MWNib2NuQUswbnp0N3FTMWRNTlJUY0NkOVhyTy1KNF9PSUQtbmoyUVZoZlNVYWFLbDFYV0FucXA5Mw?oc=5",
+        "date": "Wed, 05 Aug 2026",
+        "source": "WSJ"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "Motorola Solutions: Record Backlog Meets Elevated Valuation (NYSE:MSI) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXVFNFVLdTJMV0xlYjhrY3NUeWpKdFVBaWFoTUpkYy1IZGV1X01fVmtmcjVGYkl3Rl9lcS1vYk5kTEk5SXVGWDRWeWVjVExSakVLLWdyYjNwWUJJeEdMWTVBRFdTYzN0aVJua3A0XzU1QXFkVGNTcC1hWFpsME1FenY5R1AxdFBubExIcnNVTEc5QUdvdVNtYUUtVWNCRndi?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "Seeking Alpha"
+       },
+       {
+        "title": "Motorola Solutions to Issue Third-Quarter 2026 Earnings Results on November 4 - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb3RDY3NDSjVCN2hCMWxnVlNINWVmN1g3LXRTancycFNxN2pUUVJMdmJhVVdzSDFuX3VVS0tBbkc0V3NmelJaemwyY2MzR2V6M3ZpT3g0SXF2Ty1HaEdZMlhQb2hfOUF1Y3BVMW4xclVranA0Qk81VnpYY052SVV1QktBaXRaTlpZOHBOdktUZklJZUFCeE4wQWlDRzZFVnc2NzRKNTN3?oc=5",
+        "date": "Mon, 19 Oct 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Motorola Solutions Lifts Outlook as Profit, Revenue Gain - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUnRBb2RuVmpDY042QjRDZTN5RG5BZTRZdTktMGVPVTBDUmltdmhlTzNoTHNBNWllOE1uc2JOa0ZqXzNWV0JrR3JNTmdSWFJaTUloQUkzNUNhcVVRMThhRWF0Y3VHMkk1VlB3MWNib2NuQUswbnp0N3FTMWRNTlJUY0NkOVhyTy1KNF9PSUQtbmoyUVZoZlNVYWFLbDFYV0FucXA5Mw?oc=5",
+        "date": "Wed, 05 Aug 2026",
+        "source": "WSJ"
+       },
+       {
+        "title": "Motorola Solutions (MSI) Q2 2026 Earnings Call Transcript - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeEYxbWV5UmItaVh4QWdzLXZpWWF2RTl1VVltb2xwaTB3SVlkUmhTVl85c1lJZC1rNEdiZW4zZTdxYmkxM2FYM0pHRjVRd3dRM3NFU3UtYmRYd2lxeFNLdlhiV3d5Vl9XOXJBMS1TWTJobzZpdDdSSFVTV0ZaUXVNazNFemJVNDZ2X0dQUGlhRHBKRG0xUmlDU0NFMng3YkQ0NDZ0dkZRb241VTJuOThEZUR2UXg?oc=5",
+        "date": "Wed, 12 Aug 2026",
+        "source": "The Motley Fool"
+       },
+       {
+        "title": "Motorola Solutions (NYSE:MSI) - Stock Analysis - Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHX1hEb3ZIdExWRHRqRVl3cUJYcS1odUIwT1drMzQwRmp6QTE2S3FoMXIwMGd4OUhIUUZpd2FOV0c2bXhrbTFaRVpKdmlpZDZSNGpuZWtYU2NtNnB5TWU0aW1hLXJsQ1F0SEFiRU9sSTlQQQ?oc=5",
+        "date": "Fri, 25 Dec 2026",
+        "source": "Simply Wall St"
+       },
+       {
+        "title": "Motorola Solutions Earnings: Silvus Outperforms Again, Growth Strong All Around - Morningstar",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQME44aFh2akpWekNOd3hwQlphdXY4cXRZRDJpc2NDdjUyX2F2Q1V1UWVwcmdYeWZOZWxGSHhzMFZzQXRWQ0VhbU9RVnJDRWFGRDAteEs2NzFmTDZ5b08zNDhyRmFjN1lMN0d4bF96bTNUaTExMDBoYmVxdW1LVE1kQTJvZVF3cG9EangzY004VVNHMUdLV2l6RDNRR28xcVFubzNrRmVwcHJaLURVNDhfM0FGNzlSUjRmOUdwelV6OXBVR1M5WjBDVQ?oc=5",
+        "date": "Thu, 05 Nov 2026",
+        "source": "Morningstar"
+       },
+       {
+        "title": "Motorola Solutions Flies Past Buy Point On Drone Power - Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcG1jeGl3a01rTkJIQnl2MVVYMXBLTWNBZ2RnRXllQTBpcjY3YjZta2JmbzJ0T1lveWlZa1JZa3NsQ09IcVhxVy1FU1A0dnlYTkRtQzN4ZzRPdWQ2ODgwd1lxMk55VlNjaDM5cEQzczFmNS1GNkNKWmdONVhyaS1FWW1UMHg4aFh2NGVXV1FvMjZEZEE2QW5jNw?oc=5",
+        "date": "Thu, 05 Nov 2026",
+        "source": "Investor's Business Daily"
+       },
+       {
+        "title": "Motorola Solutions Stock Is Up Nearly 48% This Year and Its Dividend Just Got an 11% Raise - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNkg3WkJZQlhrV0xzYXBhckMxcEpZVERpN3l4bFpHV3h6VE9yOUUxZjMxaU96Qy1FZUNOZnNKTnBWdG43b3hUQ2o5WHJGcTFQNXRMc3JFd1BmTXNmSzVpbTZicHRqaTFhTjdPZ3lLWDJ6OU14bFNKLVhUUG9WSlc3MkhBdXNfMU9zQmlkRUlidlBDUzFPSFptQlBlNHJ1V2tlOFVsOHRuU2NITmRjclFDRi1oMVczc090NnBienlVcHdSX3Q0X3NHelgzWnk?oc=5",
+        "date": "Tue, 08 Dec 2026",
+        "source": "24/7 Wall St."
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-29 23:54"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 46.2 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 79,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "MCK",
+  "name": "McKesson",
+  "note": "檢核 71/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 1106.82 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 69%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近5年平均年成長 13%，成長年份占 67%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近四季獲利年增 42%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1期季營收年增 8%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1季獲利年增 12%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）：公司透過擴大腫瘤學與多元專科業務以及延長長期分銷合約來實現結構性成長。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": "公司透過擴大腫瘤學與多元專科業務以及延長長期分銷合約來實現結構性成長。",
+      "analysis": "根據提供的證據，McKesson 的成長並非單純依賴景氣循環，而是來自於業務的策略布局。新聞顯示公司透過 Option Care 交易來孵化未來成長，並將與 CVS 的分銷協議延長至 2032 年，鞏固了其市場地位。此外，公司亦經營腫瘤學與多元專科等利基segment，有助於推動長期穩健的獲利成長。近期財報表現亦顯示其營收與獲利皆有顯著增長動能。",
+      "risks": "醫療分銷產業面臨嚴格的價格壓力和合約變動風險；大型客戶（如CVS）的議價能力可能對毛利率造成潛在壓力。",
+      "sources": [
+       {
+        "title": "McKesson ‘incubates future growth’ with Option Care deal - HME News",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObjFjWWpSRWNFeWtOZDllRlZjQmRCbi1IREdHVWZQZnpHVnpTR3pEZy1lejNvVThxM3JSQ1RvM3l4SlVQVXBYT3BRMXBXQ0FDNjJkQUtxb3hHSkxHLWlpa0NVZG5MT1lPM2d5NElSRFZMckFFS3lVQ1ZxMkkzaUdBTGRncjFsZmF6NFNsSjBDMA?oc=5",
+        "date": "Fri, 06 Nov 2026",
+        "source": "HME News"
+       },
+       {
+        "title": "Cardinal Health, McKesson Extend Distribution Pacts With CVS Through 2032 - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtYkNNOGphWUpzbnNRejl6a3pPN1lqTzVxd043WGs4V09WWV9adDNtcXpvcmloaXV3Q3ZpOEFvLXg1SWkxdk51RmJaeWZmWlV2blpHQkNwaFZqQld4WDFRRUVjakE0Y1RwcjJUemFCWDJ2eWVlU2c?oc=5",
+        "date": "Thu, 24 Dec 2026",
+        "source": "BigGo Finance"
+       },
+       {
+        "title": "McKesson Stock: The Biggest Drug Wholesaler Just Crushed Earnings Views — Here's What To Know - Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNFA2Q3dTTWgxQzU1NG81U0ptNmN2a3ZMcHkwVFhpblJ6TVUwRklkRFJnRGxFckNxbG1pb1dERXFaelJHeFBOR2d5SVl5Zkh6M2hEYjdsX0JCX3Bqa3lJenVXRHFPR1ZfMURwYVRlbUxhZVFXOG00RlNzOUhSNHNxbHRvd3gwTld6MUVN?oc=5",
+        "date": "Thu, 05 Nov 2026",
+        "source": "Investor's Business Daily"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "Zacks Industry Outlook Highlights McKesson, Cardinal Health and West Pharmaceutical Services - The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSVZTSXB6VHV5WW9hVEFoN1NRMFVJVTFjY1Z4Vms0WDJlMDlVdDhoZ21hY095UW15aGRPckVUNTNRckFhMVlWdnY4ek5iSk1Lajk2WG9HNDlSM2tpaFloNXpjX1cyNUZOa3ZWTml3U2NMakZCNkppQXBERl8zZFVyRGUwZTBFY2NTQUFJZ0VOLWNEVnZYWFJRSHpyZjZORHRmR1dEY29aNzVVdXFxdzczY2J3cHJ2NlF4TXRYVDU3c2JSMUVyQU1IU3FndF90ZG5QeVR5Nmw2ODh0dEk2M1RMTGtDMmVNWGtNdDNtY3pLeFlkQnlRU3VMaGxtOGFRaVg5MlBZMHF3?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "The Globe and Mail"
+       },
+       {
+        "title": "McKesson Stock Climbs Over 33% YTD: What's Driving the Rally? - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmZQd1NVRWJWQlBlekN3LXlvYzNzRC1FSEV1QThkbFZpZVlTMDYzSTN1QlNTaDRmc3d4RTlmZ3V6UHhUR2RTWDRhTTJfVkp1YmVXSm4yLUs2TTFRZXdQdGlfeDRKSkNYS2twQ25jU0E5RGx4Y1pXT1JkaU9UV2JZQkY3alpqVGxfVkZFWUdB?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "Nasdaq"
+       },
+       {
+        "title": "McKesson Corporation (MCK) is Attracting Investor Attention: Here is What You Should Know - Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVZLcTVjMmlSRnAtSDBXZGpNcGNUQjB5VGt0RWNjMktqek1nREVDVTFRNGRUXzBnSDRiWnBlVGtOcnZNN0JLTHV6cEJ2ZXIya2RNbll6WHVYN3d5VGJyZ0tvM1VhZko0b0V0dlR2VWc4MkwyRS01eERrRnNwWnlpbDl3ZEhYVWx4ekcxdmJMWi1VMTJsZEt0Zw?oc=5",
+        "date": "Fri, 25 Dec 2026",
+        "source": "Yahoo! Finance Canada"
+       },
+       {
+        "title": "McKesson Corporation Announces Third Quarter Fiscal 2027 Earnings Release Date - Business Wire",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeGJBMFlRS2FuQXQ5YWFVelhvYXZ0dHFFUk5qN182TTR5TUQ2bXFpRWlMb3FMaXk3d05WSmhQRmV5ODQ1eEduMDhfVU9BTUZqcUJXX3c0cFNMMUh4VldadUtILThybXBXQlhCak5UWTYtRDVaYjRVZGFXWDRhMnI1Y2dhN2g1eTV5Njc5M3pNbHhQSXcwQ1FmaW5taldQYU9yV2dkWko0U2t0c2N2dmpOMjkxaHNhUmxSU0JhMm16QjdJdHQyYTcxQWlPLUNGWmZU?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "Business Wire"
+       },
+       {
+        "title": "McKesson ‘incubates future growth’ with Option Care deal - HME News",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObjFjWWpSRWNFeWtOZDllRlZjQmRCbi1IREdHVWZQZnpHVnpTR3pEZy1lejNvVThxM3JSQ1RvM3l4SlVQVXBYT3BRMXBXQ0FDNjJkQUtxb3hHSkxHLWlpa0NVZG5MT1lPM2d5NElSRFZMckFFS3lVQ1ZxMkkzaUdBTGRncjFsZmF6NFNsSjBDMA?oc=5",
+        "date": "Fri, 06 Nov 2026",
+        "source": "HME News"
+       },
+       {
+        "title": "McKesson (MCK) Q2 2027 Earnings Call Transcript - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOUhhTWY0MnBDR3lDUUhRVURVZVRpdlpmRkJ0ek00dVZPUS1fTGdON1JnOUhVdjBrWUdRNlZSNXlkR3pqR1RRNmRVWlA5MTJyR09XMkRwYm5FSmpXdlFNWHhJNDdLcFBMdWxISXZadGpsMzdxOWRlb1FzdmtmOXdsNC1RS0U0dkpqY1ZFclRRUmlEOXVmbnphaUoxcExhMmh6aS14a0luYw?oc=5",
+        "date": "Thu, 05 Nov 2026",
+        "source": "The Motley Fool"
+       },
+       {
+        "title": "Cardinal Health, McKesson Extend Distribution Pacts With CVS Through 2032 - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtYkNNOGphWUpzbnNRejl6a3pPN1lqTzVxd043WGs4V09WWV9adDNtcXpvcmloaXV3Q3ZpOEFvLXg1SWkxdk51RmJaeWZmWlV2blpHQkNwaFZqQld4WDFRRUVjakE0Y1RwcjJUemFCWDJ2eWVlU2c?oc=5",
+        "date": "Thu, 24 Dec 2026",
+        "source": "BigGo Finance"
+       },
+       {
+        "title": "McKesson Stock: The Biggest Drug Wholesaler Just Crushed Earnings Views — Here's What To Know - Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNFA2Q3dTTWgxQzU1NG81U0ptNmN2a3ZMcHkwVFhpblJ6TVUwRklkRFJnRGxFckNxbG1pb1dERXFaelJHeFBOR2d5SVl5Zkh6M2hEYjdsX0JCX3Bqa3lJenVXRHFPR1ZfMURwYVRlbUxhZVFXOG00RlNzOUhSNHNxbHRvd3gwTld6MUVN?oc=5",
+        "date": "Thu, 05 Nov 2026",
+        "source": "Investor's Business Daily"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-29 23:59"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 28.8 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 71,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "DGX",
+  "name": "Quest Diagnostics",
+  "note": "檢核 71/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 273.31 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 68%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近5年平均年成長 3%，成長年份占 67%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近四季獲利年增 12%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1期季營收年增 10%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1季獲利年增 27%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "AI 判斷（僅供參考，請複核依據）：公司透過擴大消費者端推廣並結合Apple Health等數位服務推動業務成長。",
+     "starred": true,
+     "ai": {
+      "grade": "O",
+      "one_line": "公司透過擴大消費者端推廣並結合Apple Health等數位服務推動業務成長。",
+      "analysis": "根據提供的證據，Quest Diagnostics正透過將實驗室檢測服務推向Apple Health等管道來擴大消費者端的觸及，這屬於商業模式與通路拓展的結構性變化。同時，公司在近期財報中調升全年營收與每股盈餘預測，且近四季及近一季獲利皆展現雙位數的強勁年增率。這些發展符合產業擴展與市占提升的條件，而非單純依賴景氣發言。因此，判定其未來獲利能穩健成長。",
+      "risks": "資安事件可能影響Quanum Lab Services Manager系統及客戶信任；消費者端推廣的獲客成本可能侵蝕利潤率。",
+      "sources": [
+       {
+        "title": "Quest Diagnostics Incorporated Discloses Security Incident Affecting Quanum Lab Services Manager System - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXhPZEFtWVVYTGFrY1hOUDNHTkFIR0NCOHdRRmczeEYyMTFYcXJYOWd4S0tDd3NwWWlUUElrNkNZZ3VTU0NoMm1Lc3pTUlZ4M0NIbExlSmZMY09lRjNidGVnMFJhY1JsckNGVzZTdGlFRmFxUmVNTGtlTEVjY2FhMmtfa2laT01FOWdKVFk0N3JYdXRBSUFBdVNxb1VkSHNWOTNNN0VLQm15eHB1bFQxS2EyOTRpS2M3S19nSQ?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "Nasdaq"
+       },
+       {
+        "title": "Quest scales up consumer push with lab tests on Apple Health - MedTech Dive",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkQwTDY2ZVVmQUtGS1NpRHMxOWVma2dWSy03aHYtQ212bnpyRjRpMnRoNmxvRFhmWF9wcTRkSlFzZjAtMlpZWFljNnV3Wjl2ZVhQR2U1Um44NTdfVUFuQV9EXzU5Q0h2MWZsdm9HRkhLMkRpUjlQZm00UVNjSllJa0JoYnBzZUtlX21YaVl4STluOFhoSzVTc1dmOFUwQWw1NUhn?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "MedTech Dive"
+       },
+       {
+        "title": "Quest Diagnostics Reports Third Quarter 2026 Financial Results; Raises Revenue and EPS Guidance for Full Year 2026 - PR Newswire",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcERGa3ZWRGtVUnJwdmdtNElaaHk5VHdZSVFySTdQRzRBZ19RbHpPa2I2bmo2MWpSQXdzZlhVRzZGLTl4QjZhaWtuVzVwOFZ2TnhaaGdHTEY5V2FZMEg2dDUzUzhubjdTUFZpQjZGT3Z0Zkw1WXdlR0c5UExGU1UtQURXNUN0WXM4d1F0OTJJQjRQb2FPNG82bkJzOUZjWjRMVUl4YXB3MVVNMjJFQ25UY0luRkhRUUVsa2NpQ21iUnpRTk01SmIxOW5BRjNPVFViTjRfdlNOM1dMb0FqNVhZSWI1MjUtUGVQUWZtZ0FaNklodGJBTWNDazJ5OUlTZw?oc=5",
+        "date": "Thu, 22 Oct 2026",
+        "source": "PR Newswire"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "Quest Diagnostics Incorporated (DGX) stock price, news, quote and history - Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5",
+        "date": "Thu, 24 Dec 2026",
+        "source": "Yahoo Finance UK"
+       },
+       {
+        "title": "Quest Diagnostics (DGX) Q3 2026 Earnings Call Transcript - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTDU3XzZMbHZCRzdCTGM5RFROX1lWOTBPaVFhNFplSTc5OGlLdmtYcFdyVmVVMUJCYkxEVFM4SXpVZ3VZRDZrUmQzZ29HdkM2eWFFVi1DT3FXd2RxTGRQN3M1VkVUX01aOVZVQWhlYjNjN0VQcUE5Mzh5NHBGb2dzSk5vWDB4OGVXSzFjQU5CY1p6RVBuelFCTU55SEVxQ00tNWV3QklzcHlyRWxPTkg1RW1pYw?oc=5",
+        "date": "Thu, 22 Oct 2026",
+        "source": "The Motley Fool"
+       },
+       {
+        "title": "Quest Diagnostics Incorporated Discloses Security Incident Affecting Quanum Lab Services Manager System - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXhPZEFtWVVYTGFrY1hOUDNHTkFIR0NCOHdRRmczeEYyMTFYcXJYOWd4S0tDd3NwWWlUUElrNkNZZ3VTU0NoMm1Lc3pTUlZ4M0NIbExlSmZMY09lRjNidGVnMFJhY1JsckNGVzZTdGlFRmFxUmVNTGtlTEVjY2FhMmtfa2laT01FOWdKVFk0N3JYdXRBSUFBdVNxb1VkSHNWOTNNN0VLQm15eHB1bFQxS2EyOTRpS2M3S19nSQ?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "Nasdaq"
+       },
+       {
+        "title": "Labcorp and Quest Diagnostics expand as hospitals face new pressure - Modern Healthcare",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYnpxTDZ5NGV5WWtGWTdaQ1VRZEczU0NMN0lvcmVQTUpPQWFNREZNaHZHZzhMQ2xHMGFZV09PLTNwVDJUNFFuMXFGMlNKZEFqaFZkTmx4dl9pUFI3R0dnRUFhV3Z6ZnN6a3J3Zm96N2g3SFlJZFpmN0RVa3FqRFFmT28wYkx3b3lrNXFEVWRzU2g?oc=5",
+        "date": "Fri, 11 Sep 2026",
+        "source": "Modern Healthcare"
+       },
+       {
+        "title": "Quest scales up consumer push with lab tests on Apple Health - MedTech Dive",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkQwTDY2ZVVmQUtGS1NpRHMxOWVma2dWSy03aHYtQ212bnpyRjRpMnRoNmxvRFhmWF9wcTRkSlFzZjAtMlpZWFljNnV3Wjl2ZVhQR2U1Um44NTdfVUFuQV9EXzU5Q0h2MWZsdm9HRkhLMkRpUjlQZm00UVNjSllJa0JoYnBzZUtlX21YaVl4STluOFhoSzVTc1dmOFUwQWw1NUhn?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "MedTech Dive"
+       },
+       {
+        "title": "Quest Diagnostics Reports Third Quarter 2026 Financial Results; Raises Revenue and EPS Guidance for Full Year 2026 - PR Newswire",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcERGa3ZWRGtVUnJwdmdtNElaaHk5VHdZSVFySTdQRzRBZ19RbHpPa2I2bmo2MWpSQXdzZlhVRzZGLTl4QjZhaWtuVzVwOFZ2TnhaaGdHTEY5V2FZMEg2dDUzUzhubjdTUFZpQjZGT3Z0Zkw1WXdlR0c5UExGU1UtQURXNUN0WXM4d1F0OTJJQjRQb2FPNG82bkJzOUZjWjRMVUl4YXB3MVVNMjJFQ25UY0luRkhRUUVsa2NpQ21iUnpRTk01SmIxOW5BRjNPVFViTjRfdlNOM1dMb0FqNVhZSWI1MjUtUGVQUWZtZ0FaNklodGJBTWNDazJ5OUlTZw?oc=5",
+        "date": "Thu, 22 Oct 2026",
+        "source": "PR Newswire"
+       },
+       {
+        "title": "Quest Diagnostics Incorporated 2026 Q3 - Results - Earnings Call Presentation (DGX) 2026-10-22 - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbF9NOGVfQk5fY19HVXpkcFVMVTV1NkxpcF9CTjRhT0NtT19jczB2Y2RXZGVlQmZuSkt2V1F0S1BkZzFXT2hhVzVxRzF4dDJvZE03UWp4ZE9fSFp6dk91QldSM0hyNXdOTkRMZXVLd2tqSGlrbW45dVdQUFFwNHB6dFg3eE1HM1JTNzhrRGY5TVNWenZIX2xnamNnSjY0cndIUGFfZWtpZ0UxSTJJUVVjRzU5WlU?oc=5",
+        "date": "Thu, 22 Oct 2026",
+        "source": "Seeking Alpha"
+       },
+       {
+        "title": "Quest Diagnostics raises annual forecast on testing demand - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHpmU282a0dXWXpRRXJYbjNxZEIxSUJ1OFZ4ZldHNk9DUGNjdGNXUkNlUVpWVDEtalZGRk1tUndTWTVWLUFTbzIxTVVDczNURDdLNkJGbl9TRW5meFU4clJjRUl1S3pYeVRSZkFGTS1aeVB6dXQyeHJ5bmZwbmFJR24wOXVZTjRhcTl0WUNVY3VoODVsSDgxN0wzZVJsRGRwOWJCQncxdGhDNzNfT08yN2lqUGh0UVRuWGhGc2RPT1R3STMzZnc?oc=5",
+        "date": "Thu, 23 Jul 2026",
+        "source": "Reuters"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-30 00:00"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 27.2 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 71,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "CME",
+  "name": "CME Group",
+  "note": "檢核 68/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 323.66 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 83%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近5年平均年成長 15%，成長年份占 100%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "近四季獲利年增 17%（接近 20% 門檻）",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1期季營收年增 13%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1季獲利年增 15%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "AI 判斷（僅供參考，請複核依據）：現有證據僅見單季獲利創高與預測市場動能之新聞標題，缺乏足資證明長期結構性獲利成長的具體細節。",
+     "starred": true,
+     "ai": {
+      "grade": "T",
+      "one_line": "現有證據僅見單季獲利創高與預測市場動能之新聞標題，缺乏足資證明長期結構性獲利成長的具體細節。",
+      "analysis": "營運數據顯示近五年平均年成長達 15% 且第三季獲利與利潤率創紀錄（新聞 8），反映過去營運體質優異。然而，新聞提及的預測市場成長動能（新聞 5）與微型期貨保證金資訊（新聞 1、6）僅止於標題，缺乏具體的營收貢獻規模與結構性轉變證據。在無法確知成長動能是來自短期交易波動還是實質市占/商業模式擴張的情況下，依保守原則無法確認未來能否穩健成長，判定為證據不足（T）。",
+      "risks": "金融市場波動率下降導致衍生品交易量萎縮；預測市場等新業務發展進度與營收貢獻不如預期。",
+      "sources": [
+       {
+        "title": "E-mini S&P 500 Growth Index Futures Margins - CME Group",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU29RNV83MUh6bzIybzRqYzhRdkJKTWxTNWxSZWNEOWhhMV81Q3p4eGhVRXk1NjlCVVdLTk5xdlFkNXJRQkhtWUkzY2ZzTzFEcUtIQWZsYXBVSlFuSk1tc3lkbTM1cThfZzNET3B6V0Q0N3JqTkhBa3I5MTBQT0U1cnNibzhRZFdzc2c?oc=5",
+        "date": "Fri, 25 Dec 2026",
+        "source": "CME Group"
+       },
+       {
+        "title": "CME Group Eyes Growth as Prediction Markets Gain Strong Momentum - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWDNrc2NhaFVuWFZSWG00S1dsRHNNYmpxaWtDY0cwQkN2N0tnMzV5dmlYS0lldFFuOEpIQ1liWFk5S3pTYl9FeExGdmRQTG83ZzkwOEY0OG9rVENJWjNFTGpvYXVRTUpkWV9nVGJMSjZGRjcxeTdmUWdTakFGOVhXcm9meEh4NldZS2JYRFRNdlZUbmx6OXlZNg?oc=5",
+        "date": "Wed, 25 Nov 2026",
+        "source": "Nasdaq"
+       },
+       {
+        "title": "E-mini S&P 500 Growth Index Futures - CME Group",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMHlqeC1PMm9LRF9xV1RSZ0xCVFFCWTNBRm41UUQ0LXVLSEE5Ml9mamtBYndIWVZya1Zzakd0S3ZyVjgxSmZiSGp2Y2ZCVDJDX0M5TUFuWFFBeGhZb1NURE5TZjBWZzU5dS16ZVZaSW1OLUwycFlKcjNEQnVMcTg?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "CME Group"
+       },
+       {
+        "title": "CME Group (CME) Stock Climbs On Record Q3 Earnings And Margin Strength - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZHJOUDhraGRTczVWZUhYQlZDVUdvNkJjTUo5NWowUFU2Y3EtMXJaRVBVdjlPQktaQkFHNzFXSE5SbTJmVk85TEVBWlpPMlJYN3p0d25mWElpQmpua0liMmV6cjJneDlwNVRFY0NfcXd5ZzBaQnJ5aFp5U2JZX1VuUlFzLWdSdlhTVUhfZ3BSQlJ5T05tdVE?oc=5",
+        "date": "Thu, 22 Oct 2026",
+        "source": "Yahoo Finance"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "E-mini S&P 500 Growth Index Futures Margins - CME Group",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU29RNV83MUh6bzIybzRqYzhRdkJKTWxTNWxSZWNEOWhhMV81Q3p4eGhVRXk1NjlCVVdLTk5xdlFkNXJRQkhtWUkzY2ZzTzFEcUtIQWZsYXBVSlFuSk1tc3lkbTM1cThfZzNET3B6V0Q0N3JqTkhBa3I5MTBQT0U1cnNibzhRZFdzc2c?oc=5",
+        "date": "Fri, 25 Dec 2026",
+        "source": "CME Group"
+       },
+       {
+        "title": "CME Group: A Strong Moat Doesn't Justify Every Price (Rating Downgrade) (NASDAQ:CME) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMWhEc0o5anNLY1Bxc2FIUVlDazhFdWxwOGNYTXdfOGVIRDRvcjh6Z09PdUVvVG9XQXVYRWRZZkY4ZjNzSk1FUHpleE1XVEk5NHU1TGlpMXNuVGJQVV9LSDJ1N01qa2lmRW9MazBfRng4eDhPWTBRXzRBcUVSMGpLckxnOUpmbjNqVENyYzltZkx6YmljTGMwQUZMY1AtMnFyTnljeDVESHpFeWpY?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "Seeking Alpha"
+       },
+       {
+        "title": "CME Group (CME) Reports Earnings Tomorrow: What To Expect - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXUzQ1QzWk1xS3B2eGk3RmlQZkR2Z2FYbEtQREJ5UllNYTczc0JGMjlIN3M3cUFlRjdMUDlmdmtVQlp4dzVjUWFfQ3pwdFdqc2FqcW85WnJKVWtqOGNJMVJLajVNNHVLTWNLaTg2WjlWTWk0TV9fZVkyUHlpN1I4VEhvM3p2S29GWTlYLVVQZWEwRF95QXdyUWJjTQ?oc=5",
+        "date": "Tue, 20 Oct 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "CME Group (CME), Why Is It Drawing Fresh Attention Today? - Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPel9Fbi05a0ZrdlJVNzMxZFY3T21Yckx1TE1yT0hJMGkwaU9FdlQyZ2FYODc1MnRXbUFELWk3RFdDcmZjODByZnByYUkyel9jYTJxUjJ6RDFabTZhZnFocVM1TnF0b3FROUlMdlZnQjR5dzlPdW1VZjZZNjJMLXFvZmlMMURPWC1vY1lTTEMxZW8yaVJWNnZ1a24zT0JjQ0tmczdndzdxWU8zdkpxYXhDd2k0eWFrRVNST3k1OUhLVmxTVEZwb3FnNHppemtjQm_SAdQBQVVfeXFMTXFmOV9HQWY2ZVVPYWZjRUtYalI5dklYRmVIWGZxSERremhyd3RYU3BXU3I2TXhjbHcwWEdsLTZHWGxPbzJHaDVBVGJUSzBkWFNHN2JOREd3eXJRQ3NieGZ1d25SeVR3bUJabGtMallnb1pKRzBRUVhRVzhPc1RoY2pmdHdrelVibEZmRDVjS0piOUh3WnEtYmdDVEROZFltUl95Y2czelRoS2oyOTZfdkhIZXBwMHR4MktKNFZRNnlMQ0ttdURlZURKN3RXSnpxX0dzM1M?oc=5",
+        "date": "Tue, 29 Dec 2026",
+        "source": "Simply Wall St"
+       },
+       {
+        "title": "CME Group Eyes Growth as Prediction Markets Gain Strong Momentum - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWDNrc2NhaFVuWFZSWG00S1dsRHNNYmpxaWtDY0cwQkN2N0tnMzV5dmlYS0lldFFuOEpIQ1liWFk5S3pTYl9FeExGdmRQTG83ZzkwOEY0OG9rVENJWjNFTGpvYXVRTUpkWV9nVGJMSjZGRjcxeTdmUWdTakFGOVhXcm9meEh4NldZS2JYRFRNdlZUbmx6OXlZNg?oc=5",
+        "date": "Wed, 25 Nov 2026",
+        "source": "Nasdaq"
+       },
+       {
+        "title": "E-mini S&P 500 Growth Index Futures - CME Group",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMHlqeC1PMm9LRF9xV1RSZ0xCVFFCWTNBRm41UUQ0LXVLSEE5Ml9mamtBYndIWVZya1Zzakd0S3ZyVjgxSmZiSGp2Y2ZCVDJDX0M5TUFuWFFBeGhZb1NURE5TZjBWZzU5dS16ZVZaSW1OLUwycFlKcjNEQnVMcTg?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "CME Group"
+       },
+       {
+        "title": "CME Group Inc. Announces Fourth-Quarter and Year-End 2026 Earnings Release, Conference Call - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVDBvVC1lcHdINmNyYVlHYUVvaTVWODlsRzhVTFY1ZVU5VFljaTY0a1hlRkNhQmRCemZGOUFPcDFmUnNKR0UzTlpNb1lsX05pUUgyM01rY0ZLaENZNVRjbl9VN2diamZNNWQ1RDN1dTRqc0RJM3h1aDZ4cFMySWhPVEdhdXBZQ1V5ajdNY2o1d3AyWGl5ZzJHNUxGOUxUM2FGMUhuNXJEbm41Z2ZWUlNNaXZNdDZOTTBmNkQ2bVYza05IMk5BazBHOUtJVzJXTlRyMlhIZGp0Y3RIWWhjSEp1SE9GbFA?oc=5",
+        "date": "Wed, 09 Dec 2026",
+        "source": "TradingView"
+       },
+       {
+        "title": "CME Group (CME) Stock Climbs On Record Q3 Earnings And Margin Strength - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZHJOUDhraGRTczVWZUhYQlZDVUdvNkJjTUo5NWowUFU2Y3EtMXJaRVBVdjlPQktaQkFHNzFXSE5SbTJmVk85TEVBWlpPMlJYN3p0d25mWElpQmpua0liMmV6cjJneDlwNVRFY0NfcXd5ZzBaQnJ5aFp5U2JZX1VuUlFzLWdSdlhTVUhfZ3BSQlJ5T05tdVE?oc=5",
+        "date": "Thu, 22 Oct 2026",
+        "source": "Yahoo Finance"
+       }
+      ],
+      "model": "gemini-flash-latest",
+      "judged_at": "2026-12-29 23:56"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 26.1 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 68,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "NUE",
+  "name": "Nucor",
+  "note": "檢核 64/100，候選（AI 對未來成長持疑）：AI 判斷成長理由不成立或僅靠景氣，請自行複核其依據後再決定",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 283.85 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 39%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近5年平均年成長 -35%，成長年份占 0%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近四季獲利年增 -12%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1期季營收年增 32%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近1季獲利年增 111%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "AI 判斷（僅供參考，請複核依據）：公司成長主要依賴鋼鐵本業的短期獲利波動與強勁預期，屬於景氣循環發言，缺乏明確的結構性成長驅動力。",
+     "starred": true,
+     "ai": {
+      "grade": "X",
+      "one_line": "公司成長主要依賴鋼鐵本業的短期獲利波動與強勁預期，屬於景氣循環發言，缺乏明確的結構性成長驅動力。",
+      "analysis": "根據提供的證據，Nucor 的營運高度依賴 Steel Mills 單位的表現與短期獲利預測。新聞中提及的強勁第四季財報預期與淨利成長 streak，多屬於鋼鐵產業景氣循環中的波動範疇。近5年平均年成長為 -35% 且成長年份占 0%，顯示其缺乏長期穩健成長的結構性支撐。因此，依據《大漲的訊號》標準，此類景氣發言直接判定為不合格。",
+      "risks": "鋼鐵產業具高度景氣循環風險，原物料價格波動可能導致獲利大幅劇烈起伏。",
+      "sources": [
+       {
+        "title": "Nucor Projects Strong Q4 Earnings on Steel Mills Unit Strength - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHpfYmpmb0dOR3h6TFJvWUNfNF94LWdnRkk5d1BZVkVCUnFVUF9uSjVDWmFxS2MxUm92TE8xRmFPdHlkNHVCMVkyUkNhX1dNVDJfMm9yVDk0dGZRWDhmcEZMTEk5TmNMdm13cnhBaWtWVDVqT29NZENiZUtQTVZhUGk4TDBZVG4tVWhzbW9IUE5CT1RDQ2FlNFJ3d1R0bUk?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Key facts: Nucor projects Q4 earnings at $6.70-$6.80; Goldman Sachs urges buy, $339 target - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcFB5U3MzTWdXM292NlFsLWhrYzJzWno4eUdDaFVkbVVaVW5tc0Ixb3lmb2c3MVVQUjZ2MTJvVE5nanhhOEJ4dU0wZXlqbjBHbXhISzZOeW9vMGNrOEFGc0k4MEh4SHNreFozZV9pVEludDh2WkdpV3BFSDNNTVNkMXJ4SEFkN3lwZWttbmE5ODlsbjJqSGxzNmtJYVBTV3J6VjBxa05KcVBETWFhRnNwYnk2d3FPZGZ5bDlHMEpPc2FtMUlGMUh0TjAxUnR1cHI3WGs4R3AxN0NlUlVmQTE4?oc=5",
+        "date": "Thu, 24 Dec 2026",
+        "source": "TradingView"
+       },
+       {
+        "title": "Nucor net income growth streak continues - Recycling Today",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbnJpYjZfX2twd1ZWdUNkWC1QejQ3ZG9RN1NsN0RxWGZvakxmSjB5c285aHVEZHU5LWpiMndGclFMTHVUN2lLaHhVRm9WRVd5R2ZMajEyN1FfYWJwTkdCdzdlYmhrM0FhWXNiUDVyQjM2MlllOEJxT3kyRnhab2tNSnRKWmFCVmVHUUZGYS04Sko0ZDR6TnVKeFFralctNDJ4SHVqTXNySQ?oc=5",
+        "date": "Mon, 26 Oct 2026",
+        "source": "Recycling Today"
+       }
+      ],
+      "all_news": [
+       {
+        "title": "Nucor Projects Strong Q4 Earnings on Steel Mills Unit Strength - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHpfYmpmb0dOR3h6TFJvWUNfNF94LWdnRkk5d1BZVkVCUnFVUF9uSjVDWmFxS2MxUm92TE8xRmFPdHlkNHVCMVkyUkNhX1dNVDJfMm9yVDk0dGZRWDhmcEZMTEk5TmNMdm13cnhBaWtWVDVqT29NZENiZUtQTVZhUGk4TDBZVG4tVWhzbW9IUE5CT1RDQ2FlNFJ3d1R0bUk?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "Yahoo Finance"
+       },
+       {
+        "title": "Nucor Has Raised Its Dividend for 54 Straight Years but Steel Dynamics Just Delivered a Bigger Raise - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQck42OXI5ZVNTTnpGMXl6REwxcy1HNXJUcnFES0pZdi1yU3QtMU56bXRBcXNFUXhhQ1lUano0bUJnRDN0S3ZnOEFieFFmMGJhZTJGUFNGZ0VOYS1qcFFEVHJNZ19VU0tJTFE4Uk8zejdBU1otRERpLXJqNTYxanZ1SEVMNTF1bWViQVhtU0VTeEZncUhlT1c5SGpCWE5RRlloOFNtUlJzT3ZlcGtrRFVqeHYzWk9jY2JCQW1IWVpXd3ZyNzBramZNaWswY0JnajV5V2JvS3hYMU1paWZ6?oc=5",
+        "date": "Mon, 28 Dec 2026",
+        "source": "24/7 Wall St."
+       },
+       {
+        "title": "The Zacks Analyst Blog Highlights Assurant, BrightSpring, United Rentals, Nucor and Humana - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONEJYMGxBZ3BjUDd5SllDZDExWWdFSzlCUGt0UzRlc1U4U2hYQXNrcC02VzU5aldYX0lwNHE3RmZqOEFNSFZaZFhCZ1U1eENSWmFCbGtEY3BVckRET194S1pYS0ItQy1ZOTQwa1FVSGNmaUo4NS1iVndLdDVnaEJiSERnYWF6U2ktRjNrX3A1Y2cwN3hnZkd6UU83bHRuNlpUWmZjejFHNERUTkNBNVFyMk9mY3RQdw?oc=5",
+        "date": "Thu, 24 Dec 2026",
+        "source": "Nasdaq"
+       },
+       {
+        "title": "Governor Ivey Announces $60 Million Nucor Corp. Manufacturing Expansion in Morgan County - Alabama Governor's Office (.gov)",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORVRxMGpmWnVkTTYyY0RUYlNYd05kVnNkdmVweXJUa29PMjM1XzRlQlR4OTQ1b1NYM2E4d1VHazcxRlBVN0JQT0R5eW1EYkExbkpXaEVLNVBKSGRNRGRjWnZzd1BNcTJEZ09fd0d2R1FuVFZUeEtPVDVfWC1yVEg4YUpDQVpkRkVzcG03clRqMFVfcHdZcEg5N0NkNEJlTjVoalI2THQ5ME92M3EwbWd1Y3IzeDQ1VENFd2xsWUpQTmFOekVBcVprMEswQ1J0QQ?oc=5",
+        "date": "Tue, 20 Oct 2026",
+        "source": "Alabama Governor's Office (.gov)"
+       },
+       {
+        "title": "Key facts: Nucor projects Q4 earnings at $6.70-$6.80; Goldman Sachs urges buy, $339 target - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcFB5U3MzTWdXM292NlFsLWhrYzJzWno4eUdDaFVkbVVaVW5tc0Ixb3lmb2c3MVVQUjZ2MTJvVE5nanhhOEJ4dU0wZXlqbjBHbXhISzZOeW9vMGNrOEFGc0k4MEh4SHNreFozZV9pVEludDh2WkdpV3BFSDNNTVNkMXJ4SEFkN3lwZWttbmE5ODlsbjJqSGxzNmtJYVBTV3J6VjBxa05KcVBETWFhRnNwYnk2d3FPZGZ5bDlHMEpPc2FtMUlGMUh0TjAxUnR1cHI3WGs4R3AxN0NlUlVmQTE4?oc=5",
+        "date": "Thu, 24 Dec 2026",
+        "source": "TradingView"
+       },
+       {
+        "title": "Where Did Nucor Stock’s Gains Really Come From? - Trefis",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQndPMGxxUlBIdVNKLUhrVHRvb3ZsZ3AzX0NlLWlMbDF6RURaajZLdlBtbk1jTFhMVkg4bUpfbWtYQzk3ZGtaVmUxTFZKQm5iNEg0dlJ3amlHaHNIQy1VX2NhUkgtakdkamNTMERNOVVhcTV3WnJqd2owbUZodWNQUy1YR2gtcG45RmF0ZDdQSmg1elJwbkt4TVJ0XzZCQmdzWFNxYk1xLTZCUQ?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "Trefis"
+       },
+       {
+        "title": "Nucor net income growth streak continues - Recycling Today",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbnJpYjZfX2twd1ZWdUNkWC1QejQ3ZG9RN1NsN0RxWGZvakxmSjB5c285aHVEZHU5LWpiMndGclFMTHVUN2lLaHhVRm9WRVd5R2ZMajEyN1FfYWJwTkdCdzdlYmhrM0FhWXNiUDVyQjM2MlllOEJxT3kyRnhab2tNSnRKWmFCVmVHUUZGYS04Sko0ZDR6TnVKeFFralctNDJ4SHVqTXNySQ?oc=5",
+        "date": "Mon, 26 Oct 2026",
+        "source": "Recycling Today"
+       },
+       {
+        "title": "Earnings Guidance Might Change The Case For Investing In Nucor Stock (NUE) - Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUWt2Tklrd1dDczJodlpfcElKdXRoWE5mNG9mbGVuSzFhS2pqNEgwOXRrY1Bod3lzTWFtVExJd1JzMXpUUjZoQWo5ODVMek96Qmw2SU00ZmZxbHA2YXJiTmtOQ1dqX1VuTjdNcGxESmUxVGt2RFdfTGt1WHhSNTVZN003VWJSWkxseHNOZndiSExCb1JwZS1OMGRmaklpejBvUkRhVS1tU2s3NnVBdkNPc185TnlfcXVnZGgwdVo5MNIBxAFBVV95cUxQYjlKdm9PWk51dnhqWUtxaURKS3Q5cnV6aTFFM0ZwTXJnbXlwY2tiWmRyS3VhcUtJQnQ4UThTcVdaMnNCY1RFdU5UMkJIdVVWZzFnMThEVWd1WXJYa2I0bS1RS2FsV1FLMXR6RUZ1d2NIUE5URTNjVDVBbWZFMjFfdmpVSXAwbFgwLTB6NlJMY1BtWVJIa1owV1pNQlVDM3pPUlhiSW4wWmhzcFZ6TFRlaGNnRHVEaFFzU0lINUJVRV9UdVQ4?oc=5",
+        "date": "Sun, 27 Dec 2026",
+        "source": "Simply Wall St"
+       }
+      ],
+      "model": "gemini-2.5-flash",
+      "judged_at": "2026-12-29 23:56"
+     }
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 18.1 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 64,
+   "verdict": "候選（AI 對未來成長持疑）：AI 判斷成長理由不成立或僅靠景氣，請自行複核其依據後再決定"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "DRI",
+  "name": "Darden Restaurants",
+  "note": "檢核 62/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 247.38 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 84%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近4年平均年成長 8%，成長年份占 100%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "近四季獲利年增 17%（接近 20% 門檻）",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1期季營收年增 5%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1季獲利年增 -8%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "M",
+     "symbol": "人工",
+     "detail": "需人工確認：看公司法說會/財報說明，判斷成長理由能否用一句話說清楚（書 p.131-146）",
+     "starred": true
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 23.4 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 62,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "CTAS",
+  "name": "Cintas",
+  "note": "檢核 58/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 231.82 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 84%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近5年平均年成長 14%，成長年份占 100%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近四季獲利年增 11%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "N",
+     "symbol": "—",
+     "detail": "營收資料不足",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1季獲利年增 16%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "M",
+     "symbol": "人工",
+     "detail": "需人工確認：看公司法說會/財報說明，判斷成長理由能否用一句話說清楚（書 p.131-146）",
+     "starred": true
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 44.4 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 58,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "買進候選",
+  "ticker": "ADP",
+  "name": "Automatic Data Processing",
+  "note": "檢核 58/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
+  "scorecard": {
+   "items": [
+    {
+     "key": "1",
+     "name": "① 股價突破近年來高價",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "收盤 321.36 創近 2 年新高",
+     "starred": true
+    },
+    {
+     "key": "2",
+     "name": "② 新高價位置（反彈幅度≥60%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 74%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
+     "starred": true
+    },
+    {
+     "key": "3",
+     "name": "③ 過去獲利穩健成長（年均≥7%）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "近5年平均年成長 9%，成長年份占 100%",
+     "starred": false
+    },
+    {
+     "key": "4",
+     "name": "④ 最近1~2年獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近四季獲利年增 8%",
+     "starred": false
+    },
+    {
+     "key": "5",
+     "name": "⑤ 最近2~3季營收成長≥10%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1期季營收年增 6%",
+     "starred": false
+    },
+    {
+     "key": "6",
+     "name": "⑥ 最近2~3季獲利成長≥20%",
+     "grade": "X",
+     "symbol": "×",
+     "detail": "近1季獲利年增 11%",
+     "starred": true
+    },
+    {
+     "key": "7",
+     "name": "⑦ 未來獲利能否穩健成長",
+     "grade": "M",
+     "symbol": "人工",
+     "detail": "需人工確認：看公司法說會/財報說明，判斷成長理由能否用一句話說清楚（書 p.131-146）",
+     "starred": true
+    },
+    {
+     "key": "8",
+     "name": "⑧ 本益比未過熱（<60倍）",
+     "grade": "O",
+     "symbol": "○",
+     "detail": "本益比 28.5 倍",
+     "starred": false
+    },
+    {
+     "key": "9",
+     "name": "⑨ 大盤上漲力道",
+     "grade": "T",
+     "symbol": "△",
+     "detail": "創新高股比率僅 1.59%，位於近一年後段且未回升——書中建議此時不進場；但前50大已有 19 檔創高，大型股開始帶動",
+     "starred": true
+    }
+   ],
+   "score": 58,
+   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "EW",
+  "name": "Edwards Lifesciences",
+  "note": "準備交叉向上，距3年收盤高 97.61%（K 42.19／D 43.87）"
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "AWK",
+  "name": "American Water Works",
+  "note": "剛黃金交叉，距3年收盤高 96.84%（K 40.94／D 34.25）"
+ },
+ {
+  "date": "2026-12-29",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "ABNB",
+  "name": "Airbnb",
+  "note": "準備交叉向上，距3年收盤高 95.6%（K 45.79／D 46.78）"
  }
 ]
