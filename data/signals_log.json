@@ -2,500 +2,6 @@
  {
   "date": "2026-12-23",
   "market": "台股",
-  "type": "買進候選",
-  "ticker": "2471.TW",
-  "name": "資通",
-  "note": "檢核 64/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 102 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 73%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近9年平均年成長 26%，成長年份占 88%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近四季獲利年增 51%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3期季營收年增 14%、3%、5%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3季獲利年增 65%、17944%、10%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "AI 判斷（僅供參考，請複核依據）：現有證據僅提及資安與金融科技題材受關注及歷史獲利增長，缺乏能支撐未來穩健成長的結構性業務細節。",
-     "starred": true,
-     "ai": {
-      "grade": "T",
-      "one_line": "現有證據僅提及資安與金融科技題材受關注及歷史獲利增長，缺乏能支撐未來穩健成長的結構性業務細節。",
-      "analysis": "營運數據顯示資通近期毛利率提升且獲利年增表現亮眼，新聞標題亦點出資安與金融科技題材的帶動效應。然而，所提供的新聞與法說會資料僅有標題，並未揭露具體的產品商業模式變革、市占率提升數據或長期訂單能見度等實質細節。此外，近兩季營收年增率已明顯放緩至3%與5%，在缺乏具體結構性動能的內文佐證下，依保守原則無法確認未來能否持續穩健成長。",
-      "risks": "營收年增率近期已降至低個位數（1.83%~5%），若缺乏實質新專案或長約支撐，高獲利成長恐難以延續。",
-      "sources": [
-       {
-        "title": "【即時新聞】資通前三季每股盈餘大增約80%，資安題材發酵帶動股價波段翻倍！ - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVZFZTZrVWNFT1NGWEpmYXF3U2hBY2xBeG9Jc29kN211RUxHOEc1NmtsYmdaMGNVbHdySExDVGQ5cVFXb0Y3LUtLd0VDb2V5eDBWSlFob1FfRjc2akNySWl4cDV4a0E2cF9tQk5uMnNJUkMzZm45S1NENlRuNjc4Y2V3aGRvT2lFR1FoTkNVWVU?oc=5",
-        "date": "Thu, 24 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "資通(2471)前三季EPS 3.08元年增八成 毛利率升至44.35% 金融科技、AI題材受關注 - 理財周刊",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tRVo2NUlvZnJ2elFaVUFsVFVtam9XY25MczZJdXRldnpTN1dmZGhCX1B1S0ptU0JNVWFlc2xZaTVLRkhneTR4Zmk5QkE1UzB1a0FmVmNLdUR0V3VMTFh3RHRkVHljR3RRcXl6Smttdw?oc=5",
-        "date": "Thu, 12 Nov 2026",
-        "source": "理財周刊"
-       },
-       {
-        "title": "營收：資通(2471)11月營收8841萬元，月增率1.13%，年增率1.83% - 富聯網",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQk54anF4bXZ4X3pKWDlWVTZNOVBkQUhQbURObTd1aVUzLUhrNlNseTRzZ2pWeEJYenYzX3M5RzlIY2I4MXg3WndrUHg2bGh0WE5VdnVFNTNIRHBrRDdxNXNYaU1ndEpUOEk2VjFSekxIWjVMZUhabG1ic0pDTmlhX2ZldkNWeXgy?oc=5",
-        "date": "Thu, 10 Dec 2026",
-        "source": "富聯網"
-       }
-      ],
-      "all_news": [
-       {
-        "title": "【即時新聞】資通前三季每股盈餘大增約80%，資安題材發酵帶動股價波段翻倍！ - CMoney投資網誌",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVZFZTZrVWNFT1NGWEpmYXF3U2hBY2xBeG9Jc29kN211RUxHOEc1NmtsYmdaMGNVbHdySExDVGQ5cVFXb0Y3LUtLd0VDb2V5eDBWSlFob1FfRjc2akNySWl4cDV4a0E2cF9tQk5uMnNJUkMzZm45S1NENlRuNjc4Y2V3aGRvT2lFR1FoTkNVWVU?oc=5",
-        "date": "Thu, 24 Dec 2026",
-        "source": "CMoney投資網誌"
-       },
-       {
-        "title": "【資通法說會重點內容備忘錄】未來展望趨勢 20261118 - 富果直送",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aYlZtQWRwdkNGM3U1azhkVlU4TUF5TlZfeGotT0R6a3VWS0JIVE5SanhVY0FYTjZoTmJCNHk0VldwN1ZrblB2Z1Y0YWEtSmZHOWdHRFFSN1NyTm9GVkRwOHF1OXRzMzQ?oc=5",
-        "date": "Wed, 18 Nov 2026",
-        "source": "富果直送"
-       },
-       {
-        "title": "焦點股》資通：營收創30年高 連3日漲停 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UQzlRekJDa1VTeFVHWURlTENwZ2FPSE5HU1pNSENPdjRuR3VCUkQ4dVVnOGVVeWtHS3c0bWVfaWVZdnduT0dQTEIxRG1JOUVOU0kwUjgzTGs?oc=5",
-        "date": "Wed, 16 Dec 2026",
-        "source": "自由時報"
-       },
-       {
-        "title": "台股跌逾600點也擋不住！資通亮眼營收逆勢突圍飆漲停 「這檔」砸股權布局資安同步亮燈 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNSEFUSmRMWFlLR0VCZkl3YzJXbllDVlV5aXBLdkY4dnB5cENvVDMtWThOeWdFam5PM0JtVVRfV2I3UkJ2N2VWTUlNSGhsMmhhM3NnUEhtY0tueGkydWkxT2VQelpYQUluYVNEVjBxY2NLMjhnLTVBRWstQzllSV9jc0hrM085V3dySzlFQnNERkxEaHhtbWpHUXJZNnREeUVtQkVsYWl4TmItYmQ4YlFCak9Cak45OVQ4R3BJVFBBSzh5d3BDSllPUy12Qmd0ZHI3THFVRlhIZjZRVlpocUlGRTNFa09uUmRZSHJMRk9QbHJPd1ZuUEJUczdaSHZoTFp2SzRLTGVCUHR5WVRUcWd5RTlsTTB0cWVWOWJ6REVvSmFWY3lwc3ZHLXpFTXNsLW1PTU9PWXIwMkl0S1Q3MUxBbHJDc1YxdWpFNnE1bXNrVktJSnd4VzZmU2Ewa2J5a1VaMDlweDMxRjRZaXdJcEdJTjEwNlVCQnNTX2dUWWh3dkxPS0FQUTBQeVdxaVpnemZwS3ZxczhTTklfaHZhZVhjM0JXUjhaU21FMHkzOXdrXzJtMW45VFhrZFZUVTlVS2hWb2J0d2NTRWFSLTJTaWlnWGhxdmtYS3lMQ0FKUlZra29vdlhCbldrNDdMRElocEhwUVdXWElsSWZYMnlSeWV5SVdmOFJMQUk?oc=5",
-        "date": "Mon, 14 Dec 2026",
-        "source": "Yahoo股市"
-       },
-       {
-        "title": "資通(2471)前三季EPS 3.08元年增八成 毛利率升至44.35% 金融科技、AI題材受關注 - 理財周刊",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tRVo2NUlvZnJ2elFaVUFsVFVtam9XY25MczZJdXRldnpTN1dmZGhCX1B1S0ptU0JNVWFlc2xZaTVLRkhneTR4Zmk5QkE1UzB1a0FmVmNLdUR0V3VMTFh3RHRkVHljR3RRcXl6Smttdw?oc=5",
-        "date": "Thu, 12 Nov 2026",
-        "source": "理財周刊"
-       },
-       {
-        "title": "資通 2026-11-18 法說會 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0ZMUTlBQnlTaUV4NlpFUE9xT2daS3FVSUZjX0huLWZDVWZQQmpQdjlMR0diTlNIYUo3S1YtNm5Zek5KemhURzV4ZzhsNC1vNXZMaXdRYXUxVUZYM2FReXNYdERaYi03VUY1dHJzb2ZuZHFWa2JBcTBaS0JlNUNSaDFJRHM?oc=5",
-        "date": "Wed, 18 Nov 2026",
-        "source": "BigGo 財經"
-       },
-       {
-        "title": "營收：資通(2471)11月營收8841萬元，月增率1.13%，年增率1.83% - 富聯網",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQk54anF4bXZ4X3pKWDlWVTZNOVBkQUhQbURObTd1aVUzLUhrNlNseTRzZ2pWeEJYenYzX3M5RzlIY2I4MXg3WndrUHg2bGh0WE5VdnVFNTNIRHBrRDdxNXNYaU1ndEpUOEk2VjFSekxIWjVMZUhabG1ic0pDTmlhX2ZldkNWeXgy?oc=5",
-        "date": "Thu, 10 Dec 2026",
-        "source": "富聯網"
-       },
-       {
-        "title": "收盤速報／資通(2471)連兩日漲停 中華資安(7765)近一個月漲近六成 - 優分析 UAnalyze",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02NDNpUjE5bWdNS3pTdEtNSmJFYzJMcFR4ZThucFBDUWNFXy1ES3c2dEFaSFpRQ3F4QmhrVFN4eWpWQm9mTkRqcEVnUktOZzMtS2Y0UmV3?oc=5",
-        "date": "Tue, 15 Dec 2026",
-        "source": "優分析 UAnalyze"
-       }
-      ],
-      "model": "gemini-flash-latest",
-      "judged_at": "2026-12-24 17:11"
-     }
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 20.4 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.2%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 64,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "3704.TW",
-  "name": "合勤控",
-  "note": "檢核 62/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 55.9 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 87%（目標≥60%），平穩期品質 68%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近9年平均年成長 3%，成長年份占 60%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近四季獲利年增 32%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "近3期季營收年增 -10%、41%、21%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3季獲利年增 -58%、-68%、-14%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "M",
-     "symbol": "人工",
-     "detail": "需人工確認：看公司法說會/財報說明，判斷成長理由能否用一句話說清楚（書 p.131-146）",
-     "starred": true
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 17.9 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.2%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 62,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "5212.TWO",
-  "name": "凌網",
-  "note": "檢核 58/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 77.4 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 85%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近9年平均年成長 25%，成長年份占 88%",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近四季獲利年增 13%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3期季營收年增 6%、11%、-16%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3季獲利年增 77%、2%、-57%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "M",
-     "symbol": "人工",
-     "detail": "需人工確認：看公司法說會/財報說明，判斷成長理由能否用一句話說清楚（書 p.131-146）",
-     "starred": true
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 16.8 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.2%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 58,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "買進候選",
-  "ticker": "7765.TW",
-  "name": "中華資安",
-  "note": "檢核 58/100，候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補",
-  "scorecard": {
-   "items": [
-    {
-     "key": "1",
-     "name": "① 股價突破近年來高價",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "收盤 675 創近 2 年新高",
-     "starred": true
-    },
-    {
-     "key": "2",
-     "name": "② 新高價位置（反彈幅度≥60%）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "反彈幅度 100%（目標≥60%），平穩期品質 64%——建議自己看一眼月K線確認平穩期（書 p.72：無法純用程式認定）",
-     "starred": true
-    },
-    {
-     "key": "3",
-     "name": "③ 過去獲利穩健成長（年均≥7%）",
-     "grade": "N",
-     "symbol": "—",
-     "detail": "年度獲利資料不足",
-     "starred": false
-    },
-    {
-     "key": "4",
-     "name": "④ 最近1~2年獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近四季獲利年增 -5%",
-     "starred": false
-    },
-    {
-     "key": "5",
-     "name": "⑤ 最近2~3季營收成長≥10%",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "近3期季營收年增 16%、26%、15%",
-     "starred": false
-    },
-    {
-     "key": "6",
-     "name": "⑥ 最近2~3季獲利成長≥20%",
-     "grade": "X",
-     "symbol": "×",
-     "detail": "近3季獲利年增 12%、16%、10%",
-     "starred": true
-    },
-    {
-     "key": "7",
-     "name": "⑦ 未來獲利能否穩健成長",
-     "grade": "M",
-     "symbol": "人工",
-     "detail": "需人工確認：看公司法說會/財報說明，判斷成長理由能否用一句話說清楚（書 p.131-146）",
-     "starred": true
-    },
-    {
-     "key": "8",
-     "name": "⑧ 本益比未過熱（<60倍）",
-     "grade": "O",
-     "symbol": "○",
-     "detail": "本益比 57.7 倍",
-     "starred": false
-    },
-    {
-     "key": "9",
-     "name": "⑨ 大盤上漲力道",
-     "grade": "T",
-     "symbol": "△",
-     "detail": "創新高股比率 1.2%，上漲力道普通——書中建議減少單次購買量",
-     "starred": true
-    }
-   ],
-   "score": 58,
-   "verdict": "候選（有硬傷）：獲利成長檢核有 × 項目，書中原則上應淘汰（p.122），除非其他表現足以彌補"
-  }
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "箱型訊號",
-  "ticker": "6199.TWO",
-  "name": "天品",
-  "note": "剛黃金交叉，距3年收盤高 100.0%（K 82.23／D 81.8）"
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "箱型訊號",
-  "ticker": "6782.TW",
-  "name": "視陽",
-  "note": "剛黃金交叉，距3年收盤高 100.0%（K 74.46／D 70.35）"
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "箱型訊號",
-  "ticker": "6241.TWO",
-  "name": "鑫永洋",
-  "note": "準備交叉向上，距3年收盤高 99.65%（K 92.18／D 93.76）"
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "箱型訊號",
-  "ticker": "6938.TWO",
-  "name": "藍新資訊",
-  "note": "準備交叉向上，距3年收盤高 97.45%（K 80.04／D 80.81）"
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "箱型訊號",
-  "ticker": "6922.TWO",
-  "name": "宸曜",
-  "note": "準備交叉向上，距3年收盤高 96.22%（K 77.25／D 78.69）"
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "箱型訊號",
-  "ticker": "3029.TW",
-  "name": "零壹",
-  "note": "準備交叉向上，距3年收盤高 95.36%（K 72.53／D 74.13）"
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "箱型訊號",
-  "ticker": "5538.TW",
-  "name": "東明-KY",
-  "note": "剛黃金交叉，距3年收盤高 95.23%（K 64.93／D 62.99）"
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "綜合訊號",
-  "ticker": "6782.TW",
-  "name": "視陽",
-  "note": "雙策略檢核通過：檢核 93/100，剛黃金交叉，距3年高 100.0%"
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
-  "type": "綜合訊號",
-  "ticker": "6199.TWO",
-  "name": "天品",
-  "note": "雙策略檢核通過：檢核 75/100，剛黃金交叉，距3年高 100.0%"
- },
- {
-  "date": "2026-12-23",
-  "market": "台股",
   "type": "綜合訊號",
   "ticker": "6922.TWO",
   "name": "宸曜",
@@ -17996,5 +17502,109 @@
   "ticker": "6581.TW",
   "name": "鋼聯",
   "note": "雙策略檢核通過：準備交叉向上，距3年高 96.46%"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "PLTR",
+  "name": "Palantir Technologies",
+  "note": "準備交叉向上，距3年收盤高 98.88%（K 84.18／D 85.41）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "OKTA",
+  "name": "Okta, Inc.",
+  "note": "準備交叉向上，距3年收盤高 98.0%（K 81.06／D 82.34）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "DIS",
+  "name": "Walt Disney Company (The)",
+  "note": "準備交叉向上，距3年收盤高 97.69%（K 80.29／D 80.98）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "TRGP",
+  "name": "Targa Resources",
+  "note": "準備交叉向上，距3年收盤高 97.24%（K 77.99／D 79.46）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "WEC",
+  "name": "WEC Energy Group",
+  "note": "準備交叉向上，距3年收盤高 97.21%（K 64.1／D 64.44）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "KMI",
+  "name": "Kinder Morgan",
+  "note": "準備交叉向上，距3年收盤高 96.92%（K 81.09／D 81.48）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "ABBV",
+  "name": "AbbVie",
+  "note": "準備交叉向上，距3年收盤高 96.84%（K 72.76／D 73.95）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "CRWD",
+  "name": "CrowdStrike",
+  "note": "準備交叉向上，距3年收盤高 96.67%（K 78.39／D 78.44）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "NUE",
+  "name": "Nucor",
+  "note": "準備交叉向上，距3年收盤高 96.52%（K 82.97／D 84.7）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "YUM",
+  "name": "Yum! Brands",
+  "note": "準備交叉向上，距3年收盤高 96.06%（K 40.89／D 41.77）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "箱型訊號",
+  "ticker": "BDX",
+  "name": "Becton Dickinson",
+  "note": "準備交叉向上，距3年收盤高 95.46%（K 73.08／D 74.63）"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "綜合訊號",
+  "ticker": "DIS",
+  "name": "Walt Disney Company (The)",
+  "note": "雙策略檢核通過：準備交叉向上，距3年高 97.69%"
+ },
+ {
+  "date": "2026-12-31",
+  "market": "美股",
+  "type": "綜合訊號",
+  "ticker": "TRGP",
+  "name": "Targa Resources",
+  "note": "雙策略檢核通過：準備交叉向上，距3年高 97.24%"
  }
 ]
